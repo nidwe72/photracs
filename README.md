@@ -8,8 +8,10 @@ app tools in `tools/` (importer, migrations, apply-migrations, config-diff,
 ensure-framework, backup) and `dev-app.sh`.
 
 It lives in the cyrodracs workspace beside its sibling repos (`cyrodracs`,
-`cyrodracs_frontend`, `cyrodracs_docs`, `photracs_tests_ui`) and the
-database folder `cyrodracs_db/`. Documentation: `cyrodracs_docs`
+`cyrodracs_frontend`, `cyrodracs_docs`, `photracs_frontend`,
+`photracs_tests_ui`, `photracs_docs`) and the database folder
+`cyrodracs_db/`. Setting up from scratch: `cyrodracs_docs`, Administrator
+Guide, "Setup and operation"; notes for Claude: `CLAUDE.md`. Documentation: `cyrodracs_docs`
 (Administrator and Developer Guide).
 
 Build and test: `./mvnw test` (the scripts install the framework jar from

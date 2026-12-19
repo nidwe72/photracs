@@ -1,0 +1,37 @@
+# photracs backend
+
+photracs, the camera and lens catalogue: the application on the cyrodracs
+framework (repo split E1–E4; before that `cyrodracs/photracs/`, see
+`README.md`, History). Java 17, Spring Boot 4, a standalone Maven project
+on the framework jar `sciens:cyrodracs`, installed from the sibling
+`../cyrodracs` (`tools/ensure-framework.sh`; never the framework's sources).
+
+- Package `photracs` (boot class `PhotracsApplication`), entities in
+  `photracs.model`. Framework code belongs in `../cyrodracs`, screens in
+  `../cyrodracs_frontend`; the web app is `../photracs_frontend`.
+- **Specs are not in this repo.** They live in
+  `../cyrodracs_docs/docs/specs/`. A comment like `lenses.md L8` or
+  `CF3.4.3` means the heading with that ID in that spec file.
+- Tests: `tools/ensure-framework.sh && ./mvnw test`: the app's tests and the
+  framework's Spring tests (`src/test/java/sciens/cyrodracs/`), all on a
+  temporary copy of `../photracs_tests_ui/snapshot/photracs.db`.
+- DB changes: one numbered script per change, A here
+  (`src/main/resources/db/migrations-app/`), V in `../cyrodracs`, one number
+  sequence; apply to the dev DB and the snapshot with
+  `tools/apply-migrations.sh <db>`. Applied scripts are never edited.
+  Config drift dev vs snapshot: `tools/config-diff.sh`. DB paths:
+  `src/{main,test}/resources/application.properties` (absolute) and the
+  bootstrap DB in `../cyrodracs_db/`.
+- Tools: lens importer `tools/importer/`, lens sources `tools/migrations/`,
+  backups `tools/backup.sh [--prune N]` (`../cyrodracs_db/backup.sh` points
+  here).
+- All checks: `tools/gate.sh fast|full [--strict]` (every repo of the workspace:
+  backend, both frontends with the release check, importer, migrations, UI
+  tests, docs); `tools/gate.sh start <phase>` writes a start record.
+- Dev app: `./dev-app.sh start|status|stop` (backend 8090 from
+  `.cache/dev-backend.jar`, web app 8383 from `../photracs_frontend`).
+- After changing spec-relevant behaviour, update the spec in `cyrodracs_docs`
+  and run `../cyrodracs_docs/build.sh check`; it also lists guide pages
+  whose code changed — update those too (`../cyrodracs_docs/CLAUDE.md`, "Done rule").
+
+Workspace overview: `../CLAUDE.md`.
