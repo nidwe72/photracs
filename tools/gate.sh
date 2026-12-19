@@ -10,7 +10,8 @@
 #   tools/gate.sh fast [--strict]   during the work (about 1.5-2 min)
 #   tools/gate.sh full [--strict]   at the end of a phase: fast + flutter test
 #                                   + UI tests (about 25-30 min); docs check
-#                                   always strict here
+#                                   always strict; an explicit --strict also
+#                                   fails a library ahead of its release tag
 #   tools/gate.sh start <phase>     append a start record (HEADs, DB hashes,
 #                                   newest backup, last test counts) to
 #                                   parley .../application-framework-separation/start-records.md
@@ -23,7 +24,17 @@
 #      GraphQL schema to a scratch file), then
 #      photracs/tools/ensure-framework.sh (install the framework jar when
 #      stale) and the Spring tests in photracs (./mvnw test; decision FT)
-#   3. flutter test, when the frontend code changed since the last green gate
+#   3. flutter test in cyrodracs_frontend (library) and photracs_frontend
+#      (app, after tools/prepare-build.sh), when the library, the app, the
+#      override or the release tag changed since the last green gate; with
+#      them the release check (3c.3-4). Frontend version rule (ED, 3c):
+#      override and app lock not tracked; the app's ref is a library tag
+#      vX.Y.Z with version X.Y.Z; release check: the app's working tree on
+#      the tag (file://, the tag's lock, own pub cache, offline): pub get,
+#      analyze, test; its package versions equal the tag's lock; library
+#      lib/, pubspec.yaml, pubspec.lock ahead of the tag: a note, a failure
+#      with an explicit --strict (phase ends, before a push); once the app
+#      is pushed, its tag must exist on the library's remote
 #   4. importer tests (photracs/tools/importer/tests)
 #   5. photracs/tools/apply-migrations.sh --check on the dev DB and the
 #      snapshot: "0 pending"
@@ -32,7 +43,7 @@
 #   8. snapshot unchanged in git (photracs_tests_ui/snapshot/)
 #   9. schema from step 2 equals docs/reference/_generated/schema.graphqls
 #  10. cyrodracs_docs build.sh build and check (--strict with --strict)
-# full adds: flutter test always, photracs_tests_ui/run.sh, the backend.log
+# full adds: flutter tests and release check always, photracs_tests_ui/run.sh, the backend.log
 # of that run says "Database migrations: up to date (", and check --strict.
 # Test counts: FAIL 0 and PASS > 0 per suite; SKIP must equal the newest
 # start record (never fixed numbers).
@@ -61,7 +72,8 @@ find_workspace() {
 WS="$(find_workspace)" || exit 2
 BACKEND="$WS/cyrodracs"   # the framework
 APP="$WS/photracs"        # the application (this repo)
-FRONTEND="$WS/cyrodracs_frontend"
+FRONTEND="$WS/cyrodracs_frontend"   # the frontend library
+APPFRONT="$WS/photracs_frontend"   # the web app on it
 DOCS="$WS/cyrodracs_docs"
 UITESTS="$WS/photracs_tests_ui"
 DEV_DB="${GATE_DEV_DB:-$WS/cyrodracs_db/appConfig.db}"
@@ -78,14 +90,14 @@ DEV_PORT="${GATE_DEV_PORT:-8090}"
 # photracs_frontend since E5a, + photracs_docs (F1).
 REPOS=(cyrodracs cyrodracs_frontend cyrodracs_docs photracs_tests_ui photracs photracs_frontend)
 
-usage() { sed -n '3,16p' "${BASH_SOURCE[0]}" | sed 's/^# \{0,1\}//'; }
+usage() { sed -n '3,17p' "${BASH_SOURCE[0]}" | sed 's/^# \{0,1\}//'; }
 
 MODE="${1:-}"; shift || true
-STRICT=0; PHASE=""
+STRICT=0; STRICT_GIVEN=0; PHASE=""
 case "$MODE" in
   fast|full)
     for a in "$@"; do
-      case "$a" in --strict) STRICT=1 ;; *) echo "gate: unknown option $a" >&2; usage; exit 2 ;; esac
+      case "$a" in --strict) STRICT=1; STRICT_GIVEN=1 ;; *) echo "gate: unknown option $a" >&2; usage; exit 2 ;; esac
     done
     [ "$MODE" = full ] && STRICT=1 ;;
   start)
@@ -131,7 +143,7 @@ if [ "$MODE" = start ]; then
     newest="$(ls -t "$WS/cyrodracs_db/backups" 2>/dev/null | head -1)"
     echo "- newest backup: ${newest:-none}"
     line=""
-    for s in backend flutter importer ui; do
+    for s in backend flutter webapp importer ui; do
       c="$(count_get $s)"; [ -n "$c" ] && line="$line $s $c,"
     done
     if [ -n "$line" ]; then
@@ -230,28 +242,165 @@ else
   judge_counts backend "$p" "$f" "$s"
 fi
 
-# --- 3. flutter test --------------------------------------------------------
-fkey="$(code_key "$FRONTEND")"
+# --- 3. flutter tests (library and app) and the frontend version rule -------
+# One key over both frontends, the override's content and the commit of the
+# release tag (plan-ef M6): when any of them changed since the last green
+# gate (full: always), fast runs the flutter tests of both and the release
+# check (3c).
+# pubspec helper: "ref <pubspec>", "url <pubspec>" (of the cyrodracs_frontend
+# git dependency), "version <pubspec>", "rewrite <pubspec> <url>" (git URL),
+# "lockcmp <tag lock> <app lock>" (shared package versions)
+pub_py() {
+  python3 - "$@" <<'PY'
+import sys, yaml
+cmd, path = sys.argv[1], sys.argv[2]
+data = yaml.safe_load(open(path)) if cmd != "lockcmp" else None
+def dep():
+    d = (data.get("dependencies") or {}).get("cyrodracs_frontend")
+    if not isinstance(d, dict) or not isinstance(d.get("git"), dict):
+        sys.exit("no git dependency cyrodracs_frontend")
+    return d["git"]
+if cmd == "ref": print(dep().get("ref", ""))
+elif cmd == "url": print(dep().get("url", ""))
+elif cmd == "version": print(data.get("version", ""))
+elif cmd == "rewrite":
+    old = dep()["url"]; text = open(path).read()
+    if text.count(f"url: {old}") != 1: sys.exit(f"url line '{old}' not found once")
+    open(path, "w").write(text.replace(f"url: {old}", f"url: {sys.argv[3]}"))
+elif cmd == "lockcmp":
+    tag = yaml.safe_load(open(path))["packages"]; app = yaml.safe_load(open(sys.argv[3]))["packages"]
+    shared = sorted(set(tag) & set(app))
+    diff = [f"{k} {tag[k]['version']}->{app[k]['version']}" for k in shared
+            if tag[k]["version"] != app[k]["version"]]
+    print(f"{len(shared)} shared, {len(diff)} differ" + (": " + ", ".join(diff[:5]) if diff else ""))
+    sys.exit(1 if diff or not shared else 0)
+PY
+}
+flutter_suite() {  # suite folder log -> judge the counts of "flutter test" in folder
+  local suite="$1" dir="$2" log="$3" rc last p s f
+  (cd "$dir" && "$FLUTTER" test --reporter expanded) >> "$log" 2>&1
+  rc=$?
+  last="$(grep -oE '\+[0-9]+( ~[0-9]+)?( -[0-9]+)?: ' "$log" | tail -1)"
+  p="$(echo "$last" | grep -oE '\+[0-9]+' | tr -d +)"
+  s="$(echo "$last" | grep -oE '~[0-9]+' | tr -d '~')"
+  f="$(echo "$last" | grep -oE ' -[0-9]+' | tr -d ' -')"
+  if [ $rc != 0 ] && [ -z "$f" ]; then
+    bad "$suite tests: failed (rc $rc, see $(basename "$log"))"
+  else
+    judge_counts "$suite" "${p:-0}" "${f:-0}" "${s:-0}"
+  fi
+}
+OVERRIDE="$APPFRONT/pubspec_overrides.yaml"
+REF="$(pub_py ref "$APPFRONT/pubspec.yaml" 2>&1)" || REF=""
+LIBURL="$(pub_py url "$APPFRONT/pubspec.yaml" 2>/dev/null)" || LIBURL=""
+TAGSHA="$(git -C "$FRONTEND" rev-parse -q --verify "refs/tags/$REF^{commit}" 2>/dev/null)"
+fkey="$( { code_key "$FRONTEND"; code_key "$APPFRONT"; cat "$OVERRIDE" 2>/dev/null; echo "$REF $TAGSHA"; } \
+         | sha256sum | cut -c1-16)"
 FLUTTER_RAN=0
 if [ "$MODE" = full ] || [ "$(cat "$FRONT_KEY" 2>/dev/null)" != "$fkey" ]; then
   FLUTTER_RAN=1
   if [ -z "$FLUTTER" ]; then
     bad "flutter tests: flutter not found (set FLUTTER)"
   else
-    (cd "$FRONTEND" && "$FLUTTER" test --reporter expanded) > "$RUN/flutter-tests.log" 2>&1
-    rc=$?
-    last="$(grep -oE '\+[0-9]+( ~[0-9]+)?( -[0-9]+)?: ' "$RUN/flutter-tests.log" | tail -1)"
-    p="$(echo "$last" | grep -oE '\+[0-9]+' | tr -d +)"
-    s="$(echo "$last" | grep -oE '~[0-9]+' | tr -d '~')"
-    f="$(echo "$last" | grep -oE ' -[0-9]+' | tr -d ' -')"
-    if [ $rc != 0 ] && [ -z "$f" ]; then
-      bad "flutter tests: failed (rc $rc, see flutter-tests.log)"
+    # 3a. the library (suite flutter), 3b. the app on the library's working
+    # copy through the override (suite webapp; prepare-build.sh as for
+    # dev-app.sh and run.sh: override if missing, lock from library HEAD)
+    : > "$RUN/flutter-tests.log"
+    flutter_suite flutter "$FRONTEND" "$RUN/flutter-tests.log"
+    if FLUTTER="$FLUTTER" "$APPFRONT/tools/prepare-build.sh" > "$RUN/webapp-tests.log" 2>&1; then
+      flutter_suite webapp "$APPFRONT" "$RUN/webapp-tests.log"
     else
-      judge_counts flutter "${p:-0}" "${f:-0}" "${s:-0}"
+      bad "webapp tests: prepare-build.sh failed (see webapp-tests.log)"
     fi
   fi
 else
-  note "flutter tests: frontend unchanged since the last green gate (key $fkey; full always runs them)"
+  note "flutter tests and release check: library, app, override and tag unchanged since the last green gate (key $fkey; full always runs them)"
+fi
+
+# --- 3c. frontend version rule (ED; plan-ef section 5, checks 1-6) ----------
+# 1. override and app lock are never tracked
+tracked="$(git -C "$APPFRONT" ls-files -- pubspec_overrides.yaml pubspec.lock)"
+[ -z "$tracked" ] && ok "frontend: pubspec_overrides.yaml and pubspec.lock not tracked in photracs_frontend" \
+                  || bad "frontend: tracked in photracs_frontend: $(echo $tracked) (must stay ignored)"
+# 2. the ref is a tag vX.Y.Z of the local library with version X.Y.Z
+REF_OK=0
+if ! [[ "$REF" =~ ^v([0-9]+\.[0-9]+\.[0-9]+)$ ]]; then
+  bad "frontend: ref '$REF' in photracs_frontend/pubspec.yaml is not a tag vX.Y.Z"
+elif [ -z "$TAGSHA" ]; then
+  bad "frontend: tag $REF not found in cyrodracs_frontend"
+else
+  libver="$(git -C "$FRONTEND" show "$REF:pubspec.yaml" > "$RUN/tag-pubspec.yaml" 2>/dev/null \
+            && pub_py version "$RUN/tag-pubspec.yaml")"
+  if [ "$libver" = "${BASH_REMATCH[1]}" ]; then
+    REF_OK=1; ok "frontend: ref $REF is a library tag (${TAGSHA:0:7}), version $libver"
+  else
+    bad "frontend: library version at $REF is '$libver', expected ${REF#v}"
+  fi
+fi
+# 3. release check: the app from its working tree (no override, no lock,
+#    uncommitted edits count) on the tag through file://, with the tag's lock;
+#    own pub cache (git clones of the library stay out of ~/.pub-cache; the
+#    hosted packages are read from it, so it runs offline)
+# 4. shared package versions equal the tag's lock
+if [ $FLUTTER_RAN = 1 ] && [ -n "$FLUTTER" ]; then
+  if [ $REF_OK = 1 ]; then
+    REL="$RUN/release"; RLOG="$RUN/release-check.log"
+    mkdir -p "$REL/app" "$REL/pub-cache"
+    real_cache="${PUB_CACHE:-$HOME/.pub-cache}"
+    ln -s "$real_cache/hosted" "$REL/pub-cache/hosted"
+    [ -d "$real_cache/hosted-hashes" ] && cp -r "$real_cache/hosted-hashes" "$REL/pub-cache/"
+    appsha="$(git -C "$APPFRONT" rev-parse --short HEAD)"
+    [ -n "$(git -C "$APPFRONT" status --porcelain)" ] && appsha="$appsha+changes"
+    echo "release check: photracs_frontend $appsha against cyrodracs_frontend $REF (${TAGSHA:0:7}), file://$FRONTEND" > "$RLOG"
+    (cd "$APPFRONT" && git ls-files -co --exclude-standard -z \
+      | xargs -0 -r sh -c 'for f; do [ -e "$f" ] && cp --parents -- "$f" "$0"; done' "$REL/app")
+    git -C "$FRONTEND" show "$REF:pubspec.lock" > "$REL/tag.lock"
+    cp "$REL/tag.lock" "$REL/app/pubspec.lock"
+    if pub_py rewrite "$REL/app/pubspec.yaml" "file://$FRONTEND" >> "$RLOG" 2>&1 \
+       && (cd "$REL/app" && export PUB_CACHE="$REL/pub-cache" \
+           && "$FLUTTER" pub get --offline && "$FLUTTER" analyze \
+           && "$FLUTTER" test --reporter expanded) >> "$RLOG" 2>&1; then
+      ok "frontend release check: photracs_frontend $appsha on cyrodracs_frontend $REF (offline, tag lock): pub get, analyze, test green"
+    else
+      bad "frontend release check: photracs_frontend $appsha does not build on cyrodracs_frontend $REF (see release-check.log)"
+    fi
+    if [ -f "$REL/app/pubspec.lock" ] && lcmp=$(pub_py lockcmp "$REL/tag.lock" "$REL/app/pubspec.lock" 2>&1); then
+      ok "frontend: package versions equal the lock of $REF ($lcmp)"
+    else
+      bad "frontend: package versions differ from the lock of $REF (${lcmp:-no lock})"
+    fi
+  else
+    bad "frontend release check: no valid tag ref (check above)"
+  fi
+fi
+# 5. library ahead of the tag (lib/, pubspec.yaml, pubspec.lock; working tree):
+#    a note during the work, a failure with an explicit --strict (phase ends,
+#    before a push: the released version must hold everything the app uses)
+if [ $REF_OK = 1 ]; then
+  if git -C "$FRONTEND" diff --quiet "$REF" -- lib pubspec.yaml pubspec.lock; then
+    ok "frontend: library lib/, pubspec.yaml, pubspec.lock equal the tag $REF"
+  else
+    msg="frontend: library differs from the tag $REF in lib/, pubspec.yaml or pubspec.lock (unreleased library changes)"
+    if [ $STRICT_GIVEN = 1 ]; then bad "$msg; release a new version (dev/howtos.md)"
+    else note "$msg; red with --strict"; fi
+  fi
+fi
+# 6. once photracs_frontend is pushed: the ref of origin/main exists as a tag
+#    on the library's remote (needs the network). A clone of a local folder
+#    (origin = a path, as in a fresh-clone trial) is not a push.
+origin="$(git -C "$APPFRONT" remote get-url origin 2>/dev/null)"
+if [[ "$origin" =~ ^[a-z+]+:// || "$origin" =~ ^[^/]+@[^/:]+: ]] && [[ "$origin" != file://* ]] \
+   && git -C "$APPFRONT" rev-parse -q --verify refs/remotes/origin/main > /dev/null; then
+  git -C "$APPFRONT" show origin/main:pubspec.yaml > "$RUN/origin-pubspec.yaml"
+  pref="$(pub_py ref "$RUN/origin-pubspec.yaml" 2>/dev/null)"
+  purl="$(pub_py url "$RUN/origin-pubspec.yaml" 2>/dev/null)"
+  if out="$(git ls-remote --tags "$purl" "refs/tags/$pref" 2>&1)" && [ -n "$out" ]; then
+    ok "frontend: tag $pref of the pushed app exists on $purl"
+  else
+    bad "frontend: tag $pref of the pushed app not found on $purl (${out:-no such tag}); push it: git push origin $pref"
+  fi
+else
+  note "frontend: photracs_frontend not pushed yet (no remote origin/main${origin:+, origin $origin}); tag on GitHub not checked"
 fi
 
 # --- 4. importer tests --------------------------------------------------------
