@@ -7,7 +7,7 @@ L18.19 track B, L18.32; decisions UR, UF, IA, RP, XF, PL).
     --phase B1 B3 ...   phases to run (default: all with export fields)
     --write B0 ...      phases to store; the others only plan ("would store")
     --baseline <db>     the end-of-track-A backup for the hand-edit check (IA)
-    --review <file.md>  write the counts and the review list (Markdown)
+    --review <file>     write the counts and the review list (Markdown)
     --tsv <file.tsv>    the full review list as TSV
     --prices <folder>   knowhowAi lens-prices/*.yaml for B5 (read directly, no
                         export file, decision XF P6); the snapshot in git is

@@ -768,7 +768,7 @@ class PilotTest(unittest.TestCase):
             base = os.path.join(d, 'base')
             os.makedirs(base)
             base = snapshot_copy(base)
-            review_md = os.path.join(d, 'review.md')
+            review_md = os.path.join(d, 'pilot_review.md')
             code, out = run_cli(db, PILOT, '--write', 'B0', '--baseline', base, '--review', review_md)
             self.assertEqual(code, 0, out)
             self.assertNotIn('NOT BALANCED', out)
