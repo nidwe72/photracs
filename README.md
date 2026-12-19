@@ -18,8 +18,8 @@ the sibling `cyrodracs` first, `tools/ensure-framework.sh`). Development app:
 
 Status: the repo split (blocks E/F in `cyrodracs_docs`,
 `specs/specifications.md`) is in progress. Since phase E2 the scripts and
-tests here run from this repo; the old copy `cyrodracs/photracs/` still
-exists until phase E4 and is no longer used. Since phase E3 the full gate is
+tests here run from this repo; since phase E4 the old copy
+`cyrodracs/photracs/` is gone (commit `529efdc` in `cyrodracs`). Since phase E3 the full gate is
 here: `tools/gate.sh fast|full [--strict]` and `tools/gate.sh start <phase>`
 (the framework keeps a small gate in `cyrodracs/tools/gate.sh`).
 
