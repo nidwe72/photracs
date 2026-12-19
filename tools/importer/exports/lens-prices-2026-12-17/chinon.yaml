@@ -1,0 +1,126 @@
+chinon-135mm-f2.8-1972u:
+  thelensdb:
+    date: '2026-12-06'
+    name: Chinar 135mm F/2.8 [M.C]
+    url: https://thelensdb.com/lenses/chinar-135mm-f28-mc
+    used_usd: $25
+    variant: false
+chinon-200mm-f3.5-1972u:
+  thelensdb:
+    date: '2026-12-06'
+    name: Auto Chinon 200mm F/3.5 MC
+    url: https://thelensdb.com/lenses/auto-chinon-200mm-f35-mc
+    used_usd: $20–$35
+    variant: false
+chinon-28mm-f2.8-1972u:
+  thelensdb:
+    date: '2026-12-06'
+    name: Chinar 28mm F/2.8 [M.C]
+    url: https://thelensdb.com/lenses/chinar-28mm-f28-mc-2
+    used_usd: $19–$27
+    variant: false
+chinon-300mm-f5.6-1978u:
+  thelensdb:
+    date: '2026-12-07'
+    name: Chinon 300mm F/5.6 Multi Coated
+    url: https://thelensdb.com/lenses/chinon-300mm-f56-multi-coated
+    used_usd: $33–$40
+    variant: false
+chinon-35mm-f2.8-1972u:
+  thelensdb:
+    date: '2026-12-07'
+    name: Chinon 35mm F/2.8 MC
+    url: https://thelensdb.com/lenses/chinon-35mm-f28-mc
+    used_usd: $35–$85
+    variant: false
+chinon-50mm-f1.4-1978u:
+  thelensdb:
+    date: '2026-12-06'
+    name: Auto Chinon 50mm F/1.4 [MC]
+    url: https://thelensdb.com/lenses/auto-chinon-50mm-f14-mc
+    used_usd: $49–$131
+    variant: false
+chinon-50mm-f1.7-1978u:
+  thelensdb:
+    date: '2026-12-07'
+    name: Chinon 50mm F/1.7 MC Macro
+    url: https://thelensdb.com/lenses/chinon-50mm-f17-mc-macro
+    used_usd: $8–$250
+    variant: false
+chinon-50mm-f1.9-1972u:
+  thelensdb:
+    date: '2026-12-06'
+    name: Auto Chinon 50mm F/1.9
+    url: https://thelensdb.com/lenses/auto-chinon-50mm-f19
+    used_usd: $11–$26
+    variant: false
+chinon-55mm-f1.4-1972u:
+  thelensdb:
+    date: '2026-12-06'
+    name: Auto Chinon 55mm F/1.4 [MC]
+    url: https://thelensdb.com/lenses/auto-chinon-55mm-f14-mc
+    used_usd: $95–$350
+    variant: false
+chinon-55mm-f1.7-1972u:
+  thelensdb:
+    date: '2026-12-06'
+    name: Auto Chinon 55mm F/1.7 [MC]
+    url: https://thelensdb.com/lenses/auto-chinon-55mm-f17-mc
+    used_usd: $13–$60
+    variant: false
+chinon-80-250mm-f3.8-4.5-mc-1972u:
+  thelensdb:
+    date: '2026-12-06'
+    name: Chinon 80-250mm F/3.8-4.5 MC
+    url: https://thelensdb.com/lenses/chinon-80-250mm-f38-45-mc
+    used_usd: $34
+    variant: false
+chinon-85-210mm-f4.5-mc-1972u:
+  thelensdb:
+    date: '2026-12-06'
+    name: Chinar 85-210mm F/4.5 Macro
+    url: https://thelensdb.com/lenses/chinar-85-210mm-f45-macro
+    used_usd: $10–$13
+    variant: false
+chinon-af-28-70mm-f3.5-4.5-1988:
+  thelensdb:
+    date: '2026-12-06'
+    name: Chinon AF 28-70mm F/3.5-4.5
+    url: https://thelensdb.com/lenses/chinon-af-28-70mm-f35-45-1988
+    used_usd: $20
+    variant: false
+chinon-af-70-210mm-f4.5-1988:
+  thelensdb:
+    date: '2026-12-06'
+    name: Chinon AF 70-210mm F/4.5
+    url: https://thelensdb.com/lenses/chinon-af-70-210mm-f45-1988
+    used_usd: $22–$47
+    variant: false
+chinon-auto-chinon-mc-28-50mm-f3.5-4.5-1980u:
+  thelensdb:
+    date: '2026-12-06'
+    name: Auto Chinon 28-50mm F/3.5-4.5 MC
+    url: https://thelensdb.com/lenses/auto-chinon-28-50mm-f35-45-mc
+    used_usd: $19
+    variant: false
+chinon-auto-chinon-mc-35-70mm-f2.7-3.5-1980u:
+  thelensdb:
+    date: '2026-12-06'
+    name: Auto Chinon 35-70mm F/2.7-3.5 MC
+    url: https://thelensdb.com/lenses/auto-chinon-35-70mm-f27-35-mc
+    used_usd: $32–$39
+    variant: false
+chinon-auto-chinon-mcm-macro-55mm-f1.7-1972u:
+  thelensdb:
+    date: '2026-12-06'
+    name: Auto Chinon MCM 55mm F/1.7 Macro
+    url: https://thelensdb.com/lenses/auto-chinon-mcm-55mm-f17-macro
+    used_usd: $39–$170
+    variant: false
+chinon-chinar-mc-macro-80-205mm-f4.5-1972u:
+  thelensdb:
+    date: '2026-12-06'
+    name: Chinar 80-205mm F/4.5 [MC] Macro
+    url: https://thelensdb.com/lenses/chinar-80-205mm-f45-mc-macro
+    used_usd: $13–$25
+    variant: false

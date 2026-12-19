@@ -1,0 +1,91 @@
+panagor-auto-21mm-f4-1975u:
+  thelensdb:
+    date: '2026-12-06'
+    name: Panagor 21mm F/4 Auto
+    url: https://thelensdb.com/lenses/panagor-21mm-f4-auto
+    used_usd: $360–$570
+    variant: false
+panagor-auto-35mm-f2-1975u:
+  thelensdb:
+    date: '2026-12-06'
+    name: Panagor 35mm F/2 Auto
+    url: https://thelensdb.com/lenses/panagor-35mm-f2-auto
+    used_usd: $38–$200
+    variant: false
+panagor-auto-macro-pmc-90mm-f2.8-1975u:
+  thelensdb:
+    date: '2026-12-06'
+    name: Panagor 90mm F/2.8 Auto Macro PMC
+    url: https://thelensdb.com/lenses/panagor-90mm-f28-auto-macro-pmc
+    used_usd: $60–$203
+    variant: false
+panagor-auto-pmc-28mm-f2.8-1975u:
+  thelensdb:
+    date: '2026-12-06'
+    name: Panagor 28mm F/2.8 Auto PMC
+    url: https://thelensdb.com/lenses/panagor-28mm-f28-auto-pmc
+    used_usd: $35–$48
+    variant: false
+panagor-auto-pmc-400mm-f5.6-1975u:
+  thelensdb:
+    date: '2026-12-06'
+    name: Panagor 400mm F/5.6 Auto [PMC]
+    url: https://thelensdb.com/lenses/panagor-400mm-f56-auto-pmc
+    used_usd: $30–$70
+    variant: false
+panagor-auto-pmc-80-200mm-f3.8-1975u:
+  thelensdb:
+    date: '2026-12-06'
+    name: Panagor 80-200mm F/3.8 Auto PMC
+    url: https://thelensdb.com/lenses/panagor-80-200mm-f38-auto-pmc
+    used_usd: $14–$33
+    variant: false
+panagor-auto-type-1-135mm-f2.8-1975u:
+  thelensdb:
+    date: '2026-12-06'
+    name: Panagor 135mm F/2.8 Auto Type 1
+    url: https://thelensdb.com/lenses/panagor-135mm-f28-auto-type-1
+    used_usd: $99
+    variant: false
+panagor-auto-type-1-200mm-f3.5-1975u:
+  thelensdb:
+    date: '2026-12-06'
+    name: Panagor 200mm F/3.5 Auto PMC Type 2
+    url: https://thelensdb.com/lenses/panagor-200mm-f35-auto-pmc-type-2
+    used_usd: $15
+    variant: false
+panagor-auto-type-1-28mm-f2.5-1975u:
+  thelensdb:
+    date: '2026-12-06'
+    name: Panagor 28mm F/2.5 Auto Type 1
+    url: https://thelensdb.com/lenses/panagor-28mm-f25-auto-type-1
+    used_usd: $30–$59
+    variant: false
+panagor-auto-type-1-85-205mm-f3.8-1975u:
+  thelensdb:
+    date: '2026-12-06'
+    name: Panagor 85-205mm F/3.8 Auto Type 2
+    url: https://thelensdb.com/lenses/panagor-85-205mm-f38-auto-type-2
+    used_usd: $23
+    variant: false
+panagor-panagor-55mm-f-3-macro-1976:
+  thelensdb:
+    date: '2026-12-06'
+    name: Panagor 55mm F/3 Auto Macro [PMC]
+    url: https://thelensdb.com/lenses/panagor-55mm-f3-auto-macro-pmc
+    used_usd: $31–$69
+    variant: false
+panagor-reflex-pmc-300mm-f5.6-1981:
+  thelensdb:
+    date: '2026-12-06'
+    name: Panagor 300mm F/5.6 Reflex PMC
+    url: https://thelensdb.com/lenses/panagor-300mm-f56-reflex-pmc-1981
+    used_usd: $86
+    variant: false
+panagor-reflex-pmc-500mm-f8-1975u:
+  thelensdb:
+    date: '2026-12-06'
+    name: Panagor 500mm F/8 Reflex [PMC]
+    url: https://thelensdb.com/lenses/panagor-500mm-f8-reflex-pmc
+    used_usd: $90
+    variant: false

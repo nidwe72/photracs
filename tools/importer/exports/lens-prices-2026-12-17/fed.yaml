@@ -1,0 +1,28 @@
+fed-100mm-f6-3-1938:
+  thelensdb:
+    date: '2026-12-06'
+    name: FED-36 100mm F/6.3 LSM
+    url: https://thelensdb.com/lenses/fed-36-100mm-f63-lsm
+    used_usd: $89–$135
+    variant: false
+fed-28mm-f4-5-1938:
+  thelensdb:
+    date: '2026-12-06'
+    name: FED-35 28mm F/4.5 LSM
+    url: https://thelensdb.com/lenses/fed-35-28mm-f45-lsm
+    used_usd: $65
+    variant: false
+fed-50mm-f3-5-1934:
+  thelensdb:
+    date: '2026-12-07'
+    name: FED 50mm F/3.5 LSM
+    url: https://thelensdb.com/lenses/fed-50mm-f35-lsm
+    used_usd: $57–$85
+    variant: false
+industar-61-52mm-f2-8-1962:
+  thelensdb:
+    date: '2026-12-06'
+    name: Industar-61M 50mm F/2.8
+    url: https://thelensdb.com/lenses/industar-61m-50mm-f28
+    used_usd: $75–$109
+    variant: false

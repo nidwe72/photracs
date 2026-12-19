@@ -1,0 +1,35 @@
+heligon-1947:
+  thelensdb:
+    date: '2026-12-07'
+    name: Rodenstock HELIGON 50mm F/2 LSM
+    url: https://thelensdb.com/lenses/rodenstock-heligon-50mm-f2-lsm-1949
+    used_usd: $388–$665
+    variant: false
+rodenstock-rodenstock-eurygon-1-2-8-30-mm-m42-1956u:
+  thelensdb:
+    date: '2026-12-07'
+    name: Rodenstock EURYGON 30mm F/2.8
+    url: https://thelensdb.com/lenses/rodenstock-eurygon-30mm-f28-1956-2
+    used_usd: $492–$1,459
+    variant: false
+rodenstock-rodenstock-heligon-1-1-9-50-mm-m42-1957:
+  thelensdb:
+    date: '2026-12-07'
+    name: Rodenstock HELIGON 50mm F/1.9 for Rectaflex
+    url: https://thelensdb.com/lenses/rodenstock-heligon-50mm-f19-for-rectaflex-1952
+    used_usd: $410–$1,550
+    variant: false
+rotelar-1956:
+  thelensdb:
+    date: '2026-12-06'
+    name: Rodenstock-Rotelar 180mm F/4.5
+    url: https://thelensdb.com/lenses/rodenstock-rotelar-180mm-f45-1956
+    used_usd: $150–$549
+    variant: false
+weitwinkel-heligon-35mm-f2.8-1951:
+  thelensdb:
+    date: '2026-12-07'
+    name: Rodenstock HELIGON 35mm F/2.8 A LSM
+    url: https://thelensdb.com/lenses/rodenstock-heligon-35mm-f28-a-lsm
+    used_usd: $900
+    variant: false

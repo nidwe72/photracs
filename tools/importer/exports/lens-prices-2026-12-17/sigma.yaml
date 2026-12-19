@@ -1,0 +1,1743 @@
+af-macro-50mm-f2.8-1989:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 50mm F/2.8 EX Macro
+    url: https://thelensdb.com/lenses/sigma-50mm-f28-ex-macro-1998
+    used_usd: $61–$130
+    variant: true
+apo-170-500mm-f5-6.3-1998:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 170-500mm F/5-6.3 APO DG
+    url: https://thelensdb.com/lenses/sigma-170-500mm-f5-63-apo-dg-2005
+    used_usd: $190–$300
+    variant: false
+apo-300mm-f2.8-1990:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 300mm F/2.8 APO ZEN
+    url: https://thelensdb.com/lenses/sigma-300mm-f28-apo-zen-1988
+    used_usd: $350–$1,100
+    variant: false
+apo-300mm-f4.5-1980:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma MF 300mm F/4.5 APO
+    url: https://thelensdb.com/lenses/sigma-mf-300mm-f45-apo-1980
+    used_usd: $100–$230
+    variant: false
+apo-400mm-f5.6-1985:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 400mm F/5.6
+    url: https://thelensdb.com/lenses/sigma-400mm-f56-1986
+    used_usd: $52–$175
+    variant: false
+apo-50-200mm-f3.5-4.5-1984:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma MF 50-200mm F/3.5-4.5 APO Multi-Coated
+    url: https://thelensdb.com/lenses/sigma-mf-50-200mm-f35-45-apo-multi-coated-1984
+    used_usd: $35–$100
+    variant: false
+apo-500mm-f4.5-1991:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma MF 500mm F/4.5 APO ZEN
+    url: https://thelensdb.com/lenses/sigma-mf-500mm-f45-apo-zen-1987
+    used_usd: $400–$660
+    variant: false
+apo-500mm-f7.2-1985:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 500mm F/7.2 APO
+    url: https://thelensdb.com/lenses/sigma-500mm-f72-apo-1990
+    used_usd: $102–$199
+    variant: false
+apo-70-210mm-f2.8-1990:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 70-210mm F/2.8 APO ZEN [II]
+    url: https://thelensdb.com/lenses/sigma-70-210mm-f28-apo-zen-ii-1994
+    used_usd: $100–$219
+    variant: false
+apo-70-210mm-f3.5-4.5-1990:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 70-210mm F/3.5-4.5 APO
+    url: https://thelensdb.com/lenses/sigma-70-210mm-f35-45-apo-1986
+    used_usd: $35–$125
+    variant: false
+apo-75-300mm-f4.5-5.6-1990:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma MF 75-300mm F/4.5-5.6 II
+    url: https://thelensdb.com/lenses/sigma-mf-75-300mm-f45-56-ii-1984
+    used_usd: $15–$70
+    variant: false
+apo-dg-135-400mm-f4.5-5.6-2005:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 135-400mm F/4.5-5.6 APO RF ZEN
+    url: https://thelensdb.com/lenses/sigma-135-400mm-f45-56-apo-rf-zen-1996
+    used_usd: $125–$150
+    variant: false
+apo-dg-os-hsm-120-400mm-f4.5-5.6-2008:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 120-400mm F/4.5-5.6 APO DG [OS] HSM
+    url: https://thelensdb.com/lenses/sigma-120-400mm-f45-56-apo-dg-os-hsm-2008
+    used_usd: $287–$400
+    variant: false
+apo-dg-os-hsm-150-500mm-f5-6.3-2008:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 150-500mm F/5-6.3 APO DG [OS] HSM
+    url: https://thelensdb.com/lenses/sigma-150-500mm-f5-63-apo-dg-os-hsm-2008
+    used_usd: $339–$520
+    variant: false
+apo-dg-os-hsm-50-500mm-f4.5-6.3-2010:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 50-500mm F/4.5-6.3 APO DG OS HSM
+    url: https://thelensdb.com/lenses/sigma-50-500mm-f45-63-apo-dg-os-hsm-2010
+    used_usd: $408–$605
+    variant: false
+apo-ex-dg-hsm-300-800mm-f5.6-2003:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 300-800mm F/5.6 APO EX IF HSM
+    url: https://thelensdb.com/lenses/sigma-300-800mm-f56-apo-ex-if-hsm-2002
+    used_usd: $1,500–$3,500
+    variant: false
+apo-ex-dg-os-hsm-120-300mm-f2.8-2010:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 120-300mm F/2.8 APO EX DG OS HSM
+    url: https://thelensdb.com/lenses/sigma-120-300mm-f28-apo-ex-dg-os-hsm-2010
+    used_usd: $900–$2,750
+    variant: false
+apo-ex-dg-os-hsm-70-200mm-f2.8-2010:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 70-200mm F/2.8 APO EX DG OS HSM
+    url: https://thelensdb.com/lenses/sigma-70-200mm-f28-apo-ex-dg-os-hsm-2010
+    used_usd: $371–$590
+    variant: false
+apo-ex-if-hsm-120-300mm-f2.8-2002:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 120-300mm F/2.8 APO EX DG HSM
+    url: https://thelensdb.com/lenses/sigma-120-300mm-f28-apo-ex-dg-hsm-2005
+    used_usd: $700–$1,400
+    variant: true
+apo-ex-os-80-400mm-f4.5-5.6-2003:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 80-400mm F/4.5-5.6 APO EX DG OS
+    url: https://thelensdb.com/lenses/sigma-80-400mm-f45-56-apo-ex-dg-os-2005
+    used_usd: $250–$350
+    variant: false
+apo-ex-rf-hsm-50-500mm-f4-6.3-2000:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 50-500mm F/4-6.3 APO EX RF [HSM]
+    url: https://thelensdb.com/lenses/sigma-50-500mm-f4-63-apo-ex-rf-hsm-2000
+    used_usd: $256–$410
+    variant: false
+apo-macro-180mm-f2.8-1996:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 180mm F/2.8 APO Macro ZEN
+    url: https://thelensdb.com/lenses/sigma-180mm-f28-apo-macro-zen-1990
+    used_usd: $255–$1,090
+    variant: false
+apo-macro-180mm-f5.6-1990:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 180mm F/5.6 APO UC Macro ZEN
+    url: https://thelensdb.com/lenses/sigma-180mm-f56-apo-uc-macro-zen-1990
+    used_usd: $140
+    variant: false
+apo-macro-400mm-f5.6-1990:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 400mm F/5.6 APO Macro ZEN
+    url: https://thelensdb.com/lenses/sigma-400mm-f56-apo-macro-zen-1994
+    used_usd: $85–$200
+    variant: false
+apo-macro-70-300mm-f4-5.6-1998:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 70-300mm F/4-5.6 APO Macro II
+    url: https://thelensdb.com/lenses/sigma-70-300mm-f4-56-apo-macro-ii-2003
+    used_usd: $45–$120
+    variant: true
+apo-macro-ex-dg-os-hsm-180mm-f2.8-2012:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 180mm F/2.8 APO EX DG OS HSM Macro
+    url: https://thelensdb.com/lenses/sigma-180mm-f28-apo-ex-dg-os-hsm-macro-2012
+    used_usd: $350–$845
+    variant: false
+apo-tele-macro-300mm-f4-1990:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 300mm F/4 APO Tele Macro HSM ZEN
+    url: https://thelensdb.com/lenses/sigma-300mm-f4-apo-tele-macro-hsm-zen-1997
+    used_usd: $109–$150
+    variant: false
+aspherical-18-35mm-f3.5-4.5-1998:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 18-35mm F/3.5-4.5 Aspherical ZEN
+    url: https://thelensdb.com/lenses/sigma-18-35mm-f35-45-aspherical-zen-1994
+    used_usd: $48–$139
+    variant: false
+aspherical-28-105mm-f2.8-4-1997:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 28-105mm F/2.8-4 Aspherical ZEN
+    url: https://thelensdb.com/lenses/sigma-28-105mm-f28-4-aspherical-zen-1996
+    used_usd: $40–$59
+    variant: false
+aspherical-28-90mm-f3.5-5.6-1990u:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 28-90mm F/3.5-5.6 Aspherical Macro
+    url: https://thelensdb.com/lenses/sigma-28-90mm-f35-56-aspherical-macro
+    used_usd: $19–$40
+    variant: false
+aspherical-hf-24-70mm-f3.5-5.6-1999:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 24-70mm F/3.5-5.6 Aspherical HF
+    url: https://thelensdb.com/lenses/sigma-24-70mm-f35-56-aspherical-hf-2001
+    used_usd: $36–$60
+    variant: false
+aspherical-if-24-135mm-f2.8-4.5-1999:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 24-135mm F/2.8-4.5
+    url: https://thelensdb.com/lenses/sigma-24-135mm-f28-45-2003
+    used_usd: $120–$200
+    variant: false
+aspherical-if-28-105mm-f3.8-5.6-1999:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 28-105mm F/3.8-5.6 Aspherical IF UC-III ZEN
+    url: https://thelensdb.com/lenses/sigma-28-105mm-f38-56-aspherical-if-uc-iii-zen-1999
+    used_usd: $33–$50
+    variant: false
+aspherical-macro-28-80mm-f3.5-5.6-1996:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 28-80mm F/3.5-5.6 Aspherical Macro II HF
+    url: https://thelensdb.com/lenses/sigma-28-80mm-f35-56-aspherical-macro-ii-hf-2000
+    used_usd: $19–$70
+    variant: false
+dc-18-200mm-f3.5-6.3-2005:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 18-200mm F/3.5-6.3 DC
+    url: https://thelensdb.com/lenses/sigma-18-200mm-f35-63-dc-2005
+    used_usd: $63–$125
+    variant: false
+dc-18-50mm-f3.5-5.6-2004:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 18-50mm F/3.5-5.6 DC
+    url: https://thelensdb.com/lenses/sigma-18-50mm-f35-56-dc-2003
+    used_usd: $25–$80
+    variant: true
+dc-55-200mm-f4-5.6-2004:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 55-200mm F/4-5.6 DC HSM
+    url: https://thelensdb.com/lenses/sigma-55-200mm-f4-56-dc-hsm-2007
+    used_usd: $40–$64
+    variant: false
+dc-art-17-40mm-f1.8-2025:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 17-40mm F/1.8 DC | A
+    url: https://thelensdb.com/lenses/sigma-17-40mm-f18-dc-a-2025
+    used_usd: $750–$868
+    variant: false
+dc-contemporary-12mm-f1.4-2025:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 12mm F1.4 DC Contemporary
+    url: https://thelensdb.com/lenses/sigma-12mm-f1-4-dc-contemporary
+    used_usd: $435–$550
+    variant: false
+dc-contemporary-15mm-f1.4-2026:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 15mm F/1.4 DC | C
+    url: https://thelensdb.com/lenses/sigma-15mm-f14-dc-c-2026
+    used_usd: $410–$579
+    variant: false
+dc-dn-contemporary-10-18mm-f2.8-2023:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 10-18mm F/2.8 DC DN | C
+    url: https://thelensdb.com/lenses/sigma-10-18mm-f28-dc-dn-c-2023
+    used_usd: $520–$618
+    variant: false
+dc-dn-contemporary-16mm-f1.4-2017:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 16mm F/1.4 DC DN | C
+    url: https://thelensdb.com/lenses/sigma-16mm-f14-dc-dn-c-2017
+    used_usd: $229–$322
+    variant: false
+dc-dn-contemporary-18-50mm-f2.8-2021:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 18-50mm F/2.8 DC DN | C
+    url: https://thelensdb.com/lenses/sigma-18-50mm-f28-dc-dn-c-2021
+    used_usd: $425–$525
+    variant: false
+dc-dn-contemporary-23mm-f1.4-2023:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 23mm F/1.4 DC DN | C
+    url: https://thelensdb.com/lenses/sigma-23mm-f14-dc-dn-c-2023
+    used_usd: $340–$449
+    variant: false
+dc-dn-contemporary-30mm-f1.4-2016:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 30mm F/1.4 DC DN | C
+    url: https://thelensdb.com/lenses/sigma-30mm-f14-dc-dn-c-2016
+    used_usd: $200–$282
+    variant: false
+dc-dn-contemporary-56mm-f1.4-2018:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 56mm F/1.4 DC DN | C
+    url: https://thelensdb.com/lenses/sigma-56mm-f14-dc-dn-c-2018
+    used_usd: $270–$359
+    variant: false
+dc-hsm-8-16mm-f4.5-5.6-2010:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 8-16mm F/4.5-5.6 DC HSM
+    url: https://thelensdb.com/lenses/sigma-8-16mm-f45-56-dc-hsm-2010
+    used_usd: $125–$234
+    variant: false
+dc-hsm-art-18-35mm-f1.8-2013:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 18-35mm F/1.8 DC HSM | A
+    url: https://thelensdb.com/lenses/sigma-18-35mm-f18-dc-hsm-a-2013
+    used_usd: $370–$468
+    variant: false
+dc-hsm-art-30mm-f1.4-2013:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 30mm F/1.4 DC HSM | A
+    url: https://thelensdb.com/lenses/sigma-30mm-f14-dc-hsm-a-2013
+    used_usd: $160–$230
+    variant: false
+dc-hsm-art-50-100mm-f1.8-2016:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 50-100mm F/1.8 DC HSM | A
+    url: https://thelensdb.com/lenses/sigma-50-100mm-f18-dc-hsm-a-2016
+    used_usd: $550–$900
+    variant: false
+dc-if-18-125mm-f3.5-5.6-2004:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 18-125mm F/3.5-5.6 DC
+    url: https://thelensdb.com/lenses/sigma-18-125mm-f35-56-dc-2004
+    used_usd: $40–$84
+    variant: false
+dc-macro-17-70mm-f2.8-4.5-2005:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 17-70mm F/2.8-4.5 DC Macro HSM
+    url: https://thelensdb.com/lenses/sigma-17-70mm-f28-45-dc-macro-hsm-2007
+    used_usd: $104–$200
+    variant: false
+dc-macro-os-hsm-17-70mm-f2.8-4-2009:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 17-70mm F/2.8-4 DC Macro OS HSM
+    url: https://thelensdb.com/lenses/sigma-17-70mm-f28-4-dc-macro-os-hsm-2009
+    used_usd: $50–$260
+    variant: false
+dc-macro-os-hsm-18-250mm-f3.5-6.3-2012:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 18-250mm F/3.5-6.3 DC Macro [OS] HSM
+    url: https://thelensdb.com/lenses/sigma-18-250mm-f35-63-dc-macro-os-hsm-2012
+    used_usd: $28–$200
+    variant: false
+dc-macro-os-hsm-contemporary-17-70mm-f2.8-4-2013:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 17-70mm F/2.8-4 DC Macro (OS) HSM | C
+    url: https://thelensdb.com/lenses/sigma-17-70mm-f28-4-dc-macro-hsm-c-2012
+    used_usd: $104–$219
+    variant: false
+dc-macro-os-hsm-contemporary-18-200mm-f3.5-6.3-2014:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 18-200mm F/3.5-6.3 DC Macro [OS] HSM | C
+    url: https://thelensdb.com/lenses/sigma-18-200mm-f35-63-dc-macro-os-hsm-c-2014
+    used_usd: $60–$226
+    variant: false
+dc-macro-os-hsm-contemporary-18-300mm-f3.5-6.3-2014:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 18-300mm F/3.5-6.3 DC Macro [OS] HSM | C
+    url: https://thelensdb.com/lenses/sigma-18-300mm-f35-63-dc-macro-os-hsm-c-2014
+    used_usd: $250–$379
+    variant: false
+dc-os-18-200mm-f3.5-6.3-2006:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 18-200mm F/3.5-6.3 DC OS HSM
+    url: https://thelensdb.com/lenses/sigma-18-200mm-f35-63-dc-os-hsm-2007
+    used_usd: $62–$140
+    variant: false
+dc-os-contemporary-16-300mm-f3.5-6.7-2025:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 16-300mm F/3.5-6.7 DC OS | C
+    url: https://thelensdb.com/lenses/sigma-16-300mm-f35-67-dc-os-c-2025
+    used_usd: $550–$630
+    variant: false
+dc-os-contemporary-50-120mm-f2.8-2026:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 50-120mm F2.8 DC OS
+    url: https://thelensdb.com/lenses/sigma-50-120mm-f2-8-dc-os
+    used_usd: $780
+    variant: false
+dc-os-hsm-18-125mm-f3.8-5.6-2008:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 18-125mm F/3.8-5.6 DC [OS] HSM
+    url: https://thelensdb.com/lenses/sigma-18-125mm-f38-56-dc-os-hsm-2008
+    used_usd: $60–$109
+    variant: false
+dc-os-hsm-18-250mm-f3.5-6.3-2009:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 18-250mm F/3.5-6.3 DC OS HSM
+    url: https://thelensdb.com/lenses/sigma-18-250mm-f35-63-dc-os-hsm-2009
+    used_usd: $96–$174
+    variant: false
+dc-os-hsm-18-50mm-f2.8-4.5-2009:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 18-50mm F/2.8-4.5 DC OS HSM
+    url: https://thelensdb.com/lenses/sigma-18-50mm-f28-45-dc-os-hsm-2009
+    used_usd: $89–$202
+    variant: false
+dc-os-hsm-50-200mm-f4-5.6-2009:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 50-200mm F/4-5.6 DC OS HSM
+    url: https://thelensdb.com/lenses/sigma-50-200mm-f4-56-dc-os-hsm-2009
+    used_usd: $32–$78
+    variant: false
+dg-28-300mm-f3.5-6.3-2002:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 28-300mm F/3.5-6.3 Aspherical IF
+    url: https://thelensdb.com/lenses/sigma-28-300mm-f35-63-aspherical-if-2002
+    used_usd: $50–$140
+    variant: false
+dg-art-135mm-f1.4-2025:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 135mm F1.4 DG Art
+    url: https://thelensdb.com/lenses/sigma-135mm-f1-4-dg-art
+    used_usd: $1,480–$1,750
+    variant: false
+dg-contemporary-20-200mm-f3.5-6.3-2025:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 20-200mm F/3.5-6.3 DG | C
+    url: https://thelensdb.com/lenses/sigma-20-200mm-f35-63-dg-c-2025
+    used_usd: $726–$830
+    variant: false
+dg-contemporary-20-60mm-f2.8-4-2026:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 20-60mm F2.8-4 DG Contemporary
+    url: https://thelensdb.com/lenses/sigma-20-60mm-f2-8-4-dg-contemporary
+    used_usd: $705–$785
+    variant: false
+dg-dn-art-14-24mm-f2.8-2019:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 14-24mm F/2.8 DG DN | A
+    url: https://thelensdb.com/lenses/sigma-14-24mm-f28-dg-dn-a-2019
+    used_usd: $745–$1,030
+    variant: false
+dg-dn-art-14mm-f1.4-2023:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 14mm F/1.4 DG DN | A
+    url: https://thelensdb.com/lenses/sigma-14mm-f14-dg-dn-a-2023
+    used_usd: $670–$1,523
+    variant: false
+dg-dn-art-20mm-f1.4-2022:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 20mm F/1.4 DG DN | A
+    url: https://thelensdb.com/lenses/sigma-20mm-f14-dg-dn-a-2022
+    used_usd: $555–$750
+    variant: false
+dg-dn-art-24-70mm-f2.8-2019:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 24-70mm F/2.8 DG DN | A
+    url: https://thelensdb.com/lenses/sigma-24-70mm-f28-dg-dn-a-2019
+    used_usd: $171–$950
+    variant: false
+dg-dn-art-24mm-f1.4-2022:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 24mm F/1.4 DG DN | A
+    url: https://thelensdb.com/lenses/sigma-24mm-f14-dg-dn-a-2022
+    used_usd: $450–$615
+    variant: false
+dg-dn-art-28-105mm-f2.8-2024:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 28-105mm F2.8 DG DN | Art
+    url: https://thelensdb.com/lenses/sigma-28-105mm-f2-8-dg-dn-art
+    used_usd: $1,234–$1,499
+    variant: false
+dg-dn-art-28-45mm-f1.8-2024:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 28-45mm F/1.8 DG DN | A
+    url: https://thelensdb.com/lenses/sigma-28-45mm-f18-dg-dn-a-2024
+    used_usd: $940–$1,199
+    variant: false
+dg-dn-art-35mm-f1.2-2019:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 35mm F/1.2 DG DN | A
+    url: https://thelensdb.com/lenses/sigma-35mm-f12-dg-dn-a-2019
+    used_usd: $599–$750
+    variant: false
+dg-dn-art-35mm-f1.4-2021:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 35mm F/1.4 DG DN | A
+    url: https://thelensdb.com/lenses/sigma-35mm-f14-dg-dn-a-2021
+    used_usd: $479–$617
+    variant: false
+dg-dn-art-50mm-f1.2-2024:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 50mm F/1.2 DG DN | A
+    url: https://thelensdb.com/lenses/sigma-50mm-f12-dg-dn-a-2024
+    used_usd: $885–$1,320
+    variant: false
+dg-dn-art-50mm-f1.4-2023:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 50mm F/1.4 DG DN | A
+    url: https://thelensdb.com/lenses/sigma-50mm-f14-dg-dn-a-2023
+    used_usd: $619–$845
+    variant: false
+dg-dn-art-85mm-f1.4-2020:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 85mm F1.4 DG HSM Art (L-mount)
+    url: https://thelensdb.com/lenses/sigma-85mm-f1-4-dg-hsm-art-l-mount
+    used_usd: $409–$791
+    variant: false
+dg-dn-contemporary-16-28mm-f2.8-2022:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 16-28mm F/2.8 DG DN | C
+    url: https://thelensdb.com/lenses/sigma-16-28mm-f28-dg-dn-c-2022
+    used_usd: $625–$757
+    variant: false
+dg-dn-contemporary-17mm-f4-2023:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 17mm F/4 DG DN | C
+    url: https://thelensdb.com/lenses/sigma-17mm-f4-dg-dn-c-2023
+    used_usd: $355–$734
+    variant: false
+dg-dn-contemporary-20mm-f2-2022:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 20mm F/2 DG DN | C
+    url: https://thelensdb.com/lenses/sigma-20mm-f2-dg-dn-c-2022
+    used_usd: $356–$580
+    variant: false
+dg-dn-contemporary-24mm-f2-2021:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 24mm F/2 DG DN | C
+    url: https://thelensdb.com/lenses/sigma-24mm-f2-dg-dn-c-2021
+    used_usd: $315–$420
+    variant: false
+dg-dn-contemporary-24mm-f3.5-2020:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 24mm F/3.5 DG DN | C
+    url: https://thelensdb.com/lenses/sigma-24mm-f35-dg-dn-c-2020
+    used_usd: $250–$379
+    variant: false
+dg-dn-contemporary-28-70mm-f2.8-2021:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 28-70mm F/2.8 DG DN | C
+    url: https://thelensdb.com/lenses/sigma-28-70mm-f28-dg-dn-c-2021
+    used_usd: $489–$649
+    variant: false
+dg-dn-contemporary-35mm-f2-2020:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 35mm F/2 DG DN | C
+    url: https://thelensdb.com/lenses/sigma-35mm-f2-dg-dn-c-2020
+    used_usd: $419–$480
+    variant: false
+dg-dn-contemporary-45mm-f2.8-2019:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 45mm F/2.8 DG DN | C
+    url: https://thelensdb.com/lenses/sigma-45mm-f28-dg-dn-c-2019
+    used_usd: $249–$370
+    variant: false
+dg-dn-contemporary-50mm-f2-2023:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 50mm F/2 DG DN | C
+    url: https://thelensdb.com/lenses/sigma-50mm-f2-dg-dn-c-2023
+    used_usd: $415–$575
+    variant: false
+dg-dn-contemporary-65mm-f2-2020:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 65mm F/2 DG DN | C
+    url: https://thelensdb.com/lenses/sigma-65mm-f2-dg-dn-c-2020
+    used_usd: $370–$485
+    variant: false
+dg-dn-contemporary-90mm-f2.8-2021:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 90mm F/2.8 DG DN | C
+    url: https://thelensdb.com/lenses/sigma-90mm-f28-dg-dn-c-2021
+    used_usd: $379–$483
+    variant: false
+dg-dn-diagonal-fisheye-art-15mm-f1.4-2024:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 15mm F1.4 DG DN Art
+    url: https://thelensdb.com/lenses/sigma-15mm-f1-4-dg-dn-art
+    used_usd: $716–$1,550
+    variant: false
+dg-dn-ii-art-24-70mm-f2.8-2024:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 24-70mm F/2.8 DG DN II | A
+    url: https://thelensdb.com/lenses/sigma-24-70mm-f28-dg-dn-ii-a-2024
+    used_usd: $950–$1,166
+    variant: false
+dg-dn-macro-art-105mm-f2.8-2020:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 105mm F/2.8 DG DN Macro | A
+    url: https://thelensdb.com/lenses/sigma-105mm-f28-dg-dn-macro-a-2020
+    used_usd: $455–$554
+    variant: false
+dg-dn-os-contemporary-100-400mm-f5-6.3-2020:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 100-400mm F/5-6.3 DG DN OS | C
+    url: https://thelensdb.com/lenses/sigma-100-400mm-f5-63-dg-dn-os-c-2020
+    used_usd: $625–$729
+    variant: false
+dg-dn-os-sports-150-600mm-f5-6.3-2021:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 150-600mm F/5-6.3 DG DN OS | S
+    url: https://thelensdb.com/lenses/sigma-150-600mm-f5-63-dg-dn-os-s-2021
+    used_usd: $999–$1,155
+    variant: false
+dg-dn-os-sports-500mm-f5.6-2024:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 500mm F/5.6 DG DN OS | S
+    url: https://thelensdb.com/lenses/sigma-500mm-f56-dg-dn-os-s-2024
+    used_usd: $1,975–$2,499
+    variant: false
+dg-dn-os-sports-60-600mm-f4.5-6.3-2023:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 60-600mm F/4.5-6.3 DG DN OS | S
+    url: https://thelensdb.com/lenses/sigma-60-600mm-f45-63-dg-dn-os-s-2023
+    used_usd: $1,499–$1,950
+    variant: false
+dg-dn-os-sports-70-200mm-f2.8-2023:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 70-200mm F/2.8 DG DN OS | S
+    url: https://thelensdb.com/lenses/sigma-70-200mm-f28-dg-dn-os-s-2023
+    used_usd: $899–$1,435
+    variant: false
+dg-hsm-art-105mm-f1.4-2018:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 105mm F/1.4 DG HSM | A
+    url: https://thelensdb.com/lenses/sigma-105mm-f14-dg-hsm-a-2018-2
+    used_usd: $840–$1,200
+    variant: false
+dg-hsm-art-12-24mm-f4-2016:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 12-24mm F/4 DG HSM | A
+    url: https://thelensdb.com/lenses/sigma-12-24mm-f4-dg-hsm-a-2016
+    used_usd: $460–$695
+    variant: false
+dg-hsm-art-135mm-f1.8-2017:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 135mm F/1.8 DG HSM | A
+    url: https://thelensdb.com/lenses/sigma-135mm-f18-dg-hsm-a-2017
+    used_usd: $590–$880
+    variant: false
+dg-hsm-art-14-24mm-f2.8-2018:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 14-24mm F/2.8 DG HSM | A
+    url: https://thelensdb.com/lenses/sigma-14-24mm-f28-dg-hsm-a-2018
+    used_usd: $530–$779
+    variant: false
+dg-hsm-art-14mm-f1.8-2017:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 14mm F/1.8 DG HSM | A
+    url: https://thelensdb.com/lenses/sigma-14mm-f18-dg-hsm-a-2017
+    used_usd: $664–$969
+    variant: false
+dg-hsm-art-20mm-f1.4-2015:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 20mm F1.4 DG HSM Art (L-mount)
+    url: https://thelensdb.com/lenses/sigma-20mm-f1-4-dg-hsm-art-l-mount
+    used_usd: $481
+    variant: false
+dg-hsm-art-24-35mm-f2-2015:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 24-35mm F/2 DG HSM | A
+    url: https://thelensdb.com/lenses/sigma-24-35mm-f2-dg-hsm-a-2015
+    used_usd: $320–$500
+    variant: false
+dg-hsm-art-24mm-f1.4-2015:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 24mm F1.4 DG HSM Art (L-mount)
+    url: https://thelensdb.com/lenses/sigma-24mm-f1-4-dg-hsm-art-l-mount
+    used_usd: $532–$580
+    variant: false
+dg-hsm-art-28mm-f1.4-2019:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 28mm F1.4 DG HSM Art (L-mount)
+    url: https://thelensdb.com/lenses/sigma-28mm-f1-4-dg-hsm-art-l-mount
+    used_usd: $455–$600
+    variant: false
+dg-hsm-art-35mm-f1.4-2012:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 35mm F1.4 DG HSM Art
+    url: https://thelensdb.com/lenses/sigma-35mm-f1-4-dg-hsm-art
+    used_usd: $320–$445
+    variant: false
+dg-hsm-art-40mm-f1.4-2018:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 40mm F1.4 DG HSM Art (L-mount)
+    url: https://thelensdb.com/lenses/sigma-40mm-f1-4-dg-hsm-art-l-mount
+    used_usd: $550–$1,399
+    variant: false
+dg-hsm-art-50mm-f1.4-2014:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 50mm F1.4 DG HSM Art (L-mount)
+    url: https://thelensdb.com/lenses/sigma-50mm-f1-4-dg-hsm-art-l-mount
+    used_usd: $387–$500
+    variant: false
+dg-hsm-art-85mm-f1.4-2016:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 85mm F/1.4 DG HSM | A
+    url: https://thelensdb.com/lenses/sigma-85mm-f14-dg-hsm-a-2016
+    used_usd: $479–$1,199
+    variant: false
+dg-ii-art-35mm-f1.2-2025:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 35mm F/1.2 DG II | A
+    url: https://thelensdb.com/lenses/sigma-35mm-f12-dg-ii-a-2025
+    used_usd: $1,341–$1,380
+    variant: false
+dg-ii-art-35mm-f1.4-2026:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 35mm F/1.4 DG II | A
+    url: https://thelensdb.com/lenses/sigma-35mm-f14-dg-ii-a-2026
+    used_usd: $815–$975
+    variant: false
+dg-macro-art-70mm-f2.8-2018:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 70mm F2.8 DG Macro Art (L-mount)
+    url: https://thelensdb.com/lenses/sigma-70mm-f2-8-dg-macro-art-l-mount
+    used_usd: $316–$396
+    variant: false
+dg-os-70-300mm-f4-5.6-2009:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 70-300mm F/4-5.6 DG OS
+    url: https://thelensdb.com/lenses/sigma-70-300mm-f4-56-dg-os-2009
+    used_usd: $40–$160
+    variant: false
+dg-os-hsm-art-24-105mm-f4-2013:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 24-105mm F/4 DG (OS) HSM | A
+    url: https://thelensdb.com/lenses/sigma-24-105mm-f4-dg-hsm-a-2013
+    used_usd: $337–$521
+    variant: false
+dg-os-hsm-art-24-70mm-f2.8-2017:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 24-70mm F/2.8 DG OS HSM | A
+    url: https://thelensdb.com/lenses/sigma-24-70mm-f28-dg-os-hsm-a-2017
+    used_usd: $629–$895
+    variant: false
+dg-os-hsm-contemporary-100-400mm-f5-6.3-2017:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 100-400mm F/5-6.3 DG OS HSM | C
+    url: https://thelensdb.com/lenses/sigma-100-400mm-f5-63-dg-os-hsm-c-2017
+    used_usd: $516–$700
+    variant: false
+dg-os-hsm-contemporary-150-600mm-f5-6.3-2015:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 150-600mm F/5-6.3 DG OS HSM | C
+    url: https://thelensdb.com/lenses/sigma-150-600mm-f5-63-dg-os-hsm-c-2014
+    used_usd: $689–$980
+    variant: false
+dg-os-hsm-sports-120-300mm-f2.8-2013:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 120-300mm F/2.8 DG OS HSM | S
+    url: https://thelensdb.com/lenses/sigma-120-300mm-f28-dg-os-hsm-s-2012
+    used_usd: $1,749–$2,750
+    variant: false
+dg-os-hsm-sports-150-600mm-f5-6.3-2014:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 150-600mm F/5-6.3 DG OS HSM | S
+    url: https://thelensdb.com/lenses/sigma-150-600mm-f5-63-dg-os-hsm-s-2014
+    used_usd: $670–$1,100
+    variant: false
+dg-os-hsm-sports-500mm-f4-2016:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 500mm F/4 DG OS HSM | S
+    url: https://thelensdb.com/lenses/sigma-500mm-f4-dg-os-hsm-s-2016
+    used_usd: $1,600–$3,500
+    variant: false
+dg-os-hsm-sports-60-600mm-f4.5-6.3-2018:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 60-600mm F/4.5-6.3 DG OS HSM | S
+    url: https://thelensdb.com/lenses/sigma-60-600mm-f45-63-dg-os-hsm-s-2018
+    used_usd: $1,297–$1,799
+    variant: false
+dg-os-hsm-sports-70-200mm-f2.8-2018:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 70-200mm F/2.8 DG OS HSM | S
+    url: https://thelensdb.com/lenses/sigma-70-200mm-f28-dg-os-hsm-s-2018
+    used_usd: $769–$1,100
+    variant: false
+dg-os-sports-200mm-f2-2025:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 200mm F/2 DG OS | S
+    url: https://thelensdb.com/lenses/sigma-200mm-f2-dg-os-s-2025
+    used_usd: $2,925
+    variant: false
+dg-os-sports-300-600mm-f4-2025:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 300-600mm F/4 DG OS | S
+    url: https://thelensdb.com/lenses/sigma-300-600mm-f4-dg-os-s-2025
+    used_usd: $5,800–$5,999
+    variant: false
+dl-100-300mm-f4.5-6.7-1995:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 100-300mm F/4.5-6.7 UC ZEN
+    url: https://thelensdb.com/lenses/sigma-100-300mm-f45-67-uc-zen-1997
+    used_usd: $16–$55
+    variant: false
+dl-35-80mm-f4-5.6-1995:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 35-80mm F/4-5.6 DL ZEN
+    url: https://thelensdb.com/lenses/sigma-35-80mm-f4-56-dl-zen-1990
+    used_usd: $17–$32
+    variant: false
+dl-75-300mm-f4-5.6-1992:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma MF 75-300mm F/4-5.6 DL ZEN
+    url: https://thelensdb.com/lenses/sigma-mf-75-300mm-f4-56-dl-zen-1992
+    used_usd: $16–$70
+    variant: false
+dl-macro-70-300mm-f4-5.6-1997:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 70-300mm F/4-5.6 APO Macro ZEN
+    url: https://thelensdb.com/lenses/sigma-70-300mm-f4-56-apo-macro-zen-1994
+    used_usd: $30–$73
+    variant: false
+dn-art-60mm-f2.8-2013:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 60mm F/2.8 DN | A
+    url: https://thelensdb.com/lenses/sigma-60mm-f28-dn-a-2013
+    used_usd: $79–$135
+    variant: false
+dp1-merrill-19mm-f2.8-2012:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 19mm F/2.8 DN | A
+    url: https://thelensdb.com/lenses/sigma-19mm-f28-dn-a-2013
+    used_usd: $75–$159
+    variant: true
+dp2-merrill-30mm-f2.8-2012:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 30mm F/2.8 DN | A
+    url: https://thelensdb.com/lenses/sigma-30mm-f28-dn-a-2013
+    used_usd: $50–$130
+    variant: true
+ex-apo-hsm-300mm-f2.8-1997:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 300mm F/2.8 APO EX DG [HSM]
+    url: https://thelensdb.com/lenses/sigma-300mm-f28-apo-ex-dg-hsm-2005
+    used_usd: $999–$1,300
+    variant: true
+ex-apo-hsm-500mm-f4.5-1997:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 500mm F/4.5 APO EX DG [HSM]
+    url: https://thelensdb.com/lenses/sigma-500mm-f45-apo-ex-dg-hsm-2005
+    used_usd: $400–$830
+    variant: true
+ex-apo-hsm-70-200mm-f2.8-1998:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 70-200mm F/2.8 APO EX [HSM]
+    url: https://thelensdb.com/lenses/sigma-70-200mm-f28-apo-ex-hsm-1998
+    used_usd: $240–$400
+    variant: false
+ex-apo-hsm-800mm-f5.6-1998:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 800mm F/5.6 APO EX [HSM]
+    url: https://thelensdb.com/lenses/sigma-800mm-f56-apo-ex-hsm-1999
+    used_usd: $1,416–$2,800
+    variant: false
+ex-apo-if-hsm-100-300mm-f4-2002:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 100-300mm F/4 APO EX IF [HSM]
+    url: https://thelensdb.com/lenses/sigma-100-300mm-f4-apo-ex-if-hsm-2000
+    used_usd: $186–$400
+    variant: false
+ex-apo-macro-if-180mm-f3.5-2000:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 180mm F/3.5 APO EX DG [HSM] Macro
+    url: https://thelensdb.com/lenses/sigma-180mm-f35-apo-ex-dg-hsm-macro-2005
+    used_usd: $170–$280
+    variant: true
+ex-aspherical-28-70mm-f2.8-1998:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 28-70mm F/2.8 EX DG
+    url: https://thelensdb.com/lenses/sigma-28-70mm-f28-ex-dg-2004
+    used_usd: $125–$200
+    variant: true
+ex-aspherical-28mm-f1.8-1995:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 28mm F/1.8 EX DG Aspherical Macro
+    url: https://thelensdb.com/lenses/sigma-28mm-f18-ex-dg-aspherical-macro-2000
+    used_usd: $130–$205
+    variant: true
+ex-aspherical-hsm-14mm-f2.8-1999:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 14mm F/2.8 EX Aspherical HSM
+    url: https://thelensdb.com/lenses/sigma-14mm-f28-ex-aspherical-hsm-1998
+    used_usd: $145–$230
+    variant: false
+ex-aspherical-hsm-17-35mm-f2.8-4-1999:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 17-35mm F/2.8-4 EX DG [HSM]
+    url: https://thelensdb.com/lenses/sigma-17-35mm-f28-4-ex-dg-hsm-2003
+    used_usd: $95–$165
+    variant: true
+ex-dc-18-50mm-f2.8-2005:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 18-50mm F/2.8 EX DC Macro HSM
+    url: https://thelensdb.com/lenses/sigma-18-50mm-f28-ex-dc-macro-hsm-2007
+    used_usd: $90–$140
+    variant: false
+ex-dc-hsm-10-20mm-f3.5-2009:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 10-20mm F/3.5 EX DC HSM
+    url: https://thelensdb.com/lenses/sigma-10-20mm-f35-ex-dc-hsm-2009
+    used_usd: $75–$170
+    variant: false
+ex-dc-hsm-10-20mm-f4-5.6-2005:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 10-20mm F/4-5.6 EX DC [HSM]
+    url: https://thelensdb.com/lenses/sigma-10-20mm-f4-56-ex-dc-hsm-2005
+    used_usd: $30–$122
+    variant: false
+ex-dc-hsm-10mm-f2.8-2007:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 10mm F/2.8 EX DC HSM Fisheye
+    url: https://thelensdb.com/lenses/sigma-10mm-f28-ex-dc-hsm-fisheye-2007
+    used_usd: $185–$233
+    variant: false
+ex-dc-hsm-30mm-f1.4-2005:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 30mm F/1.4 EX DC (HSM)
+    url: https://thelensdb.com/lenses/sigma-30mm-f14-ex-dc-2005
+    used_usd: $114–$153
+    variant: false
+ex-dc-hsm-4.5mm-f2.8-2007:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 4.5mm F/2.8 EX DC Fisheye HSM
+    url: https://thelensdb.com/lenses/sigma-45mm-f28-ex-dc-fisheye-hsm-2007
+    used_usd: $200–$473
+    variant: false
+ex-dc-hsm-apo-50-150mm-f2.8-2006:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 50-150mm F/2.8 APO EX DC HSM
+    url: https://thelensdb.com/lenses/sigma-50-150mm-f28-apo-ex-dc-hsm-2006
+    used_usd: $243–$390
+    variant: false
+ex-dc-os-hsm-17-50mm-f2.8-2010:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 17-50mm F/2.8 EX DC [OS] HSM
+    url: https://thelensdb.com/lenses/sigma-17-50mm-f28-ex-dc-os-hsm-2010
+    used_usd: $198–$256
+    variant: false
+ex-dc-os-hsm-apo-50-150mm-f2.8-2011:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 50-150mm F/2.8 APO EX DC OS HSM
+    url: https://thelensdb.com/lenses/sigma-50-150mm-f28-apo-ex-dc-os-hsm-2011
+    used_usd: $240–$417
+    variant: false
+ex-dg-24-60mm-f2.8-2005:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 24-60mm F/2.8 EX DG
+    url: https://thelensdb.com/lenses/sigma-24-60mm-f28-ex-dg-2004
+    used_usd: $130–$195
+    variant: false
+ex-dg-8mm-f3.5-2004:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 8mm F/3.5 EX DG Fisheye
+    url: https://thelensdb.com/lenses/sigma-8mm-f35-ex-dg-fisheye-2006
+    used_usd: $125–$380
+    variant: false
+ex-dg-apo-macro-hsm-150mm-f2.8-2004:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 150mm F/2.8 APO EX DG HSM Macro
+    url: https://thelensdb.com/lenses/sigma-150mm-f28-apo-ex-dg-hsm-macro-2004
+    used_usd: $220–$395
+    variant: false
+ex-dg-aspherical-15-30mm-f3.5-4.5-2002:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 15-30mm F/3.5-4.5 EX DG Aspherical IF
+    url: https://thelensdb.com/lenses/sigma-15-30mm-f35-45-ex-dg-aspherical-if-2001
+    used_usd: $77–$126
+    variant: false
+ex-dg-aspherical-20-40mm-f2.8-2001:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 20-40mm F/2.8 EX DG Aspherical IF
+    url: https://thelensdb.com/lenses/sigma-20-40mm-f28-ex-dg-aspherical-if-2001
+    used_usd: $102–$145
+    variant: false
+ex-dg-aspherical-hsm-12-24mm-f4.5-5.6-2003:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 12-24mm F/4.5-5.6 EX DG Aspherical [HSM]
+    url: https://thelensdb.com/lenses/sigma-12-24mm-f45-56-ex-dg-aspherical-hsm-2003
+    used_usd: $120–$181
+    variant: false
+ex-dg-aspherical-macro-24mm-f1.8-2001:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 24mm F/1.8 EX DG Aspherical Macro
+    url: https://thelensdb.com/lenses/sigma-24mm-f18-ex-dg-aspherical-macro-2000
+    used_usd: $112–$160
+    variant: false
+ex-dg-aspherical-rf-20mm-f1.8-2000:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 20mm F/1.8 EX DG Aspherical RF
+    url: https://thelensdb.com/lenses/sigma-20mm-f18-ex-dg-aspherical-rf-2000
+    used_usd: $113–$199
+    variant: false
+ex-dg-hsm-24-70mm-f2.8-2008:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 24-70mm F/2.8 EX DG IF HSM
+    url: https://thelensdb.com/lenses/sigma-24-70mm-f28-ex-dg-if-hsm-2008
+    used_usd: $319–$442
+    variant: false
+ex-dg-hsm-50mm-f1.4-2008:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 50mm F/1.4 EX DG HSM
+    url: https://thelensdb.com/lenses/sigma-50mm-f14-ex-dg-hsm-2008
+    used_usd: $100–$201
+    variant: false
+ex-dg-hsm-85mm-f1.4-2010:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 85mm F/1.4 EX DG HSM
+    url: https://thelensdb.com/lenses/sigma-85mm-f14-ex-dg-hsm-2010
+    used_usd: $250–$490
+    variant: false
+ex-dg-macro-24-70mm-f2.8-2002:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 24-70mm F/2.8 EX DG Macro
+    url: https://thelensdb.com/lenses/sigma-24-70mm-f28-ex-dg-macro-2004
+    used_usd: $199–$346
+    variant: false
+ex-dg-macro-70mm-f2.8-2006:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 70mm F/2.8 EX DG Macro
+    url: https://thelensdb.com/lenses/sigma-70mm-f28-ex-dg-macro-2006
+    used_usd: $160–$250
+    variant: false
+ex-dg-os-hsm-apo-macro-150mm-f2.8-2010:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 150mm F/2.8 APO EX DG OS HSM Macro
+    url: https://thelensdb.com/lenses/sigma-150mm-f28-apo-ex-dg-os-hsm-macro-2010
+    used_usd: $253–$480
+    variant: false
+ex-dg-os-hsm-macro-105mm-f2.8-2011:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 105mm F/2.8 DG OS HSM Macro
+    url: https://thelensdb.com/lenses/sigma-105mm-f28-dg-os-hsm-macro-2011
+    used_usd: $265–$375
+    variant: false
+ex-dn-19mm-f2.8-2012:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 19mm F/2.8 EX DN
+    url: https://thelensdb.com/lenses/sigma-19mm-f28-ex-dn-2012
+    used_usd: $82–$130
+    variant: false
+ex-dn-30mm-f2.8-2012:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 30mm F/2.8 EX DN
+    url: https://thelensdb.com/lenses/sigma-30mm-f28-ex-dn-2012
+    used_usd: $65–$136
+    variant: false
+ex-fisheye-15mm-f2.8-1995:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma MF 15mm F/2.8 Fisheye
+    url: https://thelensdb.com/lenses/sigma-mf-15mm-f28-fisheye-1990
+    used_usd: $153–$220
+    variant: false
+ex-macro-105mm-f2.8-1998:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 105mm F/2.8 EX Macro
+    url: https://thelensdb.com/lenses/sigma-105mm-f28-ex-macro-1998
+    used_usd: $119–$360
+    variant: false
+filtermatic-18mm-f2.8-1981:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma MF 18mm F/2.8 Filtermatic
+    url: https://thelensdb.com/lenses/sigma-mf-18mm-f28-filtermatic-1978
+    used_usd: $125–$225
+    variant: false
+filtermatic-fisheye-16mm-f2.8-1980:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma MF 16mm F/2.8 Filtermatic Fisheye Multi-Coated
+    url: https://thelensdb.com/lenses/sigma-mf-16mm-f28-filtermatic-fisheye-multi-coated-1980
+    used_usd: $93–$200
+    variant: false
+fisheye-12mm-f8-1968:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma MF 12mm F/8 Fisheye
+    url: https://thelensdb.com/lenses/sigma-mf-12mm-f8-fisheye-1968
+    used_usd: $135–$150
+    variant: false
+fisheye-8mm-f4-1985:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma MF 8mm F/4 Circular Fisheye
+    url: https://thelensdb.com/lenses/sigma-mf-8mm-f4-circular-fisheye-1988
+    used_usd: $115–$260
+    variant: false
+high-speed-zoom-80-200mm-f3.5-4-1982:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma MF 80-200mm F/3.5-4 Multi-Coated
+    url: https://thelensdb.com/lenses/sigma-mf-80-200mm-f35-4-multi-coated-1980
+    used_usd: $19–$60
+    variant: false
+hyperzoom-aspherical-if-28-200mm-f3.5-5.6-1998:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 28-200mm F/3.5-5.6 Aspherical IF Macro
+    url: https://thelensdb.com/lenses/sigma-28-200mm-f35-56-aspherical-if-macro-2001
+    used_usd: $30–$85
+    variant: false
+if-macro-28-135mm-f3.8-5.6-2000:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 28-135mm F/3.8-5.6 Aspherical IF Macro
+    url: https://thelensdb.com/lenses/sigma-28-135mm-f38-56-aspherical-if-macro-2000
+    used_usd: $25–$89
+    variant: false
+ii-dc-os-hsm-18-200mm-f3.5-6.3-2011:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 18-200mm F/3.5-6.3 DC [OS] HSM II
+    url: https://thelensdb.com/lenses/sigma-18-200mm-f35-63-dc-os-hsm-ii-2011
+    used_usd: $32–$158
+    variant: false
+ii-dg-hsm-12-24mm-f4.5-5.6-2011:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 12-24mm F/4.5-5.6 DG HSM II
+    url: https://thelensdb.com/lenses/sigma-12-24mm-f45-56-dg-hsm-ii-2011
+    used_usd: $119–$244
+    variant: false
+macro-90mm-f2.8-1988:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma MF 90mm F/2.8 Macro
+    url: https://thelensdb.com/lenses/sigma-mf-90mm-f28-macro-1988
+    used_usd: $60–$85
+    variant: false
+mf-120-300mm-f5.6-1975:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma-XQ MF 120-300mm F/5.6
+    url: https://thelensdb.com/lenses/sigma-xq-mf-120-300mm-f56-1975
+    used_usd: $45
+    variant: false
+mf-135mm-f3.5-1981:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma MF 135mm F/3.5 Multi-Coated
+    url: https://thelensdb.com/lenses/sigma-mf-135mm-f35-multi-coated-1981
+    used_usd: $20–$30
+    variant: false
+mf-18mm-f3.5-1992:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 18mm F/3.5 ZEN
+    url: https://thelensdb.com/lenses/sigma-18mm-f35-zen-1992
+    used_usd: $69
+    variant: false
+mf-200mm-f3.5-1976:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma[-XQ] MF 200mm F/3.5
+    url: https://thelensdb.com/lenses/sigma-xq-mf-200mm-f35-1976
+    used_usd: $13–$92
+    variant: false
+mf-28-200mm-f3.8-5.6-1993:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma MF 28-200mm F/3.8-5.6
+    url: https://thelensdb.com/lenses/sigma-mf-28-200mm-f38-56-1993
+    used_usd: $25–$54
+    variant: false
+mf-28-200mm-f4-5.6-1986:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 28-200mm F/4-5.6
+    url: https://thelensdb.com/lenses/sigma-28-200mm-f4-56-1986
+    used_usd: $11–$59
+    variant: false
+mf-28-50mm-f2.8-3.5-1981:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma MF 28-50mm F/2.8-3.5
+    url: https://thelensdb.com/lenses/sigma-mf-28-50mm-f28-35-1981
+    used_usd: $20–$50
+    variant: false
+mf-28-70mm-f3.5-4.5-1988:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 28-70mm F/3.5-4.5
+    url: https://thelensdb.com/lenses/sigma-28-70mm-f35-45-1988
+    used_usd: $15–$35
+    variant: false
+mf-35-135mm-f3.5-4.5-1984:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma MF 35-135mm F/3.5-4.5 Multi-Coated III
+    url: https://thelensdb.com/lenses/sigma-mf-35-135mm-f35-45-multi-coated-iii-1984
+    used_usd: $6–$40
+    variant: false
+mf-35-70mm-f3.5-4.5-1988:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 35-70mm F/3.5-4.5 "Master"
+    url: https://thelensdb.com/lenses/sigma-35-70mm-f35-45-master-1988
+    used_usd: $15–$120
+    variant: false
+mf-70-210mm-f4-5.6-1987:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 70-210mm F/4-5.6
+    url: https://thelensdb.com/lenses/sigma-70-210mm-f4-56-1987
+    used_usd: $9–$30
+    variant: false
+mf-70-230mm-f4.5-1975:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma-XQ MF 70-230mm F/4.5 Multi-Coated
+    url: https://thelensdb.com/lenses/sigma-xq-mf-70-230mm-f45-multi-coated-1975
+    used_usd: $30–$55
+    variant: false
+mf-75-200mm-f2.8-3.5-1985:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 75-200mm F/2.8-3.5
+    url: https://thelensdb.com/lenses/sigma-75-200mm-f28-35-1986
+    used_usd: $19–$45
+    variant: false
+mf-75-200mm-f3.8-1987:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma MF 75-200mm F/3.8 Multi-Coated
+    url: https://thelensdb.com/lenses/sigma-mf-75-200mm-f38-multi-coated-1987
+    used_usd: $25–$30
+    variant: false
+mf-75-250mm-f4-5-1979:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma MF 75-250mm F/4-5 Multi-Coated
+    url: https://thelensdb.com/lenses/sigma-mf-75-250mm-f4-5-multi-coated-1979
+    used_usd: $10–$55
+    variant: false
+mf-80-200mm-f3.5-1975:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma MF 80-200mm F/3.5 Multi-Coated
+    url: https://thelensdb.com/lenses/sigma-mf-80-200mm-f35-multi-coated
+    used_usd: $13–$60
+    variant: false
+mf-80-200mm-f4.5-5.6-1985:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma MF 80-200mm F/4.5-5.6
+    url: https://thelensdb.com/lenses/sigma-mf-80-200mm-f45-56-1985
+    used_usd: $11–$35
+    variant: false
+mf-i-28-80mm-f3.5-4.5-1980:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma MF 28-80mm F/3.5-4.5 [I]
+    url: https://thelensdb.com/lenses/sigma-mf-28-80mm-f35-45-i-1980
+    used_usd: $16–$35
+    variant: false
+mf-ia-70-210mm-f4-5.6-1989:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma MF 70-210mm F/4-5.6 UC-II ZEN
+    url: https://thelensdb.com/lenses/sigma-mf-70-210mm-f4-56-uc-ii-zen-1995
+    used_usd: $14–$45
+    variant: false
+mf-ii-28-85mm-f3.5-4.5-1982:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma MF 28-85mm F/3.5-4.5 Multi-Coated II
+    url: https://thelensdb.com/lenses/sigma-mf-28-85mm-f35-45-multi-coated-ii-1982
+    used_usd: $20–$40
+    variant: false
+mf-ii-35-105mm-f3.5-4.5-1982:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma MF 35-105mm F/3.5-4.5 II
+    url: https://thelensdb.com/lenses/sigma-mf-35-105mm-f35-45-ii-1982
+    used_usd: $25–$37
+    variant: false
+mf-ii-55-200mm-f4-5.6-1987:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 55-200mm F/4-5.6 II
+    url: https://thelensdb.com/lenses/sigma-55-200mm-f4-56-ii-1987
+    used_usd: $40–$54
+    variant: false
+mf-iii-28-84mm-f3.5-4.5-1984:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma MF 28-84mm F/3.5-4.5 III
+    url: https://thelensdb.com/lenses/sigma-mf-28-84mm-f35-45-iii-1984
+    used_usd: $6–$28
+    variant: false
+mini-wide-ii-28mm-f2.8-1984:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma MF 28mm F/2.8 H.L.
+    url: https://thelensdb.com/lenses/sigma-mf-28mm-f28-hl-1984
+    used_usd: $30–$50
+    variant: false
+minitel-200mm-f4-1961:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma[-XQ] MF [Minitel] 200mm F/4 [Multi-Coated]
+    url: https://thelensdb.com/lenses/sigma-xq-mf-minitel-200mm-f4-multi-coated-1971
+    used_usd: $19–$52
+    variant: false
+mirror-1000mm-f13.5-1978:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma MF 1000mm F/13.5 Mirror
+    url: https://thelensdb.com/lenses/sigma-mf-1000mm-f135-mirror-1981
+    used_usd: $70–$300
+    variant: false
+mirror-400mm-f5.6-1982:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma MF 400mm F/5.6 Mirror Telephoto Multi Coated
+    url: https://thelensdb.com/lenses/sigma-mf-400mm-f56-mirror-telephoto-multi-coated-1982
+    used_usd: $60–$140
+    variant: false
+mirror-600mm-f8-1978:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma MF 600mm F/8 Mirror
+    url: https://thelensdb.com/lenses/sigma-mf-600mm-f8-mirror-1979
+    used_usd: $73–$150
+    variant: false
+mirror-600mm-f8-1986:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma MF 600mm F/8 Mirror Telephoto Multi-Coated ZEN
+    url: https://thelensdb.com/lenses/sigma-mf-600mm-f8-mirror-telephoto-multi-coated-zen-1986
+    used_usd: $70–$170
+    variant: false
+mirror-ultratelephoto-500mm-f4-1977:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma MF 500mm F/4 Mirror
+    url: https://thelensdb.com/lenses/sigma-mf-500mm-f4-mirror
+    used_usd: $475
+    variant: false
+mirror-ultratelephoto-500mm-f8-1968:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma[-XQ] 500mm F/8 Mirror (Spiratone Mirror-Ultratel)
+    url: https://thelensdb.com/lenses/sigma-xq-500mm-f8-mirror-1967
+    used_usd: $22–$100
+    variant: false
+pantel-300mm-f5.6-1975:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma[-Z] Pantel 300mm F/5.6
+    url: https://thelensdb.com/lenses/sigma-z-pantel-300mm-f56-1975
+    used_usd: $13–$46
+    variant: false
+sigma-14mm-f3.5-1983:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma MF 14mm F/3.5 ZEN
+    url: https://thelensdb.com/lenses/sigma-mf-14mm-f35-zen-1991
+    used_usd: $85–$96
+    variant: false
+sigma-21-35mm-f3.5-4.2-1988:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma MF 21-35mm F/3.5-4.2 Multi-Coated II
+    url: https://thelensdb.com/lenses/sigma-mf-21-35mm-f35-42-multi-coated-ii-1984
+    used_usd: $26–$70
+    variant: false
+sigma-28-70mm-f2.8-1993:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma MF 28-70mm F/2.8 ZEN
+    url: https://thelensdb.com/lenses/sigma-mf-28-70mm-f28-zen-1992
+    used_usd: $130–$140
+    variant: false
+sigma-28-70mm-f2.8-4-1996:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 28-70mm F/2.8-4 UC
+    url: https://thelensdb.com/lenses/sigma-28-70mm-f28-4-uc-1995
+    used_usd: $8–$48
+    variant: false
+sigma-sigma-macro-multi-coated-1-2-8-50-mm-m42-1961u:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma MF 50mm F/2.8 Macro
+    url: https://thelensdb.com/lenses/sigma-mf-50mm-f28-macro-1988
+    used_usd: $80–$144
+    variant: false
+sigma-sigma-pantel-1-2-8-135-mm-m42-1961u:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma[-XQ] [Telemax] MF 135mm F/2.8
+    url: https://thelensdb.com/lenses/sigma-xq-telemax-mf-135mm-f28-1971
+    used_usd: $17–$36
+    variant: false
+sigmatel-135mm-f1.8-1970:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigmatel / Sigma-XQ MF 135mm F/1.8 [Multi-Coated]
+    url: https://thelensdb.com/lenses/sigmatel-sigma-xq-mf-135mm-f18-multi-coated-1972
+    used_usd: $143–$150
+    variant: false
+super-wide-24mm-f2.8-1980:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma MF 24mm F/2.8 Super Wide
+    url: https://thelensdb.com/lenses/sigma-mf-24mm-f28-super-wide-1981
+    used_usd: $31–$139
+    variant: false
+super-wide-ii-24mm-f2.8-1983:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma MF 24mm F/2.8 Super Wide II
+    url: https://thelensdb.com/lenses/sigma-mf-24mm-f28-super-wide-ii-1988
+    used_usd: $44–$150
+    variant: false
+tc-1401-1.4x-2014:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma Tele Converter TC-1401
+    url: https://thelensdb.com/lenses/sigma-tele-converter-tc-1401-2014
+    used_usd: $130–$170
+    variant: false
+tc-1411-1.4x-2019:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma Tele Converter TC-1411
+    url: https://thelensdb.com/lenses/sigma-tele-converter-tc-1411-2020
+    used_usd: $250–$300
+    variant: false
+telephoto-400mm-f5.6-1975:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma[-XQ] MF 400mm F/5.6 Multi-Coated
+    url: https://thelensdb.com/lenses/sigma-xq-mf-400mm-f56-multi-coated-1976
+    used_usd: $50–$115
+    variant: false
+uc-24-50mm-f4-5.6-1990:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma MF 24-50mm F/4-5.6 UC ZEN
+    url: https://thelensdb.com/lenses/sigma-mf-24-50mm-f4-56-uc-zen-1990
+    used_usd: $24–$37
+    variant: false
+uc-24-70mm-f3.5-5.6-1994:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma 24-70mm F/3.5-5.6 Aspherical UC
+    url: https://thelensdb.com/lenses/sigma-24-70mm-f35-56-aspherical-uc-1994
+    used_usd: $25–$100
+    variant: false
+uc-28-105mm-f4-5.6-1994:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma MF 28-105mm F/4-5.6 UC ZEN
+    url: https://thelensdb.com/lenses/sigma-mf-28-105mm-f4-56-uc-zen-1993
+    used_usd: $20–$40
+    variant: false
+uc-28-200mm-f3.8-5.6-1996:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma 28-200mm F/3.8-5.6 Aspherical UC
+    url: https://thelensdb.com/lenses/sigma-28-200mm-f38-56-aspherical-uc-1996
+    used_usd: $15–$45
+    variant: false
+uc-28-70mm-f3.5-4-1989:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 28-70mm F/3.5-4 UC ZEN
+    url: https://thelensdb.com/lenses/sigma-28-70mm-f35-4-uc-zen-1989
+    used_usd: $40
+    variant: false
+uc-28-70mm-f3.5-4.5-1991:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 28-70mm F/3.5-4.5 UC ZEN
+    url: https://thelensdb.com/lenses/sigma-28-70mm-f35-45-uc-zen-1989
+    used_usd: $13–$40
+    variant: false
+uc-35-135mm-f4-5.6-1993:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 35-135mm F/4-5.6 UC ZEN
+    url: https://thelensdb.com/lenses/sigma-35-135mm-f4-56-uc-zen-1990
+    used_usd: $30
+    variant: false
+uc-70-210mm-f4-5.6-1991:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma MF 70-210mm F/4-5.6 APO UC ZEN
+    url: https://thelensdb.com/lenses/sigma-mf-70-210mm-f4-56-apo-uc-zen-1992
+    used_usd: $9–$35
+    variant: false
+xq-18mm-f3.2-1975:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma[-XQ] [Widerama] MF 18mm F/3.2 (Spiratone)
+    url: https://thelensdb.com/lenses/sigma-xq-widerama-mf-18mm-f32-1972
+    used_usd: $35–$94
+    variant: false
+xq-300mm-f4-1975:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma[-XQ] [Macrotel] MF 300mm F/4
+    url: https://thelensdb.com/lenses/sigma-xq-macrotel-mf-300mm-f4-1972
+    used_usd: $99–$150
+    variant: false
+xq-filtermatic-24mm-f2.8-1975:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma[-XQ] MF 24mm F/2.8 Filtermatic
+    url: https://thelensdb.com/lenses/sigma-xq-mf-24mm-f28-filtermatic-1972
+    used_usd: $10–$97
+    variant: false
+xq-filtermatic-28mm-f2.8-1975:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma-Z MF 28mm F/2.8
+    url: https://thelensdb.com/lenses/sigma-z-mf-28mm-f28-1975
+    used_usd: $20–$40
+    variant: false
+xq-filtermatic-fisheye-16mm-f2.8-1975:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma[-XQ] MF 16mm F/2.8 Filtermatic Fisheye Multi-Coated
+    url: https://thelensdb.com/lenses/sigma-xq-mf-16mm-f28-filtermatic-fisheye-multi-coated-1973
+    used_usd: $90–$200
+    variant: false
+xq-macro-100mm-f2.8-1975:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma[-XQ] MF 100mm F/2.8 Multi-Coated Macro
+    url: https://thelensdb.com/lenses/sigma-xq-mf-100mm-f28-multi-coated-macro-1972
+    used_usd: $58–$130
+    variant: false
+xq-macro-55mm-f2.8-1975:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma[-XQ] MF 55mm F/2.8 Macro
+    url: https://thelensdb.com/lenses/sigma-xq-mf-55mm-f28-macro-1973
+    used_usd: $70–$109
+    variant: false
+xq-mini-zoom-macro-39-80mm-f3.5-1977:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma-XQ MF 39-80mm F/3.5
+    url: https://thelensdb.com/lenses/sigma-xq-mf-39-80mm-f35-1975
+    used_usd: $13–$40
+    variant: false
+zoom-100-200mm-f4.5-1978:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma MF 100-200mm F/4.5
+    url: https://thelensdb.com/lenses/sigma-mf-100-200mm-f45-1979
+    used_usd: $18–$29
+    variant: false
+zoom-28-80mm-f3.5-4.5-1985:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma MF 28-80mm F/3.5-4.5 [II]
+    url: https://thelensdb.com/lenses/sigma-mf-28-80mm-f35-45-ii-1987
+    used_usd: $25–$70
+    variant: false
+zoom-35-70mm-f2.8-4-1984:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma MF 35-70mm F/2.8-4 Multi-Coated "Master"
+    url: https://thelensdb.com/lenses/sigma-mf-35-70mm-f28-4-multi-coated-master-1983
+    used_usd: $20–$40
+    variant: false
+zoom-beta-ii-60-200mm-f4-5.6-1986:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sigma 60-200mm F/4-5.6
+    url: https://thelensdb.com/lenses/sigma-60-200mm-f4-56-1986
+    used_usd: $12–$125
+    variant: false
+zoom-delta-ii-70-250mm-f3.5-4.5-1983:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma MF 70-250mm F/3.5-4.5 II
+    url: https://thelensdb.com/lenses/sigma-mf-70-250mm-f35-45-ii-1982
+    used_usd: $30–$60
+    variant: false
+zoom-gamma-21-35mm-f3.5-4-1979:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sigma MF 21-35mm F/3.5-4 Multi-Coated
+    url: https://thelensdb.com/lenses/sigma-mf-21-35mm-f35-4-multi-coated-1979
+    used_usd: $70
+    variant: false
+zoom-kappa-iii-75-210mm-f3.5-4.5-1983:
+  thelensdb:
+    date: '2026-12-05'
+    name: Sigma MF 75-210mm F/3.5-4.5 III
+    url: https://thelensdb.com/lenses/sigma-mf-75-210mm-f35-45-iii-1985
+    used_usd: $15–$133
+    variant: false

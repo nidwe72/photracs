@@ -1,0 +1,413 @@
+hexanon-100mm-f2.8-1962:
+  thelensdb:
+    date: '2026-12-06'
+    name: Konishiroku Hexanon 100mm F/2.8
+    url: https://thelensdb.com/lenses/konishiroku-hexanon-100mm-f28-1960
+    used_usd: $60–$149
+    variant: false
+hexanon-135mm-f2.8-f-1960:
+  thelensdb:
+    date: '2026-12-06'
+    name: Konishiroku Hexanon 135mm F/2.8
+    url: https://thelensdb.com/lenses/konishiroku-hexanon-135mm-f28-1960
+    used_usd: $246
+    variant: false
+hexanon-135mm-f3.5-1962:
+  thelensdb:
+    date: '2026-12-06'
+    name: Konishiroku Hexanon 135mm F/3.5
+    url: https://thelensdb.com/lenses/konishiroku-hexanon-135mm-f35-1960
+    used_usd: $20–$60
+    variant: false
+hexanon-200mm-f3.5-preset-1962:
+  thelensdb:
+    date: '2026-12-06'
+    name: Konishiroku Hexanon 200mm F/3.5
+    url: https://thelensdb.com/lenses/konishiroku-hexanon-200mm-f35-1960
+    used_usd: $15–$111
+    variant: false
+hexanon-35mm-f2-f-1960:
+  thelensdb:
+    date: '2026-12-06'
+    name: Konishiroku Hexanon 35mm F/2
+    url: https://thelensdb.com/lenses/konishiroku-hexanon-35mm-f2-1960
+    used_usd: $175–$1,500
+    variant: false
+hexanon-35mm-f2.8-1962:
+  thelensdb:
+    date: '2026-12-06'
+    name: Konishiroku Hexanon 35mm F/2.8
+    url: https://thelensdb.com/lenses/konishiroku-hexanon-35mm-f28-1960
+    used_usd: $50–$160
+    variant: true
+hexanon-400mm-f4.5-1962:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Hexanon [ARM] 400mm F/4.5 Type 1
+    url: https://thelensdb.com/lenses/konica-hexanon-arm-400mm-f45-type-1-1965
+    used_usd: $290
+    variant: false
+hexanon-50mm-f1.9-ltm-1955:
+  thelensdb:
+    date: '2026-12-06'
+    name: Konishiroku HEXANON 50mm F/1.9 LSM
+    url: https://thelensdb.com/lenses/konishiroku-hexanon-50mm-f19-lsm-1956
+    used_usd: $309–$773
+    variant: false
+hexanon-50mm-f2-1962:
+  thelensdb:
+    date: '2026-12-06'
+    name: Konishiroku HEXANON 50mm F/2
+    url: https://thelensdb.com/lenses/konishiroku-hexanon-50mm-f2-1960
+    used_usd: $350–$550
+    variant: false
+hexanon-52mm-f1.4-f-1960:
+  thelensdb:
+    date: '2026-12-06'
+    name: Konishiroku HEXANON 52mm F/1.4 [II]
+    url: https://thelensdb.com/lenses/konishiroku-hexanon-52mm-f14-ii
+    used_usd: $271–$317
+    variant: false
+hexanon-52mm-f1.8-1962:
+  thelensdb:
+    date: '2026-12-06'
+    name: Konishiroku Hexanon (Hexar) 52mm F/1.8
+    url: https://thelensdb.com/lenses/konishiroku-hexanon-52mm-f18
+    used_usd: $20–$67
+    variant: false
+hexanon-800mm-f8-1962:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica HEXANON 800mm F/8
+    url: https://thelensdb.com/lenses/konica-hexanon-800mm-f8-1960
+    used_usd: $1,134
+    variant: false
+hexanon-85mm-f1.8-1960:
+  thelensdb:
+    date: '2026-12-06'
+    name: Konishiroku Hexanon 85mm F/1.8
+    url: https://thelensdb.com/lenses/konishiroku-hexanon-85mm-f18-1960
+    used_usd: $155–$326
+    variant: false
+hexanon-ar-135mm-f2.5-1973:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Hexanon AR 135mm F/2.5
+    url: https://thelensdb.com/lenses/konica-hexanon-ar-135mm-f25-1973
+    used_usd: $51–$152
+    variant: false
+hexanon-ar-135mm-f3.2-1972:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Hexanon AR 135mm F/3.2
+    url: https://thelensdb.com/lenses/konica-hexanon-ar-135mm-f32-1969
+    used_usd: $20–$50
+    variant: false
+hexanon-ar-135mm-f3.5-1978:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Hexanon AR 135mm F/3.5
+    url: https://thelensdb.com/lenses/konica-hexanon-ar-135mm-f35-1978
+    used_usd: $17–$60
+    variant: false
+hexanon-ar-15mm-f2.8-uc-fisheye-1975:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Hexanon AR 15mm F/2.8 UC Fisheye
+    url: https://thelensdb.com/lenses/konica-hexanon-ar-15mm-f28-uc-fisheye-1975
+    used_usd: $400–$600
+    variant: false
+hexanon-ar-200mm-f4-1981:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Hexanon AR 200mm F/4
+    url: https://thelensdb.com/lenses/konica-hexanon-ar-200mm-f4-1978
+    used_usd: $23–$59
+    variant: false
+hexanon-ar-21mm-f2.8-1980:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Hexanon AR 21mm F/2.8
+    url: https://thelensdb.com/lenses/konica-hexanon-ar-21mm-f28-1979
+    used_usd: $1,000
+    variant: false
+hexanon-ar-21mm-f4-1968:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Hexanon [AR] 21mm F/4
+    url: https://thelensdb.com/lenses/konica-hexanon-ar-21mm-f4-1965
+    used_usd: $158–$339
+    variant: false
+hexanon-ar-24mm-f2.8-1973:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Hexanon AR 24mm F/2.8 [II]
+    url: https://thelensdb.com/lenses/konica-hexanon-ar-24mm-f28-ii-1980
+    used_usd: $110–$290
+    variant: true
+hexanon-ar-28-135mm-f4-4.6-1983:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Zoom-Hexanon AR 28-135mm F/4-4.6
+    url: https://thelensdb.com/lenses/konica-zoom-hexanon-ar-28-135mm-f4-46-1983
+    used_usd: $43–$199
+    variant: false
+hexanon-ar-28mm-f1.8-uc-1978:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Hexanon AR 28mm F/1.8 UC
+    url: https://thelensdb.com/lenses/konica-hexanon-ar-28mm-f18-uc-1975
+    used_usd: $800–$2,068
+    variant: false
+hexanon-ar-28mm-f3.5-1975:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Hexanon AR 28mm F/3.5 [II]
+    url: https://thelensdb.com/lenses/konica-hexanon-ar-28mm-f35-ii-1978
+    used_usd: $38–$80
+    variant: true
+hexanon-ar-28mm-f3.5-ee-1965:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Hexanon [AR] 28mm F/3.5 [I]
+    url: https://thelensdb.com/lenses/konica-hexanon-ar-28mm-f35-i-1965
+    used_usd: $35–$79
+    variant: false
+hexanon-ar-28mm-f3.5-preset-1965:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Hexanon ARP 28mm F/3.5
+    url: https://thelensdb.com/lenses/konica-hexanon-arp-28mm-f35-1965
+    used_usd: $40–$79
+    variant: false
+hexanon-ar-300mm-f4.5-1974:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Hexanon AR 300mm F/4.5
+    url: https://thelensdb.com/lenses/konica-hexanon-ar-300mm-f45-1969
+    used_usd: $36–$279
+    variant: false
+hexanon-ar-300mm-f6.3-1980:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica FL-Hexanon AR 300mm F/6.3
+    url: https://thelensdb.com/lenses/konica-fl-hexanon-ar-300mm-f63-1970
+    used_usd: $930
+    variant: false
+hexanon-ar-35-100mm-f2.8-1974:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Varifocal Hexanon AR 35-100mm F/2.8
+    url: https://thelensdb.com/lenses/konica-varifocal-hexanon-ar-35-100mm-f28-1969
+    used_usd: $159–$390
+    variant: false
+hexanon-ar-35-70mm-f3.5-1979:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Zoom-Hexanon AR 35-70mm F/3.5
+    url: https://thelensdb.com/lenses/konica-zoom-hexanon-ar-35-70mm-f35-1979
+    used_usd: $90–$100
+    variant: false
+hexanon-ar-35-70mm-f3.5-4.5-1985:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Zoom-Hexanon AR 35-70mm F/3.5-4.5
+    url: https://thelensdb.com/lenses/konica-zoom-hexanon-ar-35-70mm-f35-45-1986
+    used_usd: $31–$94
+    variant: false
+hexanon-ar-35-70mm-f4-1981:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Zoom-Hexanon AR 35-70mm F/4
+    url: https://thelensdb.com/lenses/konica-zoom-hexanon-ar-35-70mm-f4-1982
+    used_usd: $83–$88
+    variant: false
+hexanon-ar-35mm-f2.8-1979:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Hexanon AR 35mm F/2.8 [II]
+    url: https://thelensdb.com/lenses/konica-hexanon-ar-35mm-f28-ii-1980
+    used_usd: $50–$125
+    variant: false
+hexanon-ar-40mm-f1.8-1979:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Hexanon AR 40mm F/1.8
+    url: https://thelensdb.com/lenses/konica-hexanon-ar-40mm-f18-1978
+    used_usd: $50–$146
+    variant: false
+hexanon-ar-45-100mm-f3.5-uc-1977:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Zoom-Hexanon AR 45-100mm F/3.5 UC
+    url: https://thelensdb.com/lenses/konica-zoom-hexanon-ar-45-100mm-f35-uc-1976
+    used_usd: $130–$500
+    variant: false
+hexanon-ar-47-100mm-f3.5-1965:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Hexanon Zoom 47-100mm F/3.5
+    url: https://thelensdb.com/lenses/konica-hexanon-zoom-47-100mm-f35-1965
+    used_usd: $169
+    variant: false
+hexanon-ar-50mm-f1.4-1973:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Hexanon AR 50mm F/1.4 Type 1
+    url: https://thelensdb.com/lenses/konica-hexanon-ar-50mm-f14-type-1-1973
+    used_usd: $45–$104
+    variant: false
+hexanon-ar-50mm-f1.7-1973:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Hexanon AR 50mm F/1.7 Type 2
+    url: https://thelensdb.com/lenses/konica-hexanon-ar-50mm-f17-type-2-1976
+    used_usd: $22–$100
+    variant: true
+hexanon-ar-50mm-f1.8-1981:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Hexanon AR 50mm F/1.8
+    url: https://thelensdb.com/lenses/konica-hexanon-ar-50mm-f18-1981
+    used_usd: $21–$70
+    variant: false
+hexanon-ar-55mm-f3.5-macro-1970:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Macro-Hexanon AR 55mm F/3.5
+    url: https://thelensdb.com/lenses/konica-macro-hexanon-ar-55mm-f35-1969
+    used_usd: $52–$90
+    variant: false
+hexanon-ar-57mm-f1.2-1968:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Hexanon AR 57mm F/1.2
+    url: https://thelensdb.com/lenses/konica-hexanon-ar-57mm-f12-1967
+    used_usd: $290–$600
+    variant: false
+hexanon-ar-57mm-f1.4-1966:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Hexanon AR 57mm F/1.4
+    url: https://thelensdb.com/lenses/konica-hexanon-ar-57mm-f14-1967
+    used_usd: $40–$90
+    variant: false
+hexanon-ar-65-135mm-f4-1975:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Zoom-Hexanon AR 65-135mm F/4
+    url: https://thelensdb.com/lenses/konica-zoom-hexanon-ar-65-135mm-f4-1970
+    used_usd: $30–$40
+    variant: false
+hexanon-ar-70-150mm-f4-1981:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Zoom-Hexanon AR 70-150mm F/4
+    url: https://thelensdb.com/lenses/konica-zoom-hexanon-ar-70-150mm-f4-1980
+    used_usd: $19–$50
+    variant: false
+hexanon-ar-80-200mm-f3.5-1968:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Zoom-Hexanon AR 80-200mm F/3.5
+    url: https://thelensdb.com/lenses/konica-zoom-hexanon-ar-80-200mm-f35-1966
+    used_usd: $23–$47
+    variant: false
+hexanon-ar-80-200mm-f4-1983:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Zoom-Hexanon AR 80-200mm F/4
+    url: https://thelensdb.com/lenses/konica-zoom-hexanon-ar-80-200mm-f4-1982
+    used_usd: $20–$85
+    variant: false
+hexanon-ar-80-200mm-f4-uc-1976:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Zoom-Hexanon AR 80-200mm F/4 UC
+    url: https://thelensdb.com/lenses/konica-zoom-hexanon-ar-80-200mm-f4-uc-1975
+    used_usd: $25–$85
+    variant: false
+hexanon-ar-80-200mm-f4.5-1984:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Zoom-Hexanon AR 80-200mm F/4.5
+    url: https://thelensdb.com/lenses/konica-zoom-hexanon-ar-80-200mm-f45-1986
+    used_usd: $20–$70
+    variant: false
+hexanon-l-50mm-f2.4-1997:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica HEXANON 50mm F/2.4
+    url: https://thelensdb.com/lenses/konica-hexanon-50mm-f24-1997
+    used_usd: $399–$469
+    variant: false
+hexar-35mm-f2-1993:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica UC-Hexanon 35mm F/2 LSM
+    url: https://thelensdb.com/lenses/konica-uc-hexanon-35mm-f2-lsm-2001
+    used_usd: $330–$2,300
+    variant: false
+hexar-50mm-f3.5-1948:
+  thelensdb:
+    date: '2026-12-06'
+    name: Konishiroku HEXAR 50mm F/3.5 LSM
+    url: https://thelensdb.com/lenses/konishiroku-hexar-50mm-f35-lsm-1955
+    used_usd: $170–$220
+    variant: true
+hexar-ar-1975:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Hexar AR 200mm F/4
+    url: https://thelensdb.com/lenses/konica-hexar-ar-200mm-f4-1975
+    used_usd: $21–$59
+    variant: false
+m-hexanon-21-35mm-f3.4-4-2002:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica M-Hexanon Dual 21-35mm F/3.4-4
+    url: https://thelensdb.com/lenses/konica-m-hexanon-dual-21-35mm-f34-4-2002
+    used_usd: $2,097–$2,731
+    variant: false
+m-hexanon-28mm-f2.8-1999:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica M-Hexanon 28mm F/2.8
+    url: https://thelensdb.com/lenses/konica-m-hexanon-28mm-f28-1999
+    used_usd: $299–$510
+    variant: false
+m-hexanon-35mm-f2-2001:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica M-Hexanon 35mm F/2
+    url: https://thelensdb.com/lenses/konica-m-hexanon-35mm-f2-1999
+    used_usd: $735–$1,037
+    variant: false
+m-hexanon-50mm-f1.2-2001:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica M-Hexanon 50mm F/1.2 Limited
+    url: https://thelensdb.com/lenses/konica-m-hexanon-50mm-f12-limited-2001
+    used_usd: $1,799–$3,200
+    variant: false
+m-hexanon-50mm-f2-1999:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica M-Hexanon 50mm F/2
+    url: https://thelensdb.com/lenses/konica-m-hexanon-50mm-f2-1999
+    used_usd: $400–$540
+    variant: false
+m-hexanon-90mm-f2.8-1999:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica M-Hexanon 90mm F/2.8
+    url: https://thelensdb.com/lenses/konica-m-hexanon-90mm-f28-1999
+    used_usd: $299
+    variant: false
+reflex-hexanon-ar-1000mm-f8-1970:
+  thelensdb:
+    date: '2026-12-05'
+    name: Konica Reflex Hexanon ARM 1000mm F/8
+    url: https://thelensdb.com/lenses/konica-reflex-hexanon-arm-1000mm-f8-1966
+    used_usd: $1,689
+    variant: false

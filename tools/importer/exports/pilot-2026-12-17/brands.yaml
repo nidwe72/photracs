@@ -1,0 +1,105 @@
+export: brands.yaml
+format_version: 1
+generated: '2026-12-17'
+makers:
+- leitz
+- nikon
+- voigtlaender
+- goerz
+- agfa
+records:
+- key: brand:voigtlaender
+  name: Voigtländer
+  ownerships:
+  - company: maker:voigtlaender
+    kind: OWNER
+    from: 1756
+    to: 1972
+    certainty: PROBABLE
+  - company: maker:rollei
+    kind: OWNER
+    from: 1972
+    to: 1999
+    certainty: PROBABLE
+    note: brand at Rollei and others (segment 'Marke bei Rollei und anderen')
+  - company: maker:cosina
+    kind: LICENCE
+    from: 1999
+    certainty: PROBABLE
+    note: Voigtländer brand at Cosina
+  certainty: PROBABLE
+  sources:
+  - url:https://de.wikipedia.org/wiki/Voigtl%C3%A4nder
+skipped:
+- source: maker:aetna-optics
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:albinar
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:astragon
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:beroflex
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:cambron
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:carena
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:computar
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:dda-optics
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:foto-quelle
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:hanimex
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:itorex
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:kawakami
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:kenlock
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:miida
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:mono-werk
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:ohnar
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:opteka
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:optomax
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:panagor
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:pergear
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:porst
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:prinzflex
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:promaster
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:rexatar
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:ritz
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:rokunar
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:sainsonic
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:samigon
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:sears
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:soligor
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:spiratone
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:taika
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:varexon
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:vemar
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:vivitar
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:zodel
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'

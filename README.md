@@ -1,0 +1,37 @@
+# photracs
+
+photracs, the camera and lens catalogue: an application on the cyrodracs
+framework (repository `cyrodracs`). This repository holds the app backend
+(`pom.xml`, package `photracs`), its A migration scripts
+(`src/main/resources/db/migrations-app/`), the framework's Spring tests, the
+app tools in `tools/` (importer, migrations, apply-migrations, config-diff,
+ensure-framework, backup) and `dev-app.sh`.
+
+It lives in the cyrodracs workspace beside its sibling repos (`cyrodracs`,
+`cyrodracs_frontend`, `cyrodracs_docs`, `photracs_tests_ui`) and the
+database folder `cyrodracs_db/`. Documentation: `cyrodracs_docs`
+(Administrator and Developer Guide).
+
+Status: imported, not yet rewired. Until the next steps of the repo split
+(blocks E/F in `cyrodracs_docs`, `specs/specifications.md`) the scripts here
+still expect the old place `cyrodracs/photracs/`; use that copy until then.
+
+## History
+
+This repository started as a plain copy (decision EH = A, no history
+rewrite) of the folder `photracs/` of the repository `cyrodracs`
+(github.com/nidwe72/cyrodracs) at commit
+`b543dda191b80968c4b106e82b91a207bcb85e7e` (repo split, phase E1,
+2026-12-19). Every imported file has the same git blob id as its source.
+Added beside the import: the Maven wrapper (`mvnw`, `mvnw.cmd`,
+`.mvn/wrapper/maven-wrapper.properties`) and `.gitattributes` from the root
+of `cyrodracs` at the same commit, plus `.gitignore` and this README.
+
+Old paths: `cyrodracs/photracs/<path>` is now `<path>` here (for example
+`cyrodracs/photracs/tools/importer/` is `tools/importer/`). Before phase
+S4c1 the app code lived in the `cyrodracs` tree itself (package
+`sciens.cyrodracs.camera`, then `photracs.model`). The earlier history is
+in the `cyrodracs` repository:
+
+    git -C cyrodracs log -- photracs/
+    git -C cyrodracs log --follow -- photracs/<path>

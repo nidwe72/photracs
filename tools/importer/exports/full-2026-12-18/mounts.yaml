@@ -1,0 +1,1991 @@
+export: mounts.yaml
+format_version: 1
+generated: '2026-12-17'
+makers:
+- 7artisans
+- a-schacht
+- accura
+- adlenar
+- aetna-optics
+- agfa
+- agilux
+- albinar
+- aldis
+- angenieux
+- arax
+- arco
+- arsenal
+- artizlab
+- artra-lab
+- astragon
+- astrhori
+- astro-berlin
+- astronar
+- atlas-lens-co
+- auzoux
+- avenon
+- balbreck
+- bausch-lomb
+- beck
+- beijing-camera-factory
+- belomo
+- berner
+- beroflex
+- berthiot
+- bezu-hausser
+- bolco
+- boyer
+- braun
+- brightin-star
+- burr
+- c-friedrich
+- cambron
+- canon
+- carena
+- carl-zeiss-jena
+- carl-zeiss-oberkochen
+- cauchoix
+- celestron
+- century-precision-optics
+- chadwick
+- chevalier
+- chinon
+- cima-kogaku
+- clement-gilmer
+- coastal-optics
+- colas
+- color-dennor
+- computar
+- cooke
+- corfield
+- cosina
+- crown
+- dallmeyer
+- dancer
+- darlot
+- dda-optics
+- degen
+- derogy
+- dietzler
+- digital-king
+- dj-optical
+- dk-optic
+- dr-weth
+- druopta
+- duboscq
+- dulens
+- duplouich
+- elgeet
+- elionar
+- emil-busch
+- enna
+- ernemann
+- farrand
+- fed
+- feinmess-dresden
+- filotecnica-salmoiraghi
+- fos
+- foto-quelle
+- francais
+- fritsch
+- fujifilm
+- funleader
+- gasc-charconnet
+- geekster
+- goerz
+- graf
+- gray
+- grubb
+- gundlach
+- hanimex
+- hanovia
+- harrison-schnitzer
+- hartblei
+- hartnack
+- hasselblad
+- hensoldt
+- hermagis
+- hexatar
+- holmes-booth-haydens
+- horne-thornthwaite
+- hoya
+- ib-e-optics
+- ica
+- ichizuka
+- ihagee
+- ilex
+- irix
+- isco
+- itorex
+- jarret
+- jintu
+- kalimar
+- kamlan
+- kase
+- kawakami
+- kenko
+- kenlock
+- kerlee
+- kern
+- kilfitt
+- kinoptik
+- kinoshita
+- kipon
+- kiron
+- kiyohara-kogaku
+- kmz
+- kobori
+- koch-paris
+- kodak
+- kol
+- komura
+- konica
+- korea-optical
+- koristka
+- kowa
+- kranz
+- krauss
+- kristall
+- kruess
+- kuhnert
+- kurt-kuehn
+- kw-praktica
+- kyocera
+- laack
+- lailens
+- lancaster
+- laowa
+- lee-works
+- leitmeyr
+- leitz
+- lemardeley
+- lena
+- lensbaby
+- leotax
+- lerebours-secretan
+- light-lens-lab
+- lomo
+- lomography
+- ludwig-lausa
+- lzos
+- makina
+- mamiya
+- mandler
+- maugey
+- meike
+- meyer-optik
+- miida
+- millet
+- minolta
+- minox
+- miranda
+- mitake
+- mono-werk
+- monolens
+- morrison
+- mr-ding-studio
+- ms-optics
+- mueller-wetzig
+- neewer
+- nehring
+- nicca
+- nikon
+- ninet
+- nisi
+- nittoh
+- norita
+- novoflex
+- officine-galileo
+- ofunar
+- ohnar
+- oip
+- old-delft
+- olympus
+- om-digital
+- omfa
+- opl
+- opteka
+- optis
+- optomax
+- ozunon
+- panagor
+- panasonic
+- peace-lens-atelier
+- pentax
+- pergear
+- perken-son-rayment
+- perkin-elmer
+- perseo
+- petri
+- phase-one
+- phenix
+- piesker
+- pinkham-smith
+- plagniol
+- plaubel
+- ploessl
+- polar-solaron
+- porst
+- prinzflex
+- promaster
+- questar
+- radiguet-massiot
+- reichert
+- rexatar
+- ricoh
+- rietzschel
+- risespray
+- ritz
+- roach
+- rockstar
+- rodenstock
+- roeschlein
+- rokunar
+- rollei
+- ross
+- roussel
+- ruo-optik
+- sagem
+- sainsonic
+- salmoiraghi
+- samigon
+- samsung
+- samyang
+- san-giorgio
+- schneider-kreuznach
+- schulze-bartels
+- schulze-billerbeck
+- scientific-lens
+- scovill
+- seagull
+- sears
+- sg-image
+- shepherd
+- shew
+- sigma
+- sima
+- sirui
+- slater
+- slr-magic
+- soligor
+- solinon
+- songraw
+- sony
+- spectros
+- spencer
+- spiratone
+- squire
+- staeble
+- steinheil
+- sugaya
+- sun-optical
+- sunex
+- super-cine-retro
+- suter
+- swift
+- taika
+- tamron
+- tanaka
+- tewe
+- thypoch
+- tokina
+- tomioka
+- topcon
+- trixar
+- ttartisan
+- uca
+- ulanzi
+- valdai
+- vallantin
+- varexon
+- vemar
+- viltrox
+- vivitar
+- voigtlaender
+- waechter
+- waldstein
+- waterworth
+- watson
+- wilhelm-will
+- wirgin
+- wollensak
+- wray
+- yamasaki
+- yashica
+- yasuhara
+- yongnuo
+- yus
+- zeiss-ikon
+- zentmayer
+- zenza-bronica
+- zhongyi
+- zion
+- zodel
+- zomz
+- zoomar
+- zuiho
+- zunow
+skipped:
+- source: mount:cine
+  reason: 'pseudo-mount deleted by photracs: its lenses go to mount:unknown with an application area'
+- source: mount:enlarger
+  reason: 'pseudo-mount deleted by photracs: its lenses go to mount:unknown with an application area'
+- source: mount:interchangeable
+  reason: 'pseudo-mount deleted by photracs: its lenses go to mount:unknown with an application area'
+- source: mount:projection
+  reason: 'pseudo-mount deleted by photracs: its lenses go to mount:unknown with an application area'
+records:
+- key: mount:adapt-a-matic
+  name: Adapt-A-Matic
+  kind: ADAPTER_SYSTEM
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: adapt-a-matic#unknown
+    name: unknown
+- key: mount:adaptall
+  name: Tamron Adaptall
+  kind: ADAPTER_SYSTEM
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: adaptall#unknown
+    name: unknown
+- key: mount:agiflex
+  name: Agiflex
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: agiflex#unknown
+    name: unknown
+- key: mount:alpa
+  name: Alpa
+  kind: BAYONET
+  default_format: format:24x36
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: alpa#unknown
+    name: unknown
+- key: mount:altix
+  name: Altix
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: altix#unknown
+    name: unknown
+- key: mount:ambi-silette
+  name: Agfa Ambi-Silette
+  kind: BAYONET
+  producer: maker:agfa
+  from: 1957
+  default_format: format:24x36
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: from
+    certainty: PROBABLE
+    sources: []
+    note: year from knowhowAi lines data (first camera of the system)
+  note: Year from the camera Ambi-Silette (knowhowAi lines/agfa.yaml).
+  generations:
+  - key: ambi-silette#unknown
+    name: unknown
+- key: mount:argus-c3
+  name: Argus C3
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: argus-c3#unknown
+    name: unknown
+- key: mount:asahiflex
+  name: Asahiflex (M37)
+  kind: THREAD
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: asahiflex#unknown
+    name: unknown
+- key: mount:bronica-etr
+  name: Bronica ETR
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: bronica-etr#unknown
+    name: unknown
+- key: mount:bronica-gs
+  name: Bronica GS-1
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: bronica-gs#unknown
+    name: unknown
+- key: mount:bronica-rf645
+  name: Bronica RF645
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: bronica-rf645#unknown
+    name: unknown
+- key: mount:bronica-s
+  name: Bronica S/S2/EC
+  kind: BAYONET
+  default_format: format:6x6
+  certainty: PROBABLE
+  sources:
+  - url:https://en.wikipedia.org/wiki/Bronica
+  note: Zenza Bronica S/S2/EC focusing-helicoid bayonet; Nikkor lenses for it are in the Nikon catalogue.
+  generations:
+  - key: bronica-s#unknown
+    name: unknown
+- key: mount:bronica-sq
+  name: Bronica SQ
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: bronica-sq#unknown
+    name: unknown
+- key: mount:canon-ac
+  name: Canon AC (T80)
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: canon-ac#unknown
+    name: unknown
+- key: mount:canon-ef
+  name: Canon EF
+  kind: BAYONET
+  flange_mm: 44.0
+  from: 1987
+  to: ongoing
+  default_format: format:24x36
+  certainty: PROBABLE
+  sources:
+  - url:https://en.wikipedia.org/wiki/Canon_EF_lens_mount
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: canon-ef#unknown
+    name: unknown
+- key: mount:canon-ef-m
+  name: Canon EF-M
+  kind: BAYONET
+  flange_mm: 18.0
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: canon-ef-m#unknown
+    name: unknown
+- key: mount:canon-ef-s
+  name: Canon EF-S
+  kind: BAYONET
+  flange_mm: 44.0
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: canon-ef-s#unknown
+    name: unknown
+- key: mount:canon-ex
+  name: Canon EX (interchangeable front element)
+  kind: UNKNOWN
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: canon-ex#unknown
+    name: unknown
+- key: mount:canon-fd
+  name: Canon FD
+  kind: BAYONET
+  flange_mm: 42.0
+  from: 1971
+  to: 1992
+  default_format: format:24x36
+  certainty: PROBABLE
+  sources:
+  - url:https://en.wikipedia.org/wiki/Canon_FD_lens_mount
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: canon-fd#unknown
+    name: unknown
+- key: mount:canon-fl
+  name: Canon FL
+  kind: BAYONET
+  flange_mm: 42.0
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: canon-fl#unknown
+    name: unknown
+- key: mount:canon-r
+  name: Canon R (Canonflex)
+  kind: BAYONET
+  flange_mm: 42.0
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: canon-r#unknown
+    name: unknown
+- key: mount:canon-rf
+  name: Canon RF
+  kind: BAYONET
+  flange_mm: 20.0
+  from: 2018
+  to: ongoing
+  default_format: format:24x36
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  - field: from
+    certainty: PROBABLE
+    sources: []
+    note: year from knowhowAi lines data (first camera of the system)
+  generations:
+  - key: canon-rf#unknown
+    name: unknown
+- key: mount:canon-rf-s
+  name: Canon RF-S
+  kind: BAYONET
+  flange_mm: 20.0
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: canon-rf-s#unknown
+    name: unknown
+- key: mount:contaflex-126
+  name: Contaflex 126
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: contaflex-126#unknown
+    name: unknown
+- key: mount:contaflex-front
+  name: Contaflex interchangeable front element
+  kind: UNKNOWN
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: contaflex-front#unknown
+    name: unknown
+- key: mount:contarex
+  name: Contarex
+  kind: BAYONET
+  flange_mm: 46.0
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: contarex#unknown
+    name: unknown
+- key: mount:contax-645
+  name: Contax 645
+  kind: BAYONET
+  flange_mm: 64.0
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: contax-645#unknown
+    name: unknown
+- key: mount:contax-g
+  name: Contax G
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: contax-g#unknown
+    name: unknown
+- key: mount:contax-n
+  name: Contax N
+  kind: BAYONET
+  flange_mm: 48.0
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: contax-n#unknown
+    name: unknown
+- key: mount:contax-rf
+  name: Contax/Kiev rangefinder
+  kind: BAYONET
+  flange_mm: 34.85
+  default_format: format:24x36
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  note: Contax I–III and Kiev rangefinder bayonet (inner and outer bayonet).
+  generations:
+  - key: contax-rf#unknown
+    name: unknown
+- key: mount:contax-yashica
+  name: Contax/Yashica
+  kind: BAYONET
+  flange_mm: 45.5
+  from: 1975
+  to: 2005
+  default_format: format:24x36
+  certainty: PROBABLE
+  sources:
+  - url:https://en.wikipedia.org/wiki/Contax/Yashica_mount
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: contax-yashica#unknown
+    name: unknown
+- key: mount:dkl
+  name: Deckel bayonet (DKL)
+  kind: BAYONET
+  producer: maker:voigtlaender
+  from: 1959
+  default_format: format:24x36
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: from
+    certainty: PROBABLE
+    sources: []
+    note: year from knowhowAi lines data (first camera of the system)
+  note: 'Deckel bayonet, used by Voigtländer (Bessamatic 1959, Ultramatic, Vitessa T) and Kodak (Retina Reflex S). Producer here = Voigtländer
+    as the main lens user; the bayonet itself is a Friedrich Deckel design (shutter maker). Source for the type: camera-wiki ''DKL mount'' (url:https://camera-wiki.org/wiki/DKL_mount).'
+  generations:
+  - key: dkl#unknown
+    name: unknown
+- key: mount:exakta
+  name: Exakta
+  kind: BAYONET
+  flange_mm: 44.7
+  from: 1936
+  default_format: format:24x36
+  certainty: PROBABLE
+  sources:
+  - url:https://en.wikipedia.org/wiki/Exakta
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  note: Year of the Kine Exakta (35 mm).
+  generations:
+  - key: exakta#unknown
+    name: unknown
+- key: mount:foca
+  name: FOCA Universel
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: foca#unknown
+    name: unknown
+- key: mount:four-thirds
+  name: Four Thirds
+  kind: BAYONET
+  flange_mm: 38.67
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: four-thirds#unknown
+    name: unknown
+- key: mount:fuji-gx680
+  name: Fuji GX680
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: fuji-gx680#unknown
+    name: unknown
+- key: mount:fujica-g690
+  name: Fujica G690/GL690
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: fujica-g690#unknown
+    name: unknown
+- key: mount:fujica-x
+  name: Fujica X
+  kind: BAYONET
+  from: 1979
+  default_format: format:24x36
+  certainty: PROBABLE
+  sources:
+  - url:https://en.wikipedia.org/wiki/Fujica_X-mount
+  note: Fujica SLR bayonet (AX/STX series, 1979). Not related to Fujifilm X (2012).
+  generations:
+  - key: fujica-x#unknown
+    name: unknown
+- key: mount:fujifilm-gfx
+  name: Fujifilm G (GFX)
+  kind: BAYONET
+  flange_mm: 26.7
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: fujifilm-gfx#unknown
+    name: unknown
+- key: mount:fujifilm-x
+  name: Fujifilm X
+  kind: BAYONET
+  flange_mm: 17.7
+  from: 2012
+  to: ongoing
+  default_format: format:aps-c
+  certainty: PROBABLE
+  sources:
+  - url:https://en.wikipedia.org/wiki/Fujifilm_X-mount
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: fujifilm-x#unknown
+    name: unknown
+- key: mount:futura
+  name: Futura
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: futura#unknown
+    name: unknown
+- key: mount:hasselblad-1600f
+  name: Hasselblad 1600F/1000F
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: hasselblad-1600f#unknown
+    name: unknown
+- key: mount:hasselblad-h
+  name: Hasselblad H
+  kind: BAYONET
+  flange_mm: 61.63
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: hasselblad-h#unknown
+    name: unknown
+- key: mount:hasselblad-v
+  name: Hasselblad V
+  kind: BAYONET
+  flange_mm: 74.9
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: hasselblad-v#unknown
+    name: unknown
+- key: mount:hasselblad-x
+  name: Hasselblad XCD
+  kind: BAYONET
+  flange_mm: 18.14
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: hasselblad-x#unknown
+    name: unknown
+- key: mount:hasselblad-xpan
+  name: Hasselblad XPan / Fujifilm TX
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: hasselblad-xpan#unknown
+    name: unknown
+- key: mount:icarex
+  name: Icarex
+  kind: BAYONET
+  producer: maker:voigtlaender
+  default_format: format:24x36
+  certainty: PROBABLE
+  sources: []
+  note: Icarex bayonet (Zeiss Ikon-Voigtländer); the Icarex TM variant used M42 instead.
+  generations:
+  - key: icarex#unknown
+    name: unknown
+- key: mount:kiev-10
+  name: Kiev-Automat
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: kiev-10#unknown
+    name: unknown
+- key: mount:kiev-88
+  name: Kiev-88/Salyut
+  kind: THREAD
+  flange_mm: 82.1
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: kiev-88#unknown
+    name: unknown
+- key: mount:kodak-ektra
+  name: Kodak Ektra
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: kodak-ektra#unknown
+    name: unknown
+- key: mount:koni-omega
+  name: Koni-Omega
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: koni-omega#unknown
+    name: unknown
+- key: mount:konica-ar
+  name: Konica AR
+  kind: BAYONET
+  flange_mm: 40.5
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: konica-ar#unknown
+    name: unknown
+- key: mount:konica-f
+  name: Konica F
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: konica-f#unknown
+    name: unknown
+- key: mount:kowa-ser
+  name: Kowa SER/SET-R
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: kowa-ser#unknown
+    name: unknown
+- key: mount:kowa-six
+  name: Kowa Six
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: kowa-six#unknown
+    name: unknown
+- key: mount:leica-l
+  name: L-Mount (Leica/Panasonic/Sigma)
+  kind: BAYONET
+  producer: maker:leitz
+  flange_mm: 20.0
+  from: 2014
+  to: ongoing
+  default_format: format:24x36
+  certainty: PROBABLE
+  sources:
+  - url:https://en.wikipedia.org/wiki/Leica_L-Mount
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  note: L-Mount Alliance with Panasonic and Sigma since 2018. First used for the APS-C Leica T (2014); full-frame SL 2015.
+  generations:
+  - key: leica-l#unknown
+    name: unknown
+- key: mount:leica-ltm
+  name: Leica screw mount M39 (LTM)
+  kind: THREAD
+  producer: maker:leitz
+  flange_mm: 28.8
+  from: 1930
+  default_format: format:24x36
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  - field: from
+    certainty: PROBABLE
+    sources: []
+    note: year from knowhowAi lines data (first camera of the system)
+  note: Interchangeable lenses from 1930 (Leica I with fixed lens 1925; knowhowAi lines/leitz.yaml). Leitz cameras ended about 1960, Cosina made
+    LTM lenses from 1999, so 'to' is left open.
+  generations:
+  - key: leica-ltm#unknown
+    name: unknown
+- key: mount:leica-m
+  name: Leica M
+  kind: BAYONET
+  producer: maker:leitz
+  flange_mm: 27.8
+  from: 1954
+  to: ongoing
+  default_format: format:24x36
+  certainty: PROBABLE
+  sources:
+  - url:https://en.wikipedia.org/wiki/Leica_M
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: leica-m#unknown
+    name: unknown
+- key: mount:leica-r
+  name: Leica R
+  kind: BAYONET
+  producer: maker:leitz
+  flange_mm: 47.0
+  from: 1964
+  to: 2009
+  default_format: format:24x36
+  certainty: PROBABLE
+  sources:
+  - url:https://en.wikipedia.org/wiki/Leica_R_bayonet
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: leica-r#1-cam
+    name: 1-cam
+    from: 1964
+    to: 1968
+    certainty: PROBABLE
+    sources:
+    - url:https://en.wikipedia.org/wiki/Leica_R_bayonet
+  - key: leica-r#2-cam
+    name: 2-cam
+    from: 1968
+    to: 1976
+    certainty: PROBABLE
+    sources:
+    - url:https://en.wikipedia.org/wiki/Leica_R_bayonet
+  - key: leica-r#3-cam
+    name: 3-cam
+    from: 1976
+    to: 1988
+    note: R cam added for the R3 automation.
+    certainty: PROBABLE
+    sources:
+    - url:https://en.wikipedia.org/wiki/Leica_R_bayonet
+  - key: leica-r#r-only
+    name: R-only
+    from: 1988
+    to: 1996
+    certainty: PROBABLE
+    sources:
+    - url:https://en.wikipedia.org/wiki/Leica_R_bayonet
+  - key: leica-r#rom
+    name: ROM
+    from: 1996
+    note: Electronic contacts (lens data) for the R8/R9 and DMR.
+    certainty: PROBABLE
+    sources:
+    - url:https://en.wikipedia.org/wiki/Leica_R_bayonet
+  - key: leica-r#unknown
+    name: unknown
+- key: mount:leica-s
+  name: Leica S
+  kind: BAYONET
+  producer: maker:leitz
+  flange_mm: 53.0
+  from: 2009
+  to: ongoing
+  default_format: format:leica-s-30x45
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  - field: from
+    certainty: PROBABLE
+    sources: []
+    note: year from knowhowAi lines data (first camera of the system)
+  note: Leica S2 shown at Photokina 2008, delivered 2009 (knowhowAi lines/leitz.yaml).
+  generations:
+  - key: leica-s#unknown
+    name: unknown
+- key: mount:m39-enlarger
+  name: M39 enlarger
+  kind: THREAD
+  thread_size: M39×1
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: thread_size
+    certainty: GUESSED
+    sources: []
+    note: see note
+  note: 'Enlarger lens thread. Usually M39×1 (metric), close to but not the same as the Leica thread M39×1/26 in; not checked per lens. Application
+    area of its lenses: ENLARGER.'
+  generations:
+  - key: m39-enlarger#unknown
+    name: unknown
+- key: mount:m39-paxette
+  name: M39 Paxette (44 mm)
+  kind: THREAD
+  flange_mm: 44.0
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: m39-paxette#unknown
+    name: unknown
+- key: mount:m39-zenit
+  name: M39 Zenit
+  kind: THREAD
+  flange_mm: 45.2
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: m39-zenit#unknown
+    name: unknown
+- key: mount:m40-praktiflex
+  name: M40 (Praktiflex)
+  kind: THREAD
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: m40-praktiflex#unknown
+    name: unknown
+- key: mount:m42
+  name: M42
+  kind: THREAD
+  flange_mm: 45.46
+  thread_size: M42×1
+  from: 1949
+  default_format: format:24x36
+  certainty: PROBABLE
+  sources:
+  - url:https://en.wikipedia.org/wiki/M42_lens_mount
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: m42#unknown
+    name: unknown
+- key: mount:mamiya-6
+  name: Mamiya 6
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: mamiya-6#unknown
+    name: unknown
+- key: mount:mamiya-645
+  name: Mamiya 645
+  kind: BAYONET
+  flange_mm: 63.3
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: mamiya-645#unknown
+    name: unknown
+- key: mount:mamiya-645-af
+  name: Mamiya 645 AF
+  kind: BAYONET
+  flange_mm: 63.3
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: mamiya-645-af#unknown
+    name: unknown
+- key: mount:mamiya-7
+  name: Mamiya 7
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: mamiya-7#unknown
+    name: unknown
+- key: mount:mamiya-c
+  name: Mamiya C (TLR)
+  kind: BAYONET
+  default_format: format:6x6
+  certainty: PROBABLE
+  sources:
+  - url:https://en.wikipedia.org/wiki/Mamiya_C
+  claims:
+  - field: kind
+    certainty: GUESSED
+    sources: []
+    note: see note
+  note: Lens panels (taking + viewing lens with a shutter) held by a locking latch in the TLR body; not a rotating bayonet. Kind BAYONET chosen
+    as 'proprietary camera mount' (question Q2).
+  generations:
+  - key: mamiya-c#unknown
+    name: unknown
+- key: mount:mamiya-es
+  name: Mamiya ES/CS/NC
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: mamiya-es#unknown
+    name: unknown
+- key: mount:mamiya-press
+  name: Mamiya Press
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: mamiya-press#unknown
+    name: unknown
+- key: mount:mamiya-prismat
+  name: Mamiya Prismat
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: mamiya-prismat#unknown
+    name: unknown
+- key: mount:mamiya-rb67
+  name: Mamiya RB67
+  kind: BAYONET
+  flange_mm: 112.0
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: mamiya-rb67#unknown
+    name: unknown
+- key: mount:mamiya-rz67
+  name: Mamiya RZ67
+  kind: BAYONET
+  flange_mm: 105.0
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: mamiya-rz67#unknown
+    name: unknown
+- key: mount:mamiya-z
+  name: Mamiya Z
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: mamiya-z#unknown
+    name: unknown
+- key: mount:mft
+  name: Micro Four Thirds
+  kind: BAYONET
+  flange_mm: 19.25
+  from: 2008
+  to: ongoing
+  default_format: format:four-thirds
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  - field: from
+    certainty: PROBABLE
+    sources: []
+    note: year from knowhowAi lines data (first camera of the system)
+  generations:
+  - key: mft#unknown
+    name: unknown
+- key: mount:minolta-a
+  name: Minolta/Sony A
+  kind: BAYONET
+  flange_mm: 44.5
+  from: 1985
+  default_format: format:24x36
+  certainty: PROBABLE
+  sources:
+  - url:https://en.wikipedia.org/wiki/Minolta_A-mount_system
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: minolta-a#unknown
+    name: unknown
+- key: mount:minolta-sr
+  name: Minolta SR/MC/MD
+  kind: BAYONET
+  flange_mm: 43.5
+  from: 1958
+  default_format: format:24x36
+  certainty: PROBABLE
+  sources:
+  - url:https://en.wikipedia.org/wiki/Minolta_SR-mount
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  note: knowhowAi groups SR, MC and MD as one mount. lens-mounts.yaml gives 1985 as end for SR/MC; MD lenses were made later, so 'to' is left
+    open.
+  generations:
+  - key: minolta-sr#unknown
+    name: unknown
+- key: mount:minolta-v
+  name: Minolta V (Vectis)
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: minolta-v#unknown
+    name: unknown
+- key: mount:miranda
+  name: Miranda
+  kind: BAYONET
+  flange_mm: 41.5
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: miranda#unknown
+    name: unknown
+- key: mount:nikon-1
+  name: Nikon 1 (CX)
+  kind: BAYONET
+  producer: maker:nikon
+  flange_mm: 17.0
+  from: 2011
+  to: 2018
+  default_format: format:1-inch
+  certainty: PROBABLE
+  sources:
+  - url:https://en.wikipedia.org/wiki/Nikon_1-mount
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: nikon-1#unknown
+    name: unknown
+- key: mount:nikon-f
+  name: Nikon F
+  kind: BAYONET
+  producer: maker:nikon
+  flange_mm: 46.5
+  from: 1959
+  to: ongoing
+  default_format: format:24x36
+  certainty: PROBABLE
+  sources:
+  - url:https://en.wikipedia.org/wiki/Nikon_F-mount
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  note: Also used with DX (APS-C) lenses; default format is 24x36.
+  generations:
+  - key: nikon-f#pre-ai
+    name: Pre-AI (non-AI)
+    from: 1959
+    to: 1977
+    note: Aperture coupling by the fork ('rabbit ears') on the aperture ring.
+    certainty: PROBABLE
+    sources:
+    - url:https://en.wikipedia.org/wiki/Nikon_F-mount
+    - url:https://en.wikipedia.org/wiki/List_of_Nikon_F-mount_lenses_with_integrated_autofocus_motor
+  - key: nikon-f#ai
+    name: AI
+    from: 1977
+    note: 'Automatic Indexing: aperture value passed by a ridge on the aperture ring.'
+    certainty: PROBABLE
+    sources:
+    - url:https://en.wikipedia.org/wiki/Nikon_F-mount
+    - url:https://en.wikipedia.org/wiki/List_of_Nikon_F-mount_lenses_with_integrated_autofocus_motor
+  - key: nikon-f#ai-s
+    name: AI-S
+    from: 1981
+    note: Standardised aperture travel, the body can set the aperture (programme mode). Series E lenses are AI-S coupled.
+    certainty: PROBABLE
+    sources:
+    - url:https://en.wikipedia.org/wiki/Nikon_F-mount
+    - url:https://en.wikipedia.org/wiki/List_of_Nikon_F-mount_lenses_with_integrated_autofocus_motor
+  - key: nikon-f#af
+    name: AF
+    from: 1986
+    note: CPU contacts and screw-drive autofocus coupling.
+    certainty: PROBABLE
+    sources:
+    - url:https://en.wikipedia.org/wiki/Nikon_F-mount
+    - url:https://en.wikipedia.org/wiki/List_of_Nikon_F-mount_lenses_with_integrated_autofocus_motor
+  - key: nikon-f#af-d
+    name: D
+    from: 1992
+    note: Distance information passed to the body. G lenses (no aperture ring, from about 2000) are D-type too; see note.
+    certainty: PROBABLE
+    sources:
+    - url:https://en.wikipedia.org/wiki/Nikon_F-mount
+    - url:https://en.wikipedia.org/wiki/List_of_Nikon_F-mount_lenses_with_integrated_autofocus_motor
+  - key: nikon-f#e
+    name: E (electromagnetic aperture)
+    from: 2008
+    note: 'Aperture set electrically; needs a newer body. First E lens: PC-E 24 mm (2008).'
+    certainty: PROBABLE
+    sources:
+    - url:https://en.wikipedia.org/wiki/Nikon_F-mount
+    - url:https://en.wikipedia.org/wiki/List_of_Nikon_F-mount_lenses_with_integrated_autofocus_motor
+  - key: nikon-f#unknown
+    name: unknown
+- key: mount:nikon-ix
+  name: Nikon IX (Pronea)
+  kind: BAYONET
+  producer: maker:nikon
+  default_format: format:aps-ix240
+  certainty: PROBABLE
+  sources: []
+  note: Nikon F bayonet variant for the Pronea APS SLRs.
+  generations:
+  - key: nikon-ix#unknown
+    name: unknown
+- key: mount:nikon-s
+  name: Nikon S (rangefinder)
+  kind: BAYONET
+  producer: maker:nikon
+  from: 1948
+  default_format: format:24x36
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: from
+    certainty: PROBABLE
+    sources: []
+    note: year from knowhowAi lines data (first camera of the system)
+  note: Year from the first camera, Nikon I (knowhowAi lines/nikon.yaml). Rangefinder production ended in the early 1960s; S3/SP reissues 2000
+    and 2005, so 'to' is left open.
+  generations:
+  - key: nikon-s#unknown
+    name: unknown
+- key: mount:nikon-z
+  name: Nikon Z
+  kind: BAYONET
+  producer: maker:nikon
+  flange_mm: 16.0
+  from: 2018
+  to: ongoing
+  default_format: format:24x36
+  certainty: PROBABLE
+  sources:
+  - url:https://en.wikipedia.org/wiki/Nikon_Z-mount
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: nikon-z#unknown
+    name: unknown
+- key: mount:nikonos
+  name: Nikonos
+  kind: BAYONET
+  producer: maker:nikon
+  from: 1963
+  default_format: format:24x36
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: from
+    certainty: PROBABLE
+    sources: []
+    note: year from knowhowAi lines data (first camera of the system)
+  note: Year from the first camera, Nikonos (knowhowAi lines). Underwater bayonet; the RS (1992) uses a different mount, not split here.
+  generations:
+  - key: nikonos#unknown
+    name: unknown
+- key: mount:norita-66
+  name: Norita 66
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: norita-66#unknown
+    name: unknown
+- key: mount:olympus-om
+  name: Olympus OM
+  kind: BAYONET
+  flange_mm: 46.0
+  from: 1972
+  to: 2002
+  default_format: format:24x36
+  certainty: PROBABLE
+  sources:
+  - url:https://en.wikipedia.org/wiki/Olympus_OM_system
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: olympus-om#unknown
+    name: unknown
+- key: mount:olympus-pen-f
+  name: Olympus Pen F
+  kind: BAYONET
+  flange_mm: 28.95
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: olympus-pen-f#unknown
+    name: unknown
+- key: mount:pentacon-six
+  name: Pentacon Six
+  kind: BAYONET
+  flange_mm: 74.1
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: pentacon-six#unknown
+    name: unknown
+- key: mount:pentax-110
+  name: Pentax Auto 110
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: pentax-110#unknown
+    name: unknown
+- key: mount:pentax-645
+  name: Pentax 645
+  kind: BAYONET
+  flange_mm: 70.87
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: pentax-645#unknown
+    name: unknown
+- key: mount:pentax-67
+  name: Pentax 6×7/67
+  kind: BAYONET
+  flange_mm: 84.95
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: pentax-67#unknown
+    name: unknown
+- key: mount:pentax-k
+  name: Pentax K
+  kind: BAYONET
+  flange_mm: 45.46
+  from: 1975
+  to: ongoing
+  default_format: format:24x36
+  certainty: PROBABLE
+  sources:
+  - url:https://en.wikipedia.org/wiki/Pentax_K_mount
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: pentax-k#unknown
+    name: unknown
+- key: mount:pentax-q
+  name: Pentax Q
+  kind: BAYONET
+  flange_mm: 9.2
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: pentax-q#unknown
+    name: unknown
+- key: mount:petri
+  name: Petri
+  kind: BAYONET
+  flange_mm: 43.5
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: petri#unknown
+    name: unknown
+- key: mount:praktica-b
+  name: Praktica B
+  kind: BAYONET
+  flange_mm: 44.4
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: praktica-b#unknown
+    name: unknown
+- key: mount:praktina
+  name: Praktina
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: praktina#unknown
+    name: unknown
+- key: mount:primarflex
+  name: Primarflex
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: primarflex#unknown
+    name: unknown
+- key: mount:prominent
+  name: Voigtländer Prominent
+  kind: BAYONET
+  producer: maker:voigtlaender
+  from: 1950
+  default_format: format:24x36
+  certainty: PROBABLE
+  sources:
+  - url:https://en.wikipedia.org/wiki/Voigtl%C3%A4nder_Prominent
+  note: Year as in knowhowAi lines/voigtlaender.yaml (camera Prominent); some sources give 1951 for the delivery.
+  generations:
+  - key: prominent#unknown
+    name: unknown
+- key: mount:rectaflex
+  name: Rectaflex
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: rectaflex#unknown
+    name: unknown
+- key: mount:retina-front
+  name: Kodak Retina interchangeable front element
+  kind: UNKNOWN
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: retina-front#unknown
+    name: unknown
+- key: mount:ricoh-gxr
+  name: Ricoh GXR
+  kind: FIXED
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: kind
+    certainty: GUESSED
+    sources: []
+    note: see note
+  note: 'Camera units: lens and sensor form one module that slides into the body. The lens is fixed to its unit; the unit is interchangeable.
+    The GXR Mount A12 unit carries a Leica M mount (question Q2).'
+  generations:
+  - key: ricoh-gxr#unknown
+    name: unknown
+- key: mount:robot
+  name: Robot
+  kind: THREAD
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: robot#unknown
+    name: unknown
+- key: mount:rollei-qbm
+  name: Rollei QBM
+  kind: BAYONET
+  flange_mm: 44.46
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: rollei-qbm#unknown
+    name: unknown
+- key: mount:rollei-sl66
+  name: Rolleiflex SL66
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: rollei-sl66#unknown
+    name: unknown
+- key: mount:rollei-slx
+  name: Rollei SLX/6000
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: rollei-slx#unknown
+    name: unknown
+- key: mount:rollei-tlr
+  name: Rollei bayonet (twin-lens reflex)
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: rollei-tlr#unknown
+    name: unknown
+- key: mount:samsung-nx
+  name: Samsung NX
+  kind: BAYONET
+  flange_mm: 25.5
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: samsung-nx#unknown
+    name: unknown
+- key: mount:samsung-nx-m
+  name: Samsung NX-M
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: samsung-nx-m#unknown
+    name: unknown
+- key: mount:sigma-sa
+  name: Sigma SA
+  kind: BAYONET
+  flange_mm: 44.0
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: sigma-sa#unknown
+    name: unknown
+- key: mount:sigma-ys
+  name: Sigma YS (adapter system)
+  kind: ADAPTER_SYSTEM
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: sigma-ys#unknown
+    name: unknown
+- key: mount:sony-e
+  name: Sony E
+  kind: BAYONET
+  flange_mm: 18.0
+  from: 2010
+  to: ongoing
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  - field: from
+    certainty: PROBABLE
+    sources: []
+    note: year from knowhowAi lines data (first camera of the system)
+  note: Used for APS-C and full-frame (FE) lenses, so no default format.
+  generations:
+  - key: sony-e#unknown
+    name: unknown
+- key: mount:t2
+  name: T2 / T-Mount
+  kind: ADAPTER_SYSTEM
+  flange_mm: 55.0
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: flange_mm
+    certainty: PROBABLE
+    sources: []
+    note: general knowledge (knowhowAi mounts.yaml), not checked against a source
+  generations:
+  - key: t2#unknown
+    name: unknown
+- key: mount:t4
+  name: Soligor T4
+  kind: ADAPTER_SYSTEM
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: t4#unknown
+    name: unknown
+- key: mount:topcon-uv
+  name: Topcon UV
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: topcon-uv#unknown
+    name: unknown
+- key: mount:unidapter
+  name: Unidapter
+  kind: ADAPTER_SYSTEM
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: unidapter#unknown
+    name: unknown
+- key: mount:visoflex
+  name: Visoflex
+  kind: ADAPTER_SYSTEM
+  producer: maker:leitz
+  default_format: format:24x36
+  certainty: PROBABLE
+  sources: []
+  claims:
+  - field: kind
+    certainty: PROBABLE
+    sources: []
+    note: see note
+  note: Reflex housing between a Leica rangefinder body (LTM or M) and long lenses or lens heads; not a camera mount of its own. Lens heads attach
+    via several Leitz threads and adapter rings, not split here.
+  generations:
+  - key: visoflex#unknown
+    name: unknown
+- key: mount:wrayflex
+  name: Wrayflex
+  kind: THREAD
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: wrayflex#unknown
+    name: unknown
+- key: mount:yashica-af
+  name: Yashica/Kyocera AF
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: yashica-af#unknown
+    name: unknown
+- key: mount:yashica-ma
+  name: Yashica MA
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: yashica-ma#unknown
+    name: unknown
+- key: mount:yashica-pentamatic
+  name: Yashica Pentamatic
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: yashica-pentamatic#unknown
+    name: unknown
+- key: mount:zenit-ts
+  name: Zenit TS bayonet (Ц)
+  kind: BAYONET
+  certainty: PROBABLE
+  sources: []
+  generations:
+  - key: zenit-ts#unknown
+    name: unknown
+- key: mount:barrel
+  name: Barrel
+  kind: BARREL
+  certainty: SURE
+  sources: []
+  note: Lens sold in a plain barrel or flange; knowhowAi words 'Fassung', 'Messing', 'Tubus', 'Flansch'. A thread size, if known, belongs to the
+    lens.
+  generations:
+  - key: barrel#unknown
+    name: unknown
+- key: mount:shutter
+  name: Shutter (leaf shutter)
+  kind: SHUTTER
+  certainty: SURE
+  sources: []
+  note: Lens offered mounted in a shutter (Compur, Copal, Prontor …); the shutters themselves come in shutters.yaml.
+  generations:
+  - key: shutter#unknown
+    name: unknown
+- key: mount:fixed
+  name: Fixed (built in)
+  kind: FIXED
+  certainty: SURE
+  sources: []
+  generations:
+  - key: fixed#unknown
+    name: unknown
+- key: mount:attachment
+  name: Attachment/front element
+  kind: ATTACHMENT
+  certainty: SURE
+  sources: []
+  note: Front/rear attachments and exchangeable front cells (knowhowAi 'Vorsatz', 'Vorderglied', 'Ansatz').
+  generations:
+  - key: attachment#unknown
+    name: unknown
+- key: mount:unknown
+  name: Unknown mount
+  kind: UNKNOWN
+  certainty: SURE
+  sources: []
+  generations:
+  - key: unknown#unknown
+    name: unknown

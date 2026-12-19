@@ -1,0 +1,1217 @@
+export: construction_types.yaml
+format_version: 1
+generated: '2026-12-18'
+makers:
+- 7artisans
+- a-schacht
+- accura
+- adlenar
+- aetna-optics
+- agfa
+- agilux
+- albinar
+- aldis
+- angenieux
+- arax
+- arco
+- arsenal
+- artizlab
+- artra-lab
+- astragon
+- astrhori
+- astro-berlin
+- astronar
+- atlas-lens-co
+- auzoux
+- avenon
+- balbreck
+- bausch-lomb
+- beck
+- beijing-camera-factory
+- belomo
+- berner
+- beroflex
+- berthiot
+- bezu-hausser
+- bolco
+- boyer
+- braun
+- brightin-star
+- burr
+- c-friedrich
+- cambron
+- canon
+- carena
+- carl-zeiss-jena
+- carl-zeiss-oberkochen
+- cauchoix
+- celestron
+- century-precision-optics
+- chadwick
+- chevalier
+- chinon
+- cima-kogaku
+- clement-gilmer
+- coastal-optics
+- colas
+- color-dennor
+- computar
+- cooke
+- corfield
+- cosina
+- crown
+- dallmeyer
+- dancer
+- darlot
+- dda-optics
+- degen
+- derogy
+- dietzler
+- digital-king
+- dj-optical
+- dk-optic
+- dr-weth
+- druopta
+- duboscq
+- dulens
+- duplouich
+- elgeet
+- elionar
+- emil-busch
+- enna
+- ernemann
+- farrand
+- fed
+- feinmess-dresden
+- filotecnica-salmoiraghi
+- fos
+- foto-quelle
+- francais
+- fritsch
+- fujifilm
+- funleader
+- gasc-charconnet
+- geekster
+- goerz
+- graf
+- gray
+- grubb
+- gundlach
+- hanimex
+- hanovia
+- harrison-schnitzer
+- hartblei
+- hartnack
+- hasselblad
+- hensoldt
+- hermagis
+- hexatar
+- holmes-booth-haydens
+- horne-thornthwaite
+- hoya
+- ib-e-optics
+- ica
+- ichizuka
+- ihagee
+- ilex
+- irix
+- isco
+- itorex
+- jarret
+- jintu
+- kalimar
+- kamlan
+- kase
+- kawakami
+- kenko
+- kenlock
+- kerlee
+- kern
+- kilfitt
+- kinoptik
+- kinoshita
+- kipon
+- kiron
+- kiyohara-kogaku
+- kmz
+- kobori
+- koch-paris
+- kodak
+- kol
+- komura
+- konica
+- korea-optical
+- koristka
+- kowa
+- kranz
+- krauss
+- kristall
+- kruess
+- kuhnert
+- kurt-kuehn
+- kw-praktica
+- kyocera
+- laack
+- lailens
+- lancaster
+- laowa
+- lee-works
+- leitmeyr
+- leitz
+- lemardeley
+- lena
+- lensbaby
+- leotax
+- lerebours-secretan
+- light-lens-lab
+- lomo
+- lomography
+- ludwig-lausa
+- lzos
+- makina
+- mamiya
+- mandler
+- maugey
+- meike
+- meyer-optik
+- miida
+- millet
+- minolta
+- minox
+- miranda
+- mitake
+- mono-werk
+- monolens
+- morrison
+- mr-ding-studio
+- ms-optics
+- mueller-wetzig
+- neewer
+- nehring
+- nicca
+- nikon
+- ninet
+- nisi
+- nittoh
+- norita
+- novoflex
+- officine-galileo
+- ofunar
+- ohnar
+- oip
+- old-delft
+- olympus
+- om-digital
+- omfa
+- opl
+- opteka
+- optis
+- optomax
+- ozunon
+- panagor
+- panasonic
+- peace-lens-atelier
+- pentax
+- pergear
+- perken-son-rayment
+- perkin-elmer
+- perseo
+- petri
+- phase-one
+- phenix
+- piesker
+- pinkham-smith
+- plagniol
+- plaubel
+- ploessl
+- polar-solaron
+- porst
+- prinzflex
+- promaster
+- questar
+- radiguet-massiot
+- reichert
+- rexatar
+- ricoh
+- rietzschel
+- risespray
+- ritz
+- roach
+- rockstar
+- rodenstock
+- roeschlein
+- rokunar
+- rollei
+- ross
+- roussel
+- ruo-optik
+- sagem
+- sainsonic
+- salmoiraghi
+- samigon
+- samsung
+- samyang
+- san-giorgio
+- schneider-kreuznach
+- schulze-bartels
+- schulze-billerbeck
+- scientific-lens
+- scovill
+- seagull
+- sears
+- sg-image
+- shepherd
+- shew
+- sigma
+- sima
+- sirui
+- slater
+- slr-magic
+- soligor
+- solinon
+- songraw
+- sony
+- spectros
+- spencer
+- spiratone
+- squire
+- staeble
+- steinheil
+- sugaya
+- sun-optical
+- sunex
+- super-cine-retro
+- suter
+- swift
+- taika
+- tamron
+- tanaka
+- tewe
+- thypoch
+- tokina
+- tomioka
+- topcon
+- trixar
+- ttartisan
+- uca
+- ulanzi
+- valdai
+- vallantin
+- varexon
+- vemar
+- viltrox
+- vivitar
+- voigtlaender
+- waechter
+- waldstein
+- waterworth
+- watson
+- wilhelm-will
+- wirgin
+- wollensak
+- wray
+- yamasaki
+- yashica
+- yasuhara
+- yongnuo
+- yus
+- zeiss-ikon
+- zentmayer
+- zenza-bronica
+- zhongyi
+- zion
+- zodel
+- zomz
+- zoomar
+- zuiho
+- zunow
+records:
+- key: ctype:single-lens
+  name: Single lens
+  certainty: PROBABLE
+- key: ctype:wollaston-meniscus
+  name: Wollaston meniscus
+  parent: ctype:single-lens
+  from: 1812
+  certainty: PROBABLE
+- key: ctype:landscape-lens
+  name: Landscape lens (achromat)
+  parent: ctype:single-lens
+  from: 1839
+  certainty: PROBABLE
+- key: ctype:grubb-aplanatic
+  name: Grubb aplanatic lens
+  parent: ctype:single-lens
+  from: 1857
+  certainty: PROBABLE
+- key: ctype:anastigmatic-single-lens
+  name: Anastigmatic single lens
+  parent: ctype:single-lens
+  from: 1891
+  certainty: PROBABLE
+- key: ctype:zeiss-satzlinse-vi
+  name: Zeiss convertible lens Series VI
+  parent: ctype:anastigmatic-single-lens
+  from: 1891
+  certainty: PROBABLE
+- key: ctype:protar-lens-vii
+  name: Protar lens Series VII
+  parent: ctype:anastigmatic-single-lens
+  from: 1895
+  certainty: PROBABLE
+- key: ctype:unsymmetrical
+  name: Unsymmetrical (two different components)
+  certainty: PROBABLE
+- key: ctype:chevalier-double
+  name: Chevalier double objective
+  parent: ctype:unsymmetrical
+  from: 1840
+  certainty: PROBABLE
+- key: ctype:petzval-portrait
+  name: Petzval portrait lens
+  parent: ctype:unsymmetrical
+  from: 1840
+  certainty: PROBABLE
+- key: ctype:petzval-orthoscope
+  name: Petzval Orthoscope
+  parent: ctype:unsymmetrical
+  from: 1856
+  certainty: PROBABLE
+- key: ctype:ross-doublet
+  name: Ross doublet
+  parent: ctype:unsymmetrical
+  from: 1864
+  certainty: PROBABLE
+- key: ctype:portrait-aplanat
+  name: Portrait aplanat
+  parent: ctype:unsymmetrical
+  from: 1874
+  certainty: PROBABLE
+- key: ctype:antiplanet
+  name: Antiplanet
+  parent: ctype:unsymmetrical
+  from: 1881
+  certainty: PROBABLE
+- key: ctype:symmetrical
+  name: Symmetrical (equal components around the stop)
+  certainty: PROBABLE
+- key: ctype:meniscus-doublet
+  name: Meniscus doublet
+  parent: ctype:symmetrical
+  from: 1841
+  certainty: PROBABLE
+- key: ctype:steinheil-periscope
+  name: Steinheil Periscope
+  parent: ctype:symmetrical
+  from: 1865
+  certainty: PROBABLE
+- key: ctype:aplanat
+  name: Aplanat / Rapid Rectilinear
+  parent: ctype:symmetrical
+  from: 1866
+  certainty: PROBABLE
+- key: ctype:globe-lens
+  name: Globe lens
+  parent: ctype:aplanat
+  from: 1860
+  certainty: PROBABLE
+- key: ctype:steinheil-aplanat
+  name: Steinheil Aplanat
+  parent: ctype:aplanat
+  from: 1866
+  certainty: PROBABLE
+- key: ctype:rapid-rectilinear
+  name: Dallmeyer Rapid Rectilinear
+  parent: ctype:aplanat
+  from: 1866
+  certainty: PROBABLE
+- key: ctype:wide-angle-aplanat
+  name: Wide-angle aplanat
+  parent: ctype:aplanat
+  certainty: PROBABLE
+- key: ctype:euryscope
+  name: Voigtländer Euryskop
+  parent: ctype:aplanat
+  from: 1877
+  certainty: PROBABLE
+- key: ctype:ross-concentric
+  name: Ross Concentric
+  parent: ctype:aplanat
+  from: 1888
+  certainty: PROBABLE
+- key: ctype:double-gauss
+  name: Double Gauss
+  parent: ctype:symmetrical
+  from: 1896
+  certainty: PROBABLE
+- key: ctype:anastigmat
+  name: Anastigmat
+  from: 1890
+  certainty: PROBABLE
+- key: ctype:anastigmat-unsymmetrical
+  name: Unsymmetrical anastigmat
+  parent: ctype:anastigmat
+  from: 1890
+  certainty: PROBABLE
+- key: ctype:zeiss-anastigmat
+  name: Zeiss Anastigmat / Protar
+  parent: ctype:anastigmat-unsymmetrical
+  from: 1890
+  certainty: PROBABLE
+- key: ctype:zeiss-series-iia
+  name: Zeiss Series IIa
+  parent: ctype:anastigmat-unsymmetrical
+  from: 1893
+  certainty: PROBABLE
+- key: ctype:dallmeyer-stigmatic
+  name: Dallmeyer Stigmatic
+  parent: ctype:anastigmat-unsymmetrical
+  from: 1895
+  certainty: PROBABLE
+- key: ctype:anastigmat-symmetrical
+  name: Symmetrical anastigmat
+  parent: ctype:anastigmat
+  from: 1892
+  certainty: PROBABLE
+- key: ctype:dagor
+  name: Dagor (Goerz Double Anastigmat)
+  parent: ctype:anastigmat-symmetrical
+  from: 1892
+  certainty: PROBABLE
+- key: ctype:orthostigmat
+  name: Steinheil Orthostigmat
+  parent: ctype:anastigmat-symmetrical
+  from: 1893
+  certainty: PROBABLE
+- key: ctype:collinear
+  name: Voigtländer Collinear
+  parent: ctype:anastigmat-symmetrical
+  from: 1894
+  certainty: PROBABLE
+- key: ctype:double-protar
+  name: Zeiss Double Protar VIIa
+  parent: ctype:anastigmat-symmetrical
+  from: 1895
+  certainty: PROBABLE
+- key: ctype:dialyte
+  name: Dialyte (four separate lenses, e.g. Goerz Celor)
+  parent: ctype:anastigmat-symmetrical
+  from: 1898
+  certainty: PROBABLE
+- key: ctype:plasmat
+  name: Plasmat
+  parent: ctype:anastigmat-symmetrical
+  from: 1918
+  certainty: PROBABLE
+- key: ctype:triplet
+  name: Triplet (three separate components)
+  from: 1858
+  certainty: PROBABLE
+- key: ctype:sutton-triplet
+  name: Sutton / Dallmeyer triplet
+  parent: ctype:triplet
+  from: 1858
+  certainty: PROBABLE
+- key: ctype:abbe-rudolph-triplet
+  name: Abbe-Rudolph triplet
+  parent: ctype:triplet
+  from: 1888
+  certainty: PROBABLE
+- key: ctype:cooke-triplet
+  name: Cooke triplet
+  parent: ctype:triplet
+  from: 1893
+  certainty: PROBABLE
+- key: ctype:heliar
+  name: Heliar
+  parent: ctype:cooke-triplet
+  from: 1900
+  certainty: PROBABLE
+- key: ctype:tessar
+  name: Tessar
+  parent: ctype:cooke-triplet
+  from: 1902
+  certainty: PROBABLE
+- key: ctype:ernostar
+  name: Ernostar
+  parent: ctype:cooke-triplet
+  from: 1923
+  certainty: PROBABLE
+- key: ctype:sonnar
+  name: Sonnar
+  parent: ctype:ernostar
+  from: 1929
+  certainty: PROBABLE
+- key: ctype:special
+  name: Special imaging
+  certainty: PROBABLE
+- key: ctype:telephoto
+  name: Telephoto
+  parent: ctype:special
+  from: 1891
+  certainty: PROBABLE
+- key: ctype:anamorphic
+  name: Anamorphic
+  parent: ctype:special
+  from: 1897
+  certainty: PROBABLE
+- key: ctype:retrofocus
+  name: Retrofocus (inverted telephoto)
+  parent: ctype:special
+  from: 1950
+  certainty: PROBABLE
+- key: ctype:fisheye
+  name: Fisheye
+  parent: ctype:special
+  from: 1924
+  certainty: PROBABLE
+- key: ctype:catadioptric
+  name: Catadioptric (mirror lens)
+  parent: ctype:special
+  certainty: PROBABLE
+- key: ctype:zoom
+  name: Zoom
+  parent: ctype:special
+  from: 1959
+  certainty: PROBABLE
+- key: ctype:grubb-doublet
+  name: Grubb doublet
+  parent: ctype:symmetrical
+  certainty: GUESSED
+bauart_lines:
+- line: 'aldis: Anastigmat'
+  type: null
+  note: Mixes simplified three-element and fast four-element designs.
+- line: 'astro-berlin: Fernobjektiv'
+  type: null
+  note: Mixes long-focus lenses and true telephoto lenses.
+- line: 'astro-berlin: Tachar/Kino'
+  type: null
+  note: Application line (fast cine lenses) with several constructions, including Gauss types.
+- line: 'auzoux: Achromat/Petzval'
+  type: null
+  note: Mixes landscape achromats and Petzval portrait lenses.
+- line: 'auzoux: Aplanat/Rectiligne'
+  type: ctype:aplanat
+  note: Symmetrical rectilinear doublets; Globe is a subtype of aplanat in the tree.
+- line: 'balbreck: Anastigmat/Universal'
+  type: null
+  note: Mixed group of anastigmats and universal lenses.
+- line: 'balbreck: Landschaft/Achromat'
+  type: null
+  note: Mixes landscape achromats, menisci and periscopes.
+- line: 'balbreck: Rectilinear/Aplanat'
+  type: ctype:aplanat
+  note: Rectilinear, Aplanat and Euryskop are all aplanat types.
+- line: 'balbreck: Weitwinkel'
+  type: null
+  note: Grouped by angle of view (wide-angle and panoramic), several types.
+- line: 'bausch-lomb: Achromat/Petzval'
+  type: null
+  note: Mixes a landscape achromat and a Petzval portrait lens.
+- line: 'bausch-lomb: Eigene Anastigmate'
+  type: null
+  note: Several different constructions (Plastigmat, Process Anastigmat, Metrogon).
+- line: 'bausch-lomb: Rectilinear'
+  type: null
+  note: Mixes rectilinears with the Alvan G. Clark lens, which is of double-Gauss form.
+- line: 'beck: Anastigmat'
+  type: ctype:anastigmat
+  note: Licensed Orthostigmat and own Isostigmar lines; only the general anastigmat class fits both.
+- line: 'beck: Landschaftslinse'
+  type: ctype:landscape-lens
+  note: Simple view and wide-angle landscape lenses.
+- line: 'beck: Rectilinear'
+  type: ctype:aplanat
+  note: Symmetrical aplanats.
+- line: 'beck: Teleobjektive'
+  type: ctype:telephoto
+  note: Telephoto lenses and tele-anastigmats.
+- line: 'berthiot: Anastigmat'
+  type: null
+  note: Several constructions from Eurygraphe through Olor and Stellor to the double-Gauss Flor.
+- line: 'berthiot: Aplanat/Rectiligne'
+  type: ctype:aplanat
+  note: Symmetrical aplanat-type doublets, including casket sets.
+- line: 'berthiot: Petzval'
+  type: ctype:petzval-portrait
+  note: Petzval portrait lens.
+- line: 'bezu-hausser: Rectilinear/Aplanat'
+  type: ctype:aplanat
+  note: Rectilinear, Aplanat and Euryskop are all aplanat types.
+- line: 'bezu-hausser: Weitwinkel'
+  type: null
+  note: Grouped by angle of view (wide-angle and panoramic), several types.
+- line: 'boyer: Anastigmat'
+  type: null
+  note: Broad range of different constructions for plate, medium-format and 35 mm cameras.
+- line: 'boyer: Weichzeichner'
+  type: null
+  note: Grouped by soft-focus effect, not by one construction.
+- line: 'carl-zeiss-jena: Anastigmat/Protar'
+  type: null
+  note: Mixes the unsymmetrical Protar, the symmetrical Double Protar and Amatar.
+- line: 'carl-zeiss-jena: Planar/Unar'
+  type: null
+  note: 'Two different constructions: Planar (double Gauss) and Unar.'
+- line: 'carl-zeiss-jena: Tele'
+  type: ctype:telephoto
+  note: Early telephoto systems through Magnar and Tele-Tessar.
+- line: 'carl-zeiss-jena: Teleobjektive'
+  type: ctype:telephoto
+  note: Telephoto lenses and tele-anastigmats.
+- line: 'carl-zeiss-jena: Tessar (Platte)'
+  type: ctype:tessar
+  note: Tessar and its variants.
+- line: 'cauchoix: Landschaft/Achromat'
+  type: null
+  note: Mixes landscape achromats, menisci and periscopes.
+- line: 'chevalier: Achromat/Petzval'
+  type: null
+  note: Mixes the achromatic landscape lens with two-component portrait and combination lenses.
+- line: 'clement-gilmer: Anastigmat'
+  type: ctype:anastigmat
+  note: Generic anastigmat line; no more specific type is stated.
+- line: 'clement-gilmer: Aplanat/Rectiligne'
+  type: ctype:aplanat
+  note: Symmetrical rectilinear doublets; Globe is a subtype of aplanat in the tree.
+- line: 'clement-gilmer: Tele'
+  type: ctype:telephoto
+  note: Telephoto lenses with a diverging rear component.
+- line: 'cooke: Cooke-Triplet'
+  type: ctype:cooke-triplet
+  note: Cooke triplet and its variants.
+- line: 'cooke: Gauß/lichtstark'
+  type: ctype:double-gauss
+  note: H. W. Lee's fast Gauss-type lenses.
+- line: 'cooke: Tele'
+  type: ctype:telephoto
+  note: Telephoto lenses.
+- line: 'crown: Anastigmat'
+  type: ctype:anastigmat
+  note: Generic anastigmat programme; no more specific type is stated.
+- line: 'crown: Porträt'
+  type: null
+  note: Grouped by application (studio portraiture); construction not stated.
+- line: 'crown: Rectilinear/Achromat'
+  type: null
+  note: Mixes rectilinear, convertible, wide-angle and simple achromatic lenses.
+- line: 'dallmeyer: Achromat/Petzval'
+  type: null
+  note: Mixes landscape achromats and Petzval portrait lenses.
+- line: 'dallmeyer: Anastigmat'
+  type: null
+  note: Several constructions (Stigmatic, Pentac, Dalmac and others).
+- line: 'dallmeyer: Rectilinear'
+  type: ctype:aplanat
+  note: Rapid and Wide Angle Rectilinear; the common parent is aplanat.
+- line: 'dallmeyer: Tele-Anastigmat'
+  type: ctype:telephoto
+  note: Self-contained telephoto lenses such as the Dallon.
+- line: 'dallmeyer: Tele-Ansatz'
+  type: ctype:telephoto
+  note: Negative tele attachment and Adon, forming a telephoto system.
+- line: 'dancer: Porträt/Petzval'
+  type: ctype:petzval-portrait
+  note: Portrait and studio lenses, predominantly of Petzval type.
+- line: 'darlot: Achromat/Petzval'
+  type: null
+  note: Mixes landscape achromats and Petzval portrait lenses.
+- line: 'darlot: Anastigmat'
+  type: ctype:anastigmat
+  note: Turillon's anastigmats; only the general anastigmat class fits all.
+- line: 'darlot: Hémisphérique'
+  type: ctype:aplanat
+  note: Globe type and later Rapid Rectilinear, both under aplanat in the tree.
+- line: 'derogy: Achromat/Petzval'
+  type: null
+  note: Mixes landscape achromats and Petzval portrait lenses.
+- line: 'derogy: Anastigmat'
+  type: ctype:anastigmat
+  note: Generic anastigmat line; no more specific type is stated.
+- line: 'derogy: Aplanat/Rectiligne'
+  type: ctype:aplanat
+  note: Symmetrical rectilinear doublets; Globe is a subtype of aplanat in the tree.
+- line: 'derogy: Teleobjektive'
+  type: ctype:telephoto
+  note: Telephoto lenses and tele-anastigmats.
+- line: 'dietzler: Orthoskop/Dialyt'
+  type: null
+  note: 'Groups different early constructions: orthoscopes and dialytes.'
+- line: 'dietzler: Porträt/Petzval'
+  type: ctype:petzval-portrait
+  note: Portrait and studio lenses, predominantly of Petzval type.
+- line: 'duboscq: Landschaft/Achromat'
+  type: null
+  note: Mixes landscape achromats, menisci and periscopes.
+- line: 'duboscq: Teleobjektive'
+  type: ctype:telephoto
+  note: Telephoto lenses and tele-anastigmats.
+- line: 'emil-busch: Anastigmat'
+  type: null
+  note: Several constructions (Omnar, Stigmar, Leukar, Glaukar, Glyptar).
+- line: 'emil-busch: Aplanat/Pantoskop'
+  type: null
+  note: Mixes the wide-angle Pantoskop, periscopes and rapid aplanats.
+- line: 'emil-busch: Petzval/Achromat'
+  type: null
+  note: Mixes Petzval portrait lenses, a landscape lens and a triplet.
+- line: 'emil-busch: Tele'
+  type: ctype:telephoto
+  note: Bis-Telar fixed-focal-length telephoto lenses.
+- line: 'emil-busch: Weichzeichner'
+  type: null
+  note: Grouped by soft-focus effect, not by one construction.
+- line: 'ernemann: Aplanat/Periskop'
+  type: null
+  note: 'Two types: aplanat and periscope.'
+- line: 'ernemann: Doppel-Anastigmat'
+  type: ctype:anastigmat-symmetrical
+  note: Double anastigmats; only the general symmetrical-anastigmat class is supported.
+- line: 'ernemann: Ernostar'
+  type: ctype:ernostar
+  note: Bertele's Ernostar.
+- line: 'ernemann: Triplet/Tessar-Typ'
+  type: null
+  note: 'Two types: triplet and Tessar.'
+- line: 'francais: Achromat/Petzval'
+  type: null
+  note: Mixes landscape achromats and Petzval portrait lenses.
+- line: 'francais: Anastigmat'
+  type: ctype:anastigmat
+  note: Generic anastigmat line; no more specific type is stated.
+- line: 'francais: Aplanat/Rectiligne'
+  type: ctype:aplanat
+  note: Symmetrical rectilinear doublets; Globe is a subtype of aplanat in the tree.
+- line: 'fritsch: Anastigmat'
+  type: ctype:anastigmat
+  note: Licensed Zeiss and Goerz anastigmats; only the general anastigmat class fits both.
+- line: 'fritsch: Aplanat'
+  type: null
+  note: Mixes symmetrical aplanats and unsymmetrical antiplanets.
+- line: 'fritsch: Porträt/Landschaft'
+  type: null
+  note: Mixes simple landscape and long-focus lenses with a fast portrait lens.
+- line: 'gasc-charconnet: Achromat/Petzval'
+  type: null
+  note: Mixes Petzval portrait lenses and simple landscape lenses.
+- line: 'gasc-charconnet: Weitwinkel/Aplanat'
+  type: ctype:aplanat
+  note: Globe type, aplanat and wide-angle doublets of the aplanat family.
+- line: 'goerz: Anastigmat'
+  type: null
+  note: Several constructions, including dialytes (Celor, Dogmar) and the Hypar triplet, plus camera lenses.
+- line: 'goerz: Aplanat'
+  type: null
+  note: Mixes aplanats and landscape lenses.
+- line: 'goerz: Dagor'
+  type: ctype:dagor
+  note: Goerz Double Anastigmat / Dagor.
+- line: 'goerz: Landschaft/Achromat'
+  type: null
+  note: Mixes landscape achromats, menisci and periscopes.
+- line: 'goerz: Tele'
+  type: ctype:telephoto
+  note: Telenegative attachment and Telegor telephoto lens.
+- line: 'goerz: Universal (Fassung)'
+  type: null
+  note: Grouped by use and mounting (general-purpose), not by construction.
+- line: 'goerz: Weitwinkel'
+  type: null
+  note: 'Two different wide-angle designs: Hypergon and Rectagon.'
+- line: 'graf: Anastigmat'
+  type: ctype:anastigmat
+  note: Anastigmats for plate and hand cameras; no more specific type is stated.
+- line: 'gray: Anastigmat/Universal'
+  type: null
+  note: Mixed group of anastigmats and universal lenses.
+- line: 'gray: Landschaft/Achromat'
+  type: null
+  note: Mixes landscape achromats, menisci and periscopes.
+- line: 'gray: Weitwinkel'
+  type: null
+  note: Grouped by angle of view (wide-angle and panoramic), several types.
+- line: 'grubb: Achromat/Petzval'
+  type: null
+  note: Mixes Grubb's aplanatic landscape lens and portrait lenses.
+- line: 'grubb: Doublet'
+  type: ctype:grubb-doublet
+  note: Symmetrical doublet made of two Grubb aplanatic components; missing as a type.
+- line: 'gundlach: Achromat/Porträt'
+  type: null
+  note: Mixes a landscape lens and several studio portrait lenses.
+- line: 'gundlach: Anastigmat'
+  type: ctype:anastigmat
+  note: Turner-Reich, Verastigmat and Radar; only the general anastigmat class fits.
+- line: 'gundlach: Rectilinear'
+  type: ctype:aplanat
+  note: Symmetrical and convertible doublets of the rectilinear family.
+- line: 'gundlach: Tele'
+  type: ctype:telephoto
+  note: Telephoto lenses, fixed and variable.
+- line: 'harrison-schnitzer: Petzval/Porträt'
+  type: null
+  note: Mixes Petzval portrait lenses and the orthoscope.
+- line: 'harrison-schnitzer: Weitwinkel'
+  type: ctype:globe-lens
+  note: The line is the Globe Lens.
+- line: 'hartnack: Miethe-Objektive'
+  type: null
+  note: Grouped by designer; includes anastigmats and a landscape lens.
+- line: 'hermagis: Achromat/Petzval'
+  type: null
+  note: Mixes landscape achromats and Petzval portrait lenses.
+- line: 'hermagis: Anastigmat'
+  type: ctype:anastigmat
+  note: Anastigmats from 1895 to the 1920s; only the general anastigmat class fits.
+- line: 'hermagis: Aplanat/Rectiligne'
+  type: ctype:aplanat
+  note: Symmetrical rectilinear doublets; Globe is a subtype of aplanat in the tree.
+- line: 'hermagis: Teleobjektive'
+  type: ctype:telephoto
+  note: Telephoto lenses and tele-anastigmats.
+- line: 'holmes-booth-haydens: Porträt/Petzval'
+  type: ctype:petzval-portrait
+  note: Portrait and studio lenses, predominantly of Petzval type.
+- line: 'horne-thornthwaite: Landschaft/Achromat'
+  type: null
+  note: Mixes landscape achromats, menisci and periscopes.
+- line: 'horne-thornthwaite: Rectilinear/Aplanat'
+  type: ctype:aplanat
+  note: Rectilinear, Aplanat and Euryskop are all aplanat types.
+- line: 'horne-thornthwaite: Weitwinkel'
+  type: null
+  note: Grouped by angle of view (wide-angle and panoramic), several types.
+- line: 'ica: Doppel-Anastigmat'
+  type: ctype:anastigmat-symmetrical
+  note: Cemented (Dagor type) and uncemented double anastigmats; the common parent is used.
+- line: 'ica: Triplet/Tessar-Typ'
+  type: null
+  note: 'Two types: three-element and four-element (Tessar-type) anastigmats.'
+- line: 'ilex: Anastigmat'
+  type: ctype:anastigmat
+  note: Anastigmats sold in Ilex shutters; no single more specific type.
+- line: 'ilex: Porträt'
+  type: null
+  note: Grouped by application, including a soft-focus lens.
+- line: 'ilex: Symmetrical/Weitwinkel'
+  type: null
+  note: Mixes symmetrical convertible lenses and f/16 wide-angle lenses.
+- line: 'ilex: Teleobjektive'
+  type: ctype:telephoto
+  note: Telephoto lenses and tele-anastigmats.
+- line: 'jarret: Anastigmat/Universal'
+  type: null
+  note: Mixed group of anastigmats and universal lenses.
+- line: 'jarret: Landschaft/Achromat'
+  type: null
+  note: Mixes landscape achromats, menisci and periscopes.
+- line: 'jarret: Rectilinear/Aplanat'
+  type: ctype:aplanat
+  note: Rectilinear, Aplanat and Euryskop are all aplanat types.
+- line: 'kern: Anastigmat/Universal'
+  type: null
+  note: Mixed group of anastigmats and universal lenses.
+- line: 'kodak: Einfachoptik'
+  type: null
+  note: Mixes simple constructions from a meniscus to a triplet.
+- line: 'koristka: Eigene Anastigmate'
+  type: ctype:anastigmat
+  note: Koristka's own anastigmat designs; only the general anastigmat class fits all.
+- line: 'koristka: Teleobjektive'
+  type: ctype:telephoto
+  note: Telephoto lenses and tele-anastigmats.
+- line: 'koristka: Weichzeichner'
+  type: null
+  note: Grouped by soft-focus effect, not by one construction.
+- line: 'kranz: Landschaft/Achromat'
+  type: null
+  note: Mixes landscape achromats, menisci and periscopes.
+- line: 'kranz: Orthoskop/Dialyt'
+  type: null
+  note: 'Groups different early constructions: orthoscopes and dialytes.'
+- line: 'kranz: Porträt/Petzval'
+  type: ctype:petzval-portrait
+  note: Portrait and studio lenses, predominantly of Petzval type.
+- line: 'kranz: Rectilinear/Aplanat'
+  type: ctype:aplanat
+  note: Rectilinear, Aplanat and Euryskop are all aplanat types.
+- line: 'krauss: Anastigmat/Protar'
+  type: ctype:zeiss-anastigmat
+  note: Zeiss Anastigmat (Protar) made under license.
+- line: 'krauss: Planar/Unar/Tessar'
+  type: null
+  note: Three different licensed constructions.
+- line: 'krauss: Tele'
+  type: ctype:telephoto
+  note: Telephoto lens, Tele-Tessar and tele attachments.
+- line: 'laack: Dialytar/Pololyt'
+  type: null
+  note: Mixes dialytes, Tessar types and triplets.
+- line: 'laack: Doppelanastigmat'
+  type: ctype:anastigmat-symmetrical
+  note: Dagor-type and Plasmat-type lenses; the common parent is used.
+- line: 'laack: Petzval/Aplanat'
+  type: null
+  note: 'Two types: Petzval and aplanat.'
+- line: 'laack: Teleobjektive'
+  type: ctype:telephoto
+  note: Telephoto lenses and tele-anastigmats.
+- line: 'lancaster: Landschaftslinse'
+  type: ctype:single-lens
+  note: Simple menisci and achromats; both fall under the single-lens parent.
+- line: 'lancaster: Rectigraph'
+  type: ctype:aplanat
+  note: Lancaster's Rapid Rectilinear and its variants.
+- line: 'leitz: Großformat'
+  type: null
+  note: Grouped by format (lenses for plate cameras), different constructions.
+- line: 'lerebours-secretan: Achromat/Petzval'
+  type: null
+  note: Mixes landscape achromats and Petzval portrait lenses.
+- line: 'meyer-optik: Aristostigmat'
+  type: null
+  note: Several early Meyer anastigmat constructions under one line.
+- line: 'meyer-optik: Plasmat'
+  type: ctype:plasmat
+  note: Rudolph's Plasmat family.
+- line: 'meyer-optik: Porträt/Petzval'
+  type: ctype:petzval-portrait
+  note: Portrait and studio lenses, predominantly of Petzval type.
+- line: 'meyer-optik: Trioplan'
+  type: ctype:cooke-triplet
+  note: Simple three-element anastigmats of Cooke-triplet form.
+- line: 'millet: Landschaft/Achromat'
+  type: null
+  note: Mixes landscape achromats, menisci and periscopes.
+- line: 'millet: Porträt/Petzval'
+  type: ctype:petzval-portrait
+  note: Portrait and studio lenses, predominantly of Petzval type.
+- line: 'morrison: Porträt/Gruppe'
+  type: null
+  note: Grouped by application (portrait, groups, copying).
+- line: 'morrison: Weitwinkel'
+  type: null
+  note: Grouped by angle of view; several Morrison models without one established type.
+- line: 'perken-son-rayment: Landschaft/Achromat'
+  type: null
+  note: Mixes landscape achromats, menisci and periscopes.
+- line: 'perken-son-rayment: Porträt/Petzval'
+  type: ctype:petzval-portrait
+  note: Portrait and studio lenses, predominantly of Petzval type.
+- line: 'perken-son-rayment: Rectilinear/Aplanat'
+  type: ctype:aplanat
+  note: Rectilinear, Aplanat and Euryskop are all aplanat types.
+- line: 'perken-son-rayment: Weitwinkel'
+  type: null
+  note: Grouped by angle of view (wide-angle and panoramic), several types.
+- line: 'pinkham-smith: Weichzeichner'
+  type: null
+  note: Grouped by soft-focus effect, not by one construction.
+- line: 'plaubel: Anastigmat/Universal'
+  type: null
+  note: Mixed group of anastigmats and universal lenses.
+- line: 'plaubel: Anticomar'
+  type: null
+  note: 'Two types: triplets and Tessar types.'
+- line: 'plaubel: Orthar'
+  type: ctype:anastigmat-symmetrical
+  note: Double and convertible anastigmats; the general symmetrical-anastigmat class is used.
+- line: 'plaubel: Tele'
+  type: ctype:telephoto
+  note: Variable and fixed telephoto lenses.
+- line: 'ploessl: Landschaft/Achromat'
+  type: null
+  note: Mixes landscape achromats, menisci and periscopes.
+- line: 'radiguet-massiot: Landschaft/Achromat'
+  type: null
+  note: Mixes landscape achromats, menisci and periscopes.
+- line: 'radiguet-massiot: Rectilinear/Aplanat'
+  type: ctype:aplanat
+  note: Rectilinear, Aplanat and Euryskop are all aplanat types.
+- line: 'radiguet-massiot: Teleobjektive'
+  type: ctype:telephoto
+  note: Telephoto lenses and tele-anastigmats.
+- line: 'radiguet-massiot: Weitwinkel'
+  type: null
+  note: Grouped by angle of view (wide-angle and panoramic), several types.
+- line: 'reichert: Anastigmat'
+  type: ctype:anastigmat
+  note: Several Reichert anastigmats; only the general anastigmat class fits all.
+- line: 'reichert: Porträt/Petzval'
+  type: ctype:petzval-portrait
+  note: Portrait and studio lenses, predominantly of Petzval type.
+- line: 'reichert: Teleobjektive'
+  type: ctype:telephoto
+  note: Telephoto lenses and tele-anastigmats.
+- line: 'rietzschel: Anastigmat'
+  type: null
+  note: Several constructions, including dialytes and triplets.
+- line: 'rietzschel: Linear'
+  type: ctype:anastigmat-symmetrical
+  note: Symmetrical eight-element double anastigmat in many series.
+- line: 'rietzschel: Tele'
+  type: ctype:telephoto
+  note: Tele attachment and Telinear telephoto lens.
+- line: 'roach: Landschaft/Achromat'
+  type: null
+  note: Mixes landscape achromats, menisci and periscopes.
+- line: 'roach: Porträt/Petzval'
+  type: ctype:petzval-portrait
+  note: Portrait and studio lenses, predominantly of Petzval type.
+- line: 'rodenstock: Platte/Atelier'
+  type: null
+  note: Mixes aplanats, double anastigmats and the soft-focus Imagon.
+- line: 'rodenstock: Weichzeichner'
+  type: null
+  note: Grouped by soft-focus effect, not by one construction.
+- line: 'ross: Achromat/Petzval'
+  type: null
+  note: Mixes landscape achromats, a triplet and Petzval portrait lenses.
+- line: 'ross: Anastigmat'
+  type: null
+  note: Several constructions (Concentric, Symmetric Anastigmat, Homocentric, Combinable).
+- line: 'ross: Symmetrical'
+  type: ctype:symmetrical
+  note: Symmetrical doublets from 1841 to the Rapid Symmetrical; broader than aplanat alone.
+- line: 'ross: Tele'
+  type: ctype:telephoto
+  note: Tele attachment, Telecentric and Teleros.
+- line: 'ross: Universal (Fassung)'
+  type: null
+  note: Grouped by use and mounting (general-purpose), not by construction.
+- line: 'ross: Weitwinkel'
+  type: null
+  note: Grouped by angle of view (wide-angle and panoramic), several types.
+- line: 'roussel: Anastigmat'
+  type: null
+  note: Several constructions from the Anti-Spectroscopique to Trylor and Kynor.
+- line: 'roussel: Rectilinear/Aplanat'
+  type: ctype:aplanat
+  note: Rectilinear, Aplanat and Euryskop are all aplanat types.
+- line: 'schulze-bartels: Porträt/Petzval'
+  type: ctype:petzval-portrait
+  note: Portrait and studio lenses, predominantly of Petzval type.
+- line: 'schulze-billerbeck: Anastigmat/Universal'
+  type: null
+  note: Mixed group of anastigmats and universal lenses.
+- line: 'slater: Landschaft/Achromat'
+  type: null
+  note: Mixes landscape achromats, menisci and periscopes.
+- line: 'slater: Orthoskop/Dialyt'
+  type: null
+  note: 'Groups different early constructions: orthoscopes and dialytes.'
+- line: 'slater: Porträt/Petzval'
+  type: ctype:petzval-portrait
+  note: Portrait and studio lenses, predominantly of Petzval type.
+- line: 'spencer: Weichzeichner'
+  type: null
+  note: Grouped by soft-focus effect, not by one construction.
+- line: 'staeble: Anastigmat'
+  type: ctype:anastigmat
+  note: Several Staeble anastigmat series; only the general anastigmat class fits all.
+- line: 'staeble: Aplanat'
+  type: ctype:aplanat
+  note: Inexpensive universal aplanats.
+- line: 'staeble: Tele'
+  type: ctype:telephoto
+  note: Plate-era telephoto lenses.
+- line: 'staeble: Weichzeichner'
+  type: null
+  note: Grouped by soft-focus effect, not by one construction.
+- line: 'steinheil: Anastigmat'
+  type: null
+  note: Several constructions, including triplets (Unofocal, Triplar, Cassar, Quinar and others).
+- line: 'steinheil: Anastigmat/Universal'
+  type: null
+  note: Mixed group of anastigmats and universal lenses.
+- line: 'steinheil: Antiplanet'
+  type: ctype:antiplanet
+  note: Steinheil Antiplanets.
+- line: 'steinheil: Makro'
+  type: null
+  note: Grouped by application (close-up and bellows work), not by construction.
+- line: 'steinheil: Orthostigmat'
+  type: ctype:orthostigmat
+  note: Steinheil Orthostigmat.
+- line: 'steinheil: Periskop/Aplanat'
+  type: null
+  note: 'Two types: Steinheil Periscope and Steinheil Aplanat.'
+- line: 'steinheil: Tele'
+  type: ctype:telephoto
+  note: 'Telephoto principle: Group Antiplanet with a negative lens.'
+- line: 'suter: Achromat/Petzval'
+  type: null
+  note: Mixes landscape lenses, monocles and a Petzval portrait lens.
+- line: 'suter: Anastigmat'
+  type: ctype:anastigmat
+  note: Zeiss-licensed and later own symmetrical anastigmats; the general class fits both.
+- line: 'suter: Aplanat'
+  type: ctype:aplanat
+  note: Suter's aplanats.
+- line: 'suter: Teleobjektive'
+  type: ctype:telephoto
+  note: Telephoto lenses and tele-anastigmats.
+- line: 'swift: Landschaft/Achromat'
+  type: null
+  note: Mixes landscape achromats, menisci and periscopes.
+- line: 'swift: Porträt/Petzval'
+  type: ctype:petzval-portrait
+  note: Portrait and studio lenses, predominantly of Petzval type.
+- line: 'swift: Rectilinear/Aplanat'
+  type: ctype:aplanat
+  note: Rectilinear, Aplanat and Euryskop are all aplanat types.
+- line: 'swift: Weitwinkel'
+  type: null
+  note: Grouped by angle of view (wide-angle and panoramic), several types.
+- line: 'voigtlaender: Anastigmat'
+  type: null
+  note: Several constructions (Collinear, Heliar, Dynar, Skopar and others).
+- line: 'voigtlaender: Aplanat (Euryskop)'
+  type: ctype:euryscope
+  note: Voigtländer Euryskop.
+- line: 'voigtlaender: Petzval/Achromat'
+  type: null
+  note: Mixes Petzval portrait lenses and landscape achromats.
+- line: 'watson: Anastigmat/Universal'
+  type: null
+  note: Mixed group of anastigmats and universal lenses.
+- line: 'watson: Holostigmat'
+  type: ctype:anastigmat-symmetrical
+  note: Watson's convertible anastigmat; mapped to the general symmetrical-anastigmat class.
+- line: 'watson: Rectilinear'
+  type: ctype:aplanat
+  note: Rapid and Wide-Angle Rectilinear; the common parent is aplanat.
+- line: 'wollensak: Achromat/Rectilinear'
+  type: null
+  note: Mixes landscape, rectilinear and wide-angle lenses.
+- line: 'wollensak: Porträt'
+  type: ctype:petzval-portrait
+  note: Petzval studio portrait lenses (Vesta, Vitax).
+- line: 'wollensak: Spiegeltele'
+  type: ctype:catadioptric
+  note: Catadioptric mirror lenses.
+- line: 'wray: Anastigmat'
+  type: null
+  note: Platystigmat and decades of Lustrar lenses in different constructions.
+- line: 'wray: Landschaftslinse'
+  type: null
+  note: Mixes simple and cemented landscape lenses with stereo lenses of unstated construction.
+- line: 'wray: Rectilinear'
+  type: ctype:aplanat
+  note: Rapid and Wide-Angle Rectilinear; the common parent is aplanat.
+- line: 'wray: Tele'
+  type: ctype:telephoto
+  note: Telephoto lenses.
+- line: 'wray: Weichzeichner'
+  type: null
+  note: Grouped by soft-focus effect, not by one construction.
+- line: 'zentmayer: Weitwinkel'
+  type: null
+  note: Grouped by angle of view (wide-angle and panoramic); no single type stated.
+- line: 'zion: Anastigmat'
+  type: ctype:anastigmat-symmetrical
+  note: Zion's own symmetrical anastigmats.
+- line: 'zion: Rectilinear/Periskop'
+  type: null
+  note: 'Two types: rectilinear and periscope.'

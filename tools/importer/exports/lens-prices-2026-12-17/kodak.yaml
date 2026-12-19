@@ -1,0 +1,49 @@
+ektra-ektar-135mm-f3.8-1941:
+  thelensdb:
+    date: '2026-12-07'
+    name: Kodak Ektar 135mm F/3.8
+    url: https://thelensdb.com/lenses/kodak-ektar-135mm-f38-1941
+    used_usd: $262–$290
+    variant: false
+ektra-ektar-35mm-f3.3-1941:
+  thelensdb:
+    date: '2026-12-07'
+    name: Kodak EKTAR 35mm F/3.3
+    url: https://thelensdb.com/lenses/kodak-ektar-35mm-f33-1941
+    used_usd: $479–$530
+    variant: false
+ektra-ektar-50mm-f1.9-1941:
+  thelensdb:
+    date: '2026-12-07'
+    name: Kodak Ektar 50mm F/1.9
+    url: https://thelensdb.com/lenses/kodak-ektar-50mm-f19-1941
+    used_usd: $2,532
+    variant: false
+ektra-ektar-50mm-f3.5-1941:
+  thelensdb:
+    date: '2026-12-07'
+    name: Kodak Ektar 50mm F/3.5
+    url: https://thelensdb.com/lenses/kodak-ektar-50mm-f35-1941
+    used_usd: $20
+    variant: false
+ektra-ektar-90mm-f3.5-1941:
+  thelensdb:
+    date: '2026-12-07'
+    name: Kodak EKTAR 90mm F/3.5
+    url: https://thelensdb.com/lenses/kodak-ektar-90mm-f35-1941
+    used_usd: $141–$365
+    variant: false
+hasselblad-ektar-135mm-f3.5-1948:
+  thelensdb:
+    date: '2026-12-07'
+    name: Kodak EKTAR 135mm F/3.5 L
+    url: https://thelensdb.com/lenses/kodak-ektar-135mm-f35-l-1949
+    used_usd: $110–$1,049
+    variant: false
+hasselblad-ektar-80mm-f2.8-1948:
+  thelensdb:
+    date: '2026-12-07'
+    name: Kodak EKTAR 80mm F/2.8 L
+    url: https://thelensdb.com/lenses/kodak-ektar-80mm-f28-l-1948
+    used_usd: $550–$1,200
+    variant: false

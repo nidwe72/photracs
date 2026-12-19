@@ -1,0 +1,673 @@
+export: lines.yaml
+format_version: 1
+generated: '2026-12-17'
+makers:
+- leitz
+- nikon
+- voigtlaender
+- goerz
+- agfa
+records:
+- key: line:leitz:visoflex
+  name: Visoflex
+  producer: maker:leitz
+  kind: SERIES
+  parent: line:leitz:messsucher
+  note: Telephoto and macro lenses for the reflex housing on rangefinder Leicas (PLOOT 1935, Visoflex from 1951).
+  from: 1935
+  members:
+  - lens:telyt-200mm-f4.5-1935
+  - lens:telyt-400mm-f5-1936
+  - lens:hektor-v-125mm-f2-5-1954
+  - lens:telyt-v-200mm-f4-1959
+  - lens:elmar-v-65mm-f3-5-1960
+  - lens:telyt-v-280mm-f4-8-1961
+  - lens:telyt-400mm-f5-6-1966
+  - lens:telyt-560mm-f5-6-1966
+  - lens:macro-elmar-100mm-f4-1968
+  - lens:telyt-400mm-f6-8-1968
+  - lens:telyt-560mm-f6-8-1970
+  certainty: PROBABLE
+- key: line:leitz:tl
+  name: TL
+  producer: maker:leitz
+  kind: SERIES
+  parent: line:leitz:l-bajonett
+  note: 'L-mount lenses first made for the mirrorless APS-C Leica T (later TL, CL). SERIES under mount leica-l: APS-C lenses
+    (format line, not a coupling stage)'
+  from: 2014
+  members:
+  - lens:apo-vario-elmar-tl-55-135mm-f3-5-4-5-2014
+  - lens:summicron-tl-23mm-f2-2014
+  - lens:super-vario-elmar-tl-11-23mm-f3-5-4-5-2014
+  - lens:vario-elmar-tl-18-56mm-f3-5-5-6-2014
+  - lens:apo-macro-elmarit-tl-60mm-f2-8-2016
+  - lens:summilux-tl-35mm-f1-4-2016
+  - lens:elmarit-tl-18mm-f2-8-2017
+  certainty: PROBABLE
+- key: line:leitz:sl
+  name: SL
+  producer: maker:leitz
+  kind: SERIES
+  parent: line:leitz:l-bajonett
+  note: 'Full-frame lenses for the L-mount of the mirrorless SL; L-Mount Alliance with Panasonic and Sigma since 2018. SERIES
+    under mount leica-l: full-frame lenses'
+  from: 2015
+  members:
+  - lens:apo-vario-elmarit-sl-90-280mm-f2-8-4-2015
+  - lens:vario-elmarit-sl-24-90mm-f2-8-4-2015
+  - lens:summilux-sl-50mm-f1-4-2016
+  - lens:apo-summicron-sl-75mm-f2-2017
+  - lens:apo-summicron-sl-90mm-f2-2017
+  - lens:apo-summicron-sl-50mm-f2-2018
+  - lens:super-vario-elmar-sl-16-35mm-f3-5-4-5-2018
+  - lens:apo-summicron-sl-35mm-f2-2019
+  - lens:apo-summicron-sl-28mm-f2-2021
+  - lens:vario-elmarit-sl-24-70mm-f2-8-2021
+  - lens:extender-l-1-4x-2023
+  - lens:summicron-sl-35mm-f2-2023
+  - lens:summicron-sl-50mm-f2-2023
+  - lens:super-apo-summicron-sl-21mm-f2-2023
+  - lens:super-vario-elmarit-sl-14-24mm-f2-8-2023
+  - lens:vario-elmar-sl-100-400mm-f5-6-3-2023
+  - lens:extender-l-2x-2024
+  - lens:vario-elmarit-sl-70-200mm-f2-8-2024
+  - lens:vario-elmarit-sl-28-70mm-f2-8-2025
+  - lens:apo-macro-elmarit-sl-100mm-f2-8-2026
+  - lens:summilux-sl-50mm-f1-4-2026
+  certainty: PROBABLE
+- key: line:leitz:festobjektive
+  name: Festobjektive
+  producer: maker:leitz
+  kind: SERIES
+  note: Lenses built into a camera or shutter, not interchangeable.
+  from: 1995
+  members:
+  - lens:summarit-40mm-f2-4-minilux-1995
+  - lens:elmarit-24mm-f2-8-x1-2009
+  - lens:vario-elmar-18-46mm-f3-5-6-4-x-vario-2013
+  - lens:summilux-23mm-f1-7-x-2014
+  - lens:summilux-28mm-f1-7-q-2015
+  - lens:apo-summicron-43mm-f2-q3-43-2024
+  certainty: PROBABLE
+- key: line:leitz:messsucher
+  name: Rangefinder
+  producer: maker:leitz
+  kind: GROUP
+  certainty: PROBABLE
+- key: line:leitz:l-bajonett
+  name: L-Bajonett
+  producer: maker:leitz
+  kind: GROUP
+  certainty: PROBABLE
+- key: line:nikon:series-e
+  name: Series E
+  producer: maker:nikon
+  kind: SERIES
+  parent: line:nikon:f-manuell
+  note: Low-cost line for entry-level cameras (EM, FG), plastic parts, own designs.
+  from: 1979
+  members:
+  - lens:series-e-100mm-f2.8-1979
+  - lens:series-e-28mm-f2.8-1979
+  - lens:series-e-35mm-f2.5-1979
+  - lens:series-e-50mm-f1.8-1979
+  - lens:series-e-zoom-75-150mm-f3.5-1980
+  - lens:series-e-135mm-f2.8-1981
+  - lens:series-e-zoom-36-72mm-f3.5-1981
+  - lens:series-e-zoom-70-210mm-f4-1981
+  certainty: PROBABLE
+- key: line:nikon:af-i
+  name: AF-I
+  producer: maker:nikon
+  kind: SYSTEM
+  parent: line:nikon:f-autofokus
+  note: 'First motor in the lens (coreless motor). SYSTEM: focus-drive family (ring motor), coupling generation #af-d'
+  from: 1992
+  members:
+  - lens:af-i-nikkor-300mm-f2.8d-ed-if-1992
+  - lens:af-i-nikkor-600mm-f4d-ed-if-1992
+  - lens:af-i-teleconverter-tc-14e-1992
+  - lens:af-i-teleconverter-tc-20e-1992
+  - lens:af-i-nikkor-400mm-f2.8d-ed-if-1994
+  - lens:af-i-nikkor-500mm-f4d-ed-if-1994
+  certainty: PROBABLE
+- key: line:nikon:af-s
+  name: AF-S
+  producer: maker:nikon
+  kind: SYSTEM
+  parent: line:nikon:f-autofokus
+  note: 'Ultrasonic motor in the lens (G = no aperture ring, E = electromagnetic diaphragm). SYSTEM: focus-drive family (ultrasonic
+    motor), coupling generation #af-d or #e'
+  from: 1996
+  members:
+  - lens:af-s-300mm-f2.8d-if-ed-1996
+  - lens:af-s-600mm-f4d-if-ed-1996
+  - lens:af-s-500mm-f4d-if-ed-1997
+  - lens:af-s-400mm-f2.8d-if-ed-1998
+  - lens:af-s-80-200mm-f2.8d-if-ed-1998
+  - lens:af-s-17-35mm-f2.8d-if-ed-1999
+  - lens:af-s-28-70mm-f2.8d-if-ed-1999
+  - lens:af-s-300mm-f4d-if-ed-2000
+  - lens:af-s-300mm-f2.8d-if-ed-ii-2001
+  - lens:af-s-400mm-f2.8d-if-ed-ii-2001
+  - lens:af-s-500mm-f4d-if-ed-ii-2001
+  - lens:af-s-600mm-f4d-if-ed-ii-2001
+  - lens:af-s-teleconverter-tc-14e-ii-2001
+  - lens:af-s-teleconverter-tc-20e-ii-2001
+  - lens:af-s-24-85mm-f3.5-4.5g-if-ed-2002
+  - lens:af-s-dx-12-24mm-f4g-if-ed-2003
+  - lens:af-s-dx-17-55mm-f2.8g-if-ed-2003
+  - lens:af-s-vr-200-400mm-f4g-if-ed-2003
+  - lens:af-s-vr-24-120mm-f3.5-5.6g-if-ed-2003
+  - lens:af-s-vr-70-200mm-f2.8g-if-ed-2003
+  - lens:af-s-dx-18-70mm-f3.5-4.5g-if-ed-2004
+  - lens:af-s-teleconverter-tc-17e-ii-2004
+  - lens:af-s-vr-200mm-f2g-if-ed-2004
+  - lens:af-s-vr-300mm-f2.8g-if-ed-2004
+  - lens:af-s-dx-vr-18-200mm-f3.5-5.6g-if-ed-2005
+  - lens:af-s-dx-18-55mm-f3.5-5.6g-ed-2005
+  - lens:af-s-dx-55-200mm-f4-5.6g-ed-2005
+  - lens:af-s-dx-18-135mm-f3.5-5.6g-if-ed-2006
+  - lens:af-s-dx-18-55mm-f3.5-5.6g-ed-ii-2006
+  - lens:af-s-vr-micro-105mm-f2.8g-if-ed-2006
+  - lens:af-s-vr-70-300mm-f4.5-5.6g-if-ed-2006
+  - lens:af-s-dx-18-55mm-f3.5-5.6g-vr-2007
+  - lens:af-s-dx-vr-55-200mm-f4-5.6g-if-ed-2007
+  - lens:af-s-14-24mm-f2.8g-ed-2007
+  - lens:af-s-24-70mm-f2.8g-ed-2007
+  - lens:af-s-400mm-f2.8g-ed-vr-2007
+  - lens:af-s-500mm-f4g-ed-vr-2007
+  - lens:af-s-600mm-f4g-ed-vr-2007
+  - lens:af-s-dx-16-85mm-f3.5-5.6g-ed-vr-2008
+  - lens:af-s-dx-18-105mm-f3.5-5.6g-ed-vr-2008
+  - lens:af-s-micro-60mm-f2.8g-ed-2008
+  - lens:af-s-50mm-f1.4g-2008
+  - lens:af-s-dx-micro-85mm-f3.5g-ed-vr-2009
+  - lens:af-s-dx-10-24mm-f3.5-4.5g-ed-2009
+  - lens:af-s-dx-18-200mm-f3.5-5.6g-ed-vr-ii-2009
+  - lens:af-s-dx-35mm-f1.8g-2009
+  - lens:af-s-300mm-f2.8g-ed-vr-ii-2009
+  - lens:af-s-70-200mm-f2.8g-ed-vr-ii-2009
+  - lens:af-s-teleconverter-tc-20e-iii-2009
+  - lens:af-s-dx-55-300mm-f4.5-5.6g-ed-vr-2010
+  - lens:af-s-16-35mm-f4g-ed-vr-2010
+  - lens:af-s-200mm-f2g-ed-vr-ii-2010
+  - lens:af-s-200-400mm-f4g-ed-vr-ii-2010
+  - lens:af-s-24mm-f1.4g-ed-2010
+  - lens:af-s-24-120mm-f4g-ed-vr-2010
+  - lens:af-s-28-300mm-f3.5-5.6g-ed-vr-2010
+  - lens:af-s-35mm-f1.4g-2010
+  - lens:af-s-85mm-f1.4g-2010
+  - lens:af-s-dx-micro-40mm-f2.8g-2011
+  - lens:af-s-50mm-f1.8g-2011
+  - lens:af-s-dx-18-300mm-f3.5-5.6g-ed-vr-2012
+  - lens:af-s-24-85mm-f3.5-4.5g-ed-vr-2012
+  - lens:af-s-28mm-f1.8g-2012
+  - lens:af-s-70-200mm-f4g-ed-vr-2012
+  - lens:af-s-85mm-f1.8g-2012
+  - lens:af-s-dx-18-140mm-f3.5-5.6g-ed-vr-2013
+  - lens:af-s-18-35mm-f3.5-4.5g-ed-2013
+  - lens:af-s-58mm-f1.4g-2013
+  - lens:af-s-800mm-f5.6e-fl-ed-vr-2013
+  - lens:af-s-80-400mm-f4.5-5.6g-ed-vr-2013
+  - lens:af-s-teleconverter-tc800-1.25e-ed-2013
+  - lens:af-s-dx-18-300mm-f3.5-6.3g-ed-vr-2014
+  - lens:af-s-dx-18-55mm-f3.5-5.6g-vr-ii-2014
+  - lens:af-s-20mm-f1.8g-ed-2014
+  - lens:af-s-35mm-f1.8g-ed-2014
+  - lens:af-s-400mm-f2.8e-fl-ed-vr-2014
+  - lens:af-s-teleconverter-tc-14e-iii-2014
+  - lens:af-s-dx-16-80mm-f2.8-4e-ed-vr-2015
+  - lens:af-s-dx-55-200mm-f4-5.6g-ed-vr-ii-2015
+  - lens:af-s-200-500mm-f5.6e-ed-vr-2015
+  - lens:af-s-24mm-f1.8g-ed-2015
+  - lens:af-s-24-70mm-f2.8e-ed-vr-2015
+  - lens:af-s-300mm-f4e-pf-ed-vr-2015
+  - lens:af-s-500mm-f4e-fl-ed-vr-2015
+  - lens:af-s-600mm-f4e-fl-ed-vr-2015
+  - lens:af-s-105mm-f1.4e-ed-2016
+  - lens:af-s-70-200mm-f2.8e-fl-ed-vr-2016
+  - lens:af-s-fisheye-8-15mm-f3.5-4.5e-ed-2017
+  - lens:af-s-28mm-f1.4e-ed-2017
+  - lens:af-s-180-400mm-f4e-tc1.4-fl-ed-vr-2018
+  - lens:af-s-500mm-f5.6e-pf-ed-vr-2018
+  - lens:af-s-120-300mm-f2.8e-fl-ed-sr-vr-2020
+  certainty: PROBABLE
+- key: line:nikon:af-p
+  name: AF-P
+  producer: maker:nikon
+  kind: SYSTEM
+  parent: line:nikon:f-autofokus
+  note: 'Stepping motor: quiet, for video. SYSTEM: focus-drive family (stepping motor), coupling generation #af-d or #e'
+  from: 2016
+  members:
+  - lens:af-p-dx-18-55mm-f3.5-5.6g-2016
+  - lens:af-p-dx-18-55mm-f3.5-5.6g-vr-2016
+  - lens:af-p-dx-70-300mm-f4.5-6.3g-ed-2016
+  - lens:af-p-dx-70-300mm-f4.5-6.3g-ed-vr-2016
+  - lens:af-p-dx-10-20mm-f4.5-5.6g-vr-2017
+  - lens:af-p-70-300mm-f4.5-5.6e-ed-vr-2017
+  certainty: PROBABLE
+- key: line:nikon:ix-aps
+  name: IX (APS)
+  producer: maker:nikon
+  kind: SERIES
+  parent: line:nikon:f-autofokus
+  note: Only for the APS SLR Pronea.
+  from: 1996
+  members:
+  - lens:ix-nikkor-20-60mm-f3.5-5.6-1996
+  - lens:ix-nikkor-24-70mm-f3.5-5.6-1996
+  - lens:ix-nikkor-60-180mm-f4-5.6-1996
+  - lens:ix-nikkor-30-60mm-f4-5.6-1998
+  - lens:ix-nikkor-60-180mm-f4.5-5.6-1998
+  certainty: PROBABLE
+- key: line:nikon:fruehe-nikkore-canon-bajonett
+  name: Frühe Nikkore (Canon-Bajonett)
+  producer: maker:nikon
+  kind: SERIES
+  parent: line:nikon:messsucher
+  note: Early Nikkors for Hansa Canon / Nikon rangefinders, before the Nikon S bayonet.
+  from: 1935
+  members:
+  - lens:nikkor-5cm-f3.5-1935
+  - lens:nikkor-5cm-f2.8-1937
+  - lens:nikkor-5cm-f4.5-1937
+  - lens:nikkor-h-5cm-f2-1939
+  certainty: PROBABLE
+- key: line:nikon:vergroesserung
+  name: Vergrößerung
+  producer: maker:nikon
+  kind: SERIES
+  parent: line:nikon:sonderoptik
+  note: Enlarging lenses for enlargers (not taking lenses).
+  from: 1948
+  members:
+  - lens:enlarging-nikkor-5cm-f3.5-1948
+  - lens:el-nikkor-50mm-f2.8-1956
+  - lens:el-nikkor-105mm-f5.6-1966
+  - lens:el-nikkor-135mm-f5.6-1966
+  - lens:el-nikkor-63mm-f3.5-1966
+  - lens:el-nikkor-80mm-f5.6-1966
+  - lens:el-nikkor-50mm-f4-1967
+  - lens:el-nikkor-150mm-f5.6-1972
+  - lens:el-nikkor-180mm-f5.6-1972
+  - lens:el-nikkor-210mm-f5.6-1972
+  - lens:el-nikkor-240mm-f5.6-1972
+  - lens:el-nikkor-300mm-f5.6-1972
+  - lens:el-nikkor-360mm-f5.6-1972
+  - lens:el-nikkor-75mm-f4-1972
+  - lens:el-nikkor-n-50mm-f2.8-1979
+  - lens:el-nikkor-n-105mm-f5.6-1980
+  - lens:el-nikkor-n-63mm-f2.8-1980
+  - lens:el-nikkor-n-80mm-f5.6-1980
+  - lens:el-nikkor-n-75mm-f4-1982
+  - lens:el-nikkor-a-135mm-f5.6-1983
+  - lens:el-nikkor-a-150mm-f5.6-1983
+  - lens:el-nikkor-a-180mm-f5.6-1983
+  - lens:el-nikkor-a-210mm-f5.6-1983
+  - lens:el-nikkor-a-240mm-f5.6-1983
+  - lens:el-nikkor-a-300mm-f5.6-1983
+  - lens:el-nikkor-n-40mm-f4-1984
+  - lens:el-nikkor-n-50mm-f4-1984
+  certainty: PROBABLE
+- key: line:nikon:bronica-nikkor
+  name: Bronica-Nikkor
+  producer: maker:nikon
+  kind: SERIES
+  parent: line:nikon:fremdsystem
+  note: Nikkors for the Zenza Bronica medium-format system camera.
+  from: 1958
+  members:
+  - lens:bronica-nikkor-h-50mm-f3.5-1958
+  - lens:bronica-nikkor-p-75mm-f2.8-1958
+  - lens:bronica-nikkor-q-135mm-f3.5-1958
+  - lens:bronica-nikkor-p-200mm-f4-1964
+  - lens:bronica-nikkor-d-40mm-f4-1969
+  - lens:bronica-nikkor-o-50mm-f2.8-1969
+  - lens:bronica-nikkor-p-200mm-f4-1969
+  - lens:bronica-nikkor-q-105mm-f3.5-1969
+  - lens:bronica-nikkor-p-c-300mm-f5.6-1973
+  - lens:bronica-nikkor-h-c-75mm-f2.8-1977
+  certainty: PROBABLE
+- key: line:nikon:auto-nikkor-supertele
+  name: Auto-Nikkor Supertele
+  producer: maker:nikon
+  kind: SERIES
+  parent: line:nikon:f-manuell
+  note: Long Auto-Nikkors of the 1960s with a focusing unit (F camera or Bronica).
+  from: 1964
+  members:
+  - lens:nikkor-p-auto-1200mm-f11-1964
+  - lens:nikkor-p-auto-600mm-f5.6-1964
+  - lens:nikkor-p-auto-800mm-f8-1964
+  - lens:nikkor-q-auto-400mm-f4.5-1964
+  certainty: PROBABLE
+- key: line:nikon:pc-shift-f
+  name: PC/Shift (F)
+  producer: maker:nikon
+  kind: SERIES
+  parent: line:nikon:f-manuell
+  note: Perspective-control and shift lenses (PC, PC-E) for the F mount.
+  from: 1999
+  members:
+  - lens:pc-micro-nikkor-85mm-f2.8d-1999
+  - lens:pc-e-micro-45mm-f2.8d-ed-2008
+  - lens:pc-e-micro-85mm-f2.8d-2008
+  - lens:pc-e-24mm-f3.5d-ed-2008
+  - lens:pc-19mm-f4e-ed-2016
+  certainty: PROBABLE
+- key: line:nikon:f-manuell
+  name: F manual
+  producer: maker:nikon
+  kind: GROUP
+  certainty: PROBABLE
+- key: line:nikon:f-autofokus
+  name: F autofocus
+  producer: maker:nikon
+  kind: GROUP
+  certainty: PROBABLE
+- key: line:nikon:messsucher
+  name: Rangefinder
+  producer: maker:nikon
+  kind: GROUP
+  certainty: PROBABLE
+- key: line:nikon:sonderoptik
+  name: Special optics
+  producer: maker:nikon
+  kind: GROUP
+  certainty: PROBABLE
+- key: line:nikon:fremdsystem
+  name: Other makers' systems
+  producer: maker:nikon
+  kind: GROUP
+  certainty: PROBABLE
+- key: line:voigtlaender:sl-spiegelreflex
+  name: SL (Spiegelreflex)
+  producer: maker:voigtlaender
+  kind: SERIES
+  parent: line:voigtlaender:cosina
+  note: Cosina-Voigtländer versions for SLR mounts (Nikon F, Pentax K, Canon EF …).
+  from: 1999
+  members:
+  - lens:cv-color-heliar-75mm-f2.5-1999
+  - lens:cv-super-wide-heliar-15mm-f4.5-1999
+  - lens:cv-ultra-wide-heliar-12mm-f5.6-2000
+  - lens:cv-macro-apo-lanthar-125mm-f2.5-2001
+  - lens:cv-apo-lanthar-90mm-f3.5-sl-2002
+  - lens:cv-ultron-40mm-f2-2002
+  - lens:cv-apo-lanthar-180mm-f4-2003
+  - lens:cv-nokton-58mm-f1.4-2007
+  - lens:cv-color-skopar-20mm-f3.5-2009
+  - lens:cv-color-skopar-28mm-f2.8-sl-ii-n-2012
+  - lens:cv-apo-skopar-90mm-f2.8-2021
+  - lens:cv-nokton-55mm-f1.2-2023
+  certainty: PROBABLE
+- key: line:voigtlaender:mft
+  name: MFT
+  producer: maker:voigtlaender
+  kind: SERIES
+  parent: line:voigtlaender:cosina
+  note: Cosina-Voigtländer versions for Micro Four Thirds.
+  from: 2010
+  members:
+  - lens:cv-nokton-25mm-f0.95-2010
+  - lens:cv-nokton-17.5mm-f0.95-2012
+  - lens:cv-nokton-42.5mm-f0.95-2013
+  - lens:cv-nokton-10.5mm-f0.95-2015
+  - lens:cv-nokton-60mm-f0.95-2020
+  - lens:cv-super-nokton-29mm-f0.8-2020
+  certainty: PROBABLE
+- key: line:voigtlaender:e
+  name: E
+  producer: maker:voigtlaender
+  kind: SERIES
+  parent: line:voigtlaender:cosina
+  note: Cosina-Voigtländer versions for Sony E.
+  from: 2008
+  members:
+  - lens:cv-nokton-classic-35mm-f1.4-2008
+  - lens:cv-super-wide-heliar-15mm-f4.5-iii-2015
+  - lens:cv-heliar-hyper-wide-10mm-f5.6-2016
+  - lens:cv-ultra-wide-heliar-12mm-f5.6-iii-2016
+  - lens:cv-macro-apo-lanthar-65mm-f2-2017
+  - lens:cv-nokton-40mm-f1.2-2017
+  - lens:cv-color-skopar-21mm-f3.5-2018
+  - lens:cv-macro-apo-lanthar-110mm-f2.5-2018
+  - lens:cv-nokton-50mm-f1.2-2018
+  - lens:cv-apo-lanthar-50mm-f2-2019
+  - lens:cv-nokton-21mm-f1.4-2019
+  - lens:cv-nokton-75mm-f1.5-2019
+  - lens:cv-nokton-35mm-f1.2-iii-2020
+  - lens:cv-apo-lanthar-35mm-f2-2021
+  - lens:cv-nokton-50mm-f1-2022
+  - lens:cv-nokton-28mm-f1.5-2024
+  - lens:cv-apo-lanthar-28mm-f2-2025
+  - lens:cv-portrait-heliar-75mm-f1.8-2025
+  - lens:cv-septon-40mm-f2-2026
+  certainty: PROBABLE
+- key: line:voigtlaender:x
+  name: X
+  producer: maker:voigtlaender
+  kind: SERIES
+  parent: line:voigtlaender:cosina
+  note: Cosina-Voigtländer versions for Fujifilm X.
+  from: 2021
+  members:
+  - lens:cv-nokton-35mm-f1.2-x-2021
+  - lens:cv-macro-apo-ultron-35mm-f2-2022
+  - lens:cv-nokton-23mm-f1.2-2022
+  - lens:cv-nokton-35mm-f0.9-2023
+  - lens:cv-nokton-50mm-f1.2-x-2023
+  - lens:cv-ultron-27mm-f2-2023
+  - lens:cv-color-skopar-18mm-f2.8-2024
+  certainty: PROBABLE
+- key: line:voigtlaender:z
+  name: Z
+  producer: maker:voigtlaender
+  kind: SERIES
+  parent: line:voigtlaender:cosina
+  note: Cosina-Voigtländer versions for Nikon Z.
+  from: 2008
+  members:
+  - lens:cv-nokton-classic-35mm-f1.4-2008
+  - lens:cv-super-wide-heliar-15mm-f4.5-iii-2015
+  - lens:cv-macro-apo-lanthar-65mm-f2-2017
+  - lens:cv-nokton-40mm-f1.2-2017
+  - lens:cv-apo-lanthar-50mm-f2-2019
+  - lens:cv-nokton-75mm-f1.5-2019
+  - lens:cv-nokton-35mm-f1.2-iii-2020
+  - lens:cv-apo-lanthar-35mm-f2-2021
+  - lens:cv-nokton-35mm-f1.2-x-2021
+  - lens:cv-macro-apo-ultron-35mm-f2-2022
+  - lens:cv-nokton-23mm-f1.2-2022
+  - lens:cv-nokton-50mm-f1-2022
+  - lens:cv-nokton-28mm-f1.5-2024
+  - lens:cv-apo-lanthar-28mm-f2-2025
+  - lens:cv-portrait-heliar-75mm-f1.8-2025
+  - lens:cv-septon-40mm-f2-2026
+  certainty: PROBABLE
+- key: line:voigtlaender:rf
+  name: RF
+  producer: maker:voigtlaender
+  kind: SERIES
+  parent: line:voigtlaender:cosina
+  note: Cosina-Voigtländer versions for Canon RF.
+  from: 2008
+  members:
+  - lens:cv-nokton-classic-35mm-f1.4-2008
+  - lens:cv-nokton-40mm-f1.2-2017
+  - lens:cv-nokton-75mm-f1.5-2019
+  - lens:cv-nokton-50mm-f1-2022
+  - lens:cv-portrait-heliar-75mm-f1.8-2025
+  certainty: PROBABLE
+- key: line:voigtlaender:festobjektive
+  name: Festobjektive
+  producer: maker:voigtlaender
+  kind: SERIES
+  note: Lenses built into a camera or shutter, not interchangeable.
+  from: 1910
+  members:
+  - lens:radiar-f6.8-1910
+  - lens:voigtar-f6.3-1926
+  - lens:avuskop-135mm-f7.5-1928
+  - lens:voigtar-f7.7-1929
+  - lens:voigtar-f9-1931
+  - lens:skopar-f3.5-1932
+  - lens:voigtar-f4.5-1935
+  - lens:helomar-105mm-f3.5-1936
+  - lens:voigtar-f3.5-1938
+  - lens:color-heliar-105mm-f3.5-1950
+  - lens:color-skopar-105mm-f3.5-1950
+  - lens:color-skopar-75mm-f3.5-1950
+  - lens:vaskar-105mm-f4.5-1950
+  - lens:vaskar-75mm-f4.5-1950
+  - lens:color-skopar-80mm-f3.5-1952
+  - lens:vaskar-80mm-f4.5-1952
+  - lens:lanthar-50mm-f2.8-1960
+  - lens:vaskar-50mm-f2.8-1960
+  certainty: PROBABLE
+- key: line:voigtlaender:cosina
+  name: Cosina
+  producer: maker:voigtlaender
+  kind: GROUP
+  certainty: PROBABLE
+- key: line:goerz:reproduktion
+  name: Reproduktion
+  producer: maker:goerz
+  kind: SERIES
+  note: Process and apochromat lenses (Alethar, Artar, Gotar) for printing originals.
+  from: 1890
+  members:
+  - lens:lynkeioskop-weitwinkel-reproduktion-serie-g-f20-1890
+  - lens:doppel-anastigmat-serie-iv-f11-1893
+  - lens:alethar-f11-1903
+  - lens:artar-f9-1909
+  - lens:goerz-am-gotar-f6.8-1924
+  - lens:goerz-am-red-dot-artar-f9-1953
+  certainty: PROBABLE
+- key: line:agfa:festobjektive
+  name: Festobjektive
+  producer: maker:agfa
+  kind: SERIES
+  note: Lenses built into a camera or shutter, not interchangeable.
+  from: 1928
+  members:
+  - lens:agfa-doppel-anastigmat-helostar-1928
+  - lens:igetar-igestar-1928
+  - lens:solinar-1928
+  - lens:agfa-anastigmat-1928
+  - lens:oppar-1931
+  - lens:apotar-1934
+  - lens:agnar-1937
+  - lens:solagon-karat-50mm-f2-1948
+  - lens:solinar-karat-50mm-f2.8-1948
+  - lens:color-apotar-1953
+  - lens:color-solinar-1953
+  - lens:color-agnar-1958
+  - lens:color-solinar-pocket-26mm-f2.7-1974
+  - lens:solitar-40mm-f2.8-1976
+  - lens:agnatar-40mm-f3.5-1978
+  certainty: PROBABLE
+system_lines:
+- line: 'leitz: LTM'
+  target: mount:leica-ltm
+  note: null
+  members: 20
+- line: 'leitz: M'
+  target: mount:leica-m
+  note: null
+  members: 74
+- line: 'leitz: Leicaflex'
+  target: mount:leica-r
+  note: 'generations leica-r#1-cam and #2-cam'
+  members: 21
+- line: 'leitz: R'
+  target: mount:leica-r
+  note: 'generations leica-r#3-cam, #r-only and #rom'
+  members: 50
+- line: 'leitz: S'
+  target: mount:leica-s
+  note: null
+  members: 10
+- line: 'leitz: TL'
+  target: line:leitz:tl
+  note: 'SERIES under mount leica-l: APS-C lenses (format line, not a coupling stage)'
+  members: 7
+- line: 'leitz: SL'
+  target: line:leitz:sl
+  note: 'SERIES under mount leica-l: full-frame lenses'
+  members: 21
+- line: 'nikon: S'
+  target: mount:nikon-s
+  note: null
+  members: 23
+- line: 'nikon: Auto (Pre-AI)'
+  target: nikon-f#pre-ai
+  note: null
+  members: 73
+- line: 'nikon: AI'
+  target: nikon-f#ai
+  note: null
+  members: 31
+- line: 'nikon: AI-S'
+  target: nikon-f#ai-s
+  note: null
+  members: 32
+- line: 'nikon: AF'
+  target: nikon-f#af
+  note: null
+  members: 29
+- line: 'nikon: D'
+  target: nikon-f#af-d
+  note: null
+  members: 28
+- line: 'nikon: AF-I'
+  target: line:nikon:af-i
+  note: 'SYSTEM: focus-drive family (ring motor), coupling generation #af-d'
+  members: 6
+- line: 'nikon: AF-S'
+  target: line:nikon:af-s
+  note: 'SYSTEM: focus-drive family (ultrasonic motor), coupling generation #af-d or #e'
+  members: 92
+- line: 'nikon: AF-P'
+  target: line:nikon:af-p
+  note: 'SYSTEM: focus-drive family (stepping motor), coupling generation #af-d or #e'
+  members: 6
+- line: 'nikon: Nikon 1'
+  target: mount:nikon-1
+  note: null
+  members: 11
+- line: 'nikon: Z'
+  target: mount:nikon-z
+  note: null
+  members: 50
+- line: 'nikon: Nikonos'
+  target: mount:nikonos
+  note: null
+  members: 7
+- line: 'voigtlaender: Prominent'
+  target: mount:prominent
+  note: null
+  members: 7
+- line: 'voigtlaender: DKL'
+  target: mount:dkl
+  note: null
+  members: 15
+- line: 'voigtlaender: Icarex'
+  target: mount:icarex
+  note: null
+  members: 2
+- line: 'voigtlaender: LTM'
+  target: mount:leica-ltm
+  note: the Cosina era shows only in the brand
+  members: 17
+- line: 'voigtlaender: VM'
+  target: mount:leica-m
+  note: null
+  members: 51
+- line: 'agfa: Ambi-Silette'
+  target: mount:ambi-silette
+  note: null
+  members: 3

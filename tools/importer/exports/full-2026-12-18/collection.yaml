@@ -1,0 +1,1657 @@
+export: collection.yaml
+format_version: 1
+generated: '2026-12-18'
+makers:
+- 7artisans
+- a-schacht
+- accura
+- adlenar
+- aetna-optics
+- agfa
+- agilux
+- albinar
+- aldis
+- angenieux
+- arax
+- arco
+- arsenal
+- artizlab
+- artra-lab
+- astragon
+- astrhori
+- astro-berlin
+- astronar
+- atlas-lens-co
+- auzoux
+- avenon
+- balbreck
+- bausch-lomb
+- beck
+- beijing-camera-factory
+- belomo
+- berner
+- beroflex
+- berthiot
+- bezu-hausser
+- bolco
+- boyer
+- braun
+- brightin-star
+- burr
+- c-friedrich
+- cambron
+- canon
+- carena
+- carl-zeiss-jena
+- carl-zeiss-oberkochen
+- cauchoix
+- celestron
+- century-precision-optics
+- chadwick
+- chevalier
+- chinon
+- cima-kogaku
+- clement-gilmer
+- coastal-optics
+- colas
+- color-dennor
+- computar
+- cooke
+- corfield
+- cosina
+- crown
+- dallmeyer
+- dancer
+- darlot
+- dda-optics
+- degen
+- derogy
+- dietzler
+- digital-king
+- dj-optical
+- dk-optic
+- dr-weth
+- druopta
+- duboscq
+- dulens
+- duplouich
+- elgeet
+- elionar
+- emil-busch
+- enna
+- ernemann
+- farrand
+- fed
+- feinmess-dresden
+- filotecnica-salmoiraghi
+- fos
+- foto-quelle
+- francais
+- fritsch
+- fujifilm
+- funleader
+- gasc-charconnet
+- geekster
+- goerz
+- graf
+- gray
+- grubb
+- gundlach
+- hanimex
+- hanovia
+- harrison-schnitzer
+- hartblei
+- hartnack
+- hasselblad
+- hensoldt
+- hermagis
+- hexatar
+- holmes-booth-haydens
+- horne-thornthwaite
+- hoya
+- ib-e-optics
+- ica
+- ichizuka
+- ihagee
+- ilex
+- irix
+- isco
+- itorex
+- jarret
+- jintu
+- kalimar
+- kamlan
+- kase
+- kawakami
+- kenko
+- kenlock
+- kerlee
+- kern
+- kilfitt
+- kinoptik
+- kinoshita
+- kipon
+- kiron
+- kiyohara-kogaku
+- kmz
+- kobori
+- koch-paris
+- kodak
+- kol
+- komura
+- konica
+- korea-optical
+- koristka
+- kowa
+- kranz
+- krauss
+- kristall
+- kruess
+- kuhnert
+- kurt-kuehn
+- kw-praktica
+- kyocera
+- laack
+- lailens
+- lancaster
+- laowa
+- lee-works
+- leitmeyr
+- leitz
+- lemardeley
+- lena
+- lensbaby
+- leotax
+- lerebours-secretan
+- light-lens-lab
+- lomo
+- lomography
+- ludwig-lausa
+- lzos
+- makina
+- mamiya
+- mandler
+- maugey
+- meike
+- meyer-optik
+- miida
+- millet
+- minolta
+- minox
+- miranda
+- mitake
+- mono-werk
+- monolens
+- morrison
+- mr-ding-studio
+- ms-optics
+- mueller-wetzig
+- neewer
+- nehring
+- nicca
+- nikon
+- ninet
+- nisi
+- nittoh
+- norita
+- novoflex
+- officine-galileo
+- ofunar
+- ohnar
+- oip
+- old-delft
+- olympus
+- om-digital
+- omfa
+- opl
+- opteka
+- optis
+- optomax
+- ozunon
+- panagor
+- panasonic
+- peace-lens-atelier
+- pentax
+- pergear
+- perken-son-rayment
+- perkin-elmer
+- perseo
+- petri
+- phase-one
+- phenix
+- piesker
+- pinkham-smith
+- plagniol
+- plaubel
+- ploessl
+- polar-solaron
+- porst
+- prinzflex
+- promaster
+- questar
+- radiguet-massiot
+- reichert
+- rexatar
+- ricoh
+- rietzschel
+- risespray
+- ritz
+- roach
+- rockstar
+- rodenstock
+- roeschlein
+- rokunar
+- rollei
+- ross
+- roussel
+- ruo-optik
+- sagem
+- sainsonic
+- salmoiraghi
+- samigon
+- samsung
+- samyang
+- san-giorgio
+- schneider-kreuznach
+- schulze-bartels
+- schulze-billerbeck
+- scientific-lens
+- scovill
+- seagull
+- sears
+- sg-image
+- shepherd
+- shew
+- sigma
+- sima
+- sirui
+- slater
+- slr-magic
+- soligor
+- solinon
+- songraw
+- sony
+- spectros
+- spencer
+- spiratone
+- squire
+- staeble
+- steinheil
+- sugaya
+- sun-optical
+- sunex
+- super-cine-retro
+- suter
+- swift
+- taika
+- tamron
+- tanaka
+- tewe
+- thypoch
+- tokina
+- tomioka
+- topcon
+- trixar
+- ttartisan
+- uca
+- ulanzi
+- valdai
+- vallantin
+- varexon
+- vemar
+- viltrox
+- vivitar
+- voigtlaender
+- waechter
+- waldstein
+- waterworth
+- watson
+- wilhelm-will
+- wirgin
+- wollensak
+- wray
+- yamasaki
+- yashica
+- yasuhara
+- yongnuo
+- yus
+- zeiss-ikon
+- zentmayer
+- zenza-bronica
+- zhongyi
+- zion
+- zodel
+- zomz
+- zoomar
+- zuiho
+- zunow
+records:
+- key: item:cameras/verascope-model-6-7/index.md
+  status: OWNED
+  camera: camera:verascope-no-7-1911
+  fitted_with: lens:krauss-zeiss-tessar-ic-f4.5-1907
+  serial: '57864'
+  note: 'lenses: Krauss Tessar 1:4.5 F=55, incl. No. 94147. Markings: Body No. 57864 stamped on side (first digit 5, high-medium).
+    Lenses: ''TESSAR-ZEISS 1:4,5 F=55 Bté E. KRAUSS PARIS'', left No 94147 (high), right No 94118? (medium); front plate aperture
+    scale ''DIAPH F:4,5 / F:8 / F:16''; spirit level and brilliant viewfinder on top; frame/plate counter showing ''2''; inside
+    of body scratched number ''57072?'' and pencilled figures (low).'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/shew-eclipse/index.md
+  status: OWNED
+  camera: camera:eclipse-1885
+  note: 'tropical camera with Darlot lens. Markings: White porcelain/enamel badge on box: ''J. F. SHEW & Co SOLE MAKERS /
+    ECLIPSE / PATENT / No 4102 / APPARATUS / NEWMAN ST. LONDON''. Lens barrel carries script engraving read as ''Shew'' (medium
+    confidence); ''PATENT'' faintly visible on flange edge. Ground-glass back in mahogany frame; illegible pencil inscription
+    inside body.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/zeiss-tessar-54mm-f4.5-sn115009/index.md
+  status: OWNED
+  model: lens:tessar-serie-ic-f4-5-1907
+  built:
+    earliest: 1909
+    latest: 1909
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  note: 'from the 1909 Vérascope. Markings: Umlaufende Gravur „Carl Zeiss, Jena Nr 115009 Tessar 1:4,5 F=54mm D.R.P. 142294“
+    am Vorderglied; am Tubus eingeritzt „54 × C“ (⚠ Lesart, wohl Montage- oder Paarzeichen).'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/watson-holostigmat-4.5in-f6.5-sn1394/index.md
+  status: OWNED
+  model: lens:watson-holostigmat-i-f6.1-1901
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:lenses/busch-omnar-150mm-f5.5-no-serial/index.md
+  status: OWNED
+  lens: lens:busch-omnar-serie-ii-f5.5-1903/v1@barrel#unknown
+  note: 'Anastigmat Omnar Series II No. 2½ (according to the eBay listing). Markings: Front ring engraving (small, partly
+    blurred): ''... M. Emil Busch A.-G. Rathenow'' and ''... Busch Anastigmat OMNAR Ser. II ...''. Aperture scale engraved
+    on the same ring, legible values ''... 24 · 48 · 96'' (doubling series, earlier values illegible) with pointer lever.
+    ''Nr. 2½'' and 150 mm / f/5.5 not visible in the photos.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/lerebours-et-secretan/index.md
+  status: OWNED
+  lens: lens:lerebours-secretan-objectif-portrait-1846/v1@barrel#unknown
+  serial: '9381'
+  built:
+    earliest: 1858
+    latest: 1858
+  built_certainty: PROBABLE
+  note: 'the same version was already made in the 1840s; Petzval 230 mm, No. 9381 (eBay). Markings: Barrel engraving: ''LEREBOURS
+    et SECRETAN à Paris No 9381''; brass Petzval-type barrel with rack-and-pinion focusing knob, separate brass lens cap.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/auzoux-bauz/index.md
+  status: OWNED
+  lens: lens:auzoux-rectiligne-1867/v1@barrel#unknown
+  serial: '8237'
+  note: 'listed as "Anzoux & Banz" in the spreadsheet. Markings: Engraving upside-down relative to photo; slot for Waterhouse
+    stops in barrel, one loose Waterhouse stop shown; brass/blackened barrel with front cap ring.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/derogy-aplanat-no-3/index.md
+  status: OWNED
+  lens: lens:derogy-aplanat-1870/v1@barrel#unknown
+  note: 'came with the field camera. Markings: Barrel engraved ''No 3'' with slot for Waterhouse stops; paper sticker ''#336''
+    (likely collector/inventory label, not a serial); no ''Derogy'' or ''Aplanat'' text visible in this photo; lens shown
+    mounted on wooden bellows camera.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/voigtlaender/index.md
+  status: OWNED
+  model: lens:euryskop-iv-f5.6-1878
+  serial: '25049'
+  built:
+    earliest: 1881
+    latest: 1881
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  note: 'brass lens No. 25049. Markings: Engraving: ''3.'' (size/series number) above ''No 25049'' in oval flourish; below
+    the Waterhouse slot ''Voigtländer & Sohn, Wien, Braunschweig''. Polished brass, front thread for cap/hood.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/hermagis/index.md
+  status: OWNED
+  lens: lens:hermagis-aplanetique-1880/v1@barrel#unknown
+  note: 'No. 18585. Markings: Engraving is upside down in the photo; block letters ''HERMAGIS'', script beneath reads approx.
+    ''Opt. Fab. Bté s.g.d.g. Paris Nº'' (low-medium confidence on abbreviations).'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/lancaster-son-instantograph/index.md
+  status: OWNED
+  model: lens:lancaster-instantograph-lens-f10-1886
+  note: 'Instantograph lens (achromatic meniscus). Markings: Brass barrel lens with script engraving ''J. Lancaster & Son''s
+    / Patent, Birmm''. Iris ring marked ''F'' with aperture divisions 10 / 20 / 30 and exposure-factor row ''TIME 1 2 4 8''.
+    Only the lens is shown (no camera in this image).'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/zeiss-protar/index.md
+  status: OWNED
+  model: lens:anastigmatlinse-serie-vii-f12-5-1895
+  serial: '44452'
+  built:
+    earliest: 1900
+    latest: 1900
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  note: '224 mm, No. 44452. Markings: Front ring ''Protarlinse F=224mm D.R.P. 56109. Carl Zeiss Jena No 44452.'' — D.R.P.
+    56109 is the patent number; brass iris scale 3 4 6 8 12 17 (likely Zeiss relative-aperture numbering, not f-numbers, medium).'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/berthiot-perigraphe/index.md
+  status: OWNED
+  lens: lens:berthiot-perigraphe-anastigmatique-f14-1899/v1@barrel#unknown
+  serial: '157993'
+  note: 'brass, with flange and cap. Markings: Front ring: ''PARIS PERIGRAPHE No 2 SERIE VIa F:14 F=90 157993 BERTHIOT'';
+    rotating wheel stops marked 28, 40, 56 (plus open 14); leather lens cap. Note: maker text ''Berthiot'' without ''Lacour''
+    — dating by serial 157993 may be later than 1890s (not verified).'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/derogy-aplanat-no-4.5/index.md
+  status: OWNED
+  lens: lens:derogy-aplanat-1870/v1@barrel#unknown
+  note: 'eBay title says "Apl. No. 4". Markings: Paper sticker ''12743'' (handwritten); script engraving at barrel edge illegible;
+    further script on front hood also illegible.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/zeiss-tessar-180mm-f6.3/index.md
+  status: OWNED
+  model: lens:tessar-serie-iib-f6-3-1902
+  serial: '59290'
+  built:
+    earliest: 1902
+    latest: 1902
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  note: 'Markings: Front ring: ''...Jena No 59290. Tessar 1:6,3 F=180mm''. Brass barrel engraved in italic script ''D.R.P.
+    84996.'' (patent mark). Black front cell, brass body with knurled rings; iris scale not visible.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/zeiss-tessar-250mm-f4.5/index.md
+  status: OWNED
+  model: lens:tessar-serie-ic-f4-5-1907
+  built:
+    earliest: 1912
+    latest: 1912
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  note: 'No. 159205. Markings: Front ring: ''Carl Zeiss, Jena Nr. … cm D.R.P. 142294'' (D.R.P. 142294 = Tessar patent); brass
+    barrel with iris scale graduated in mm of aperture diameter (values …, 24, 32?, 48 mm visible) plus an ''X'' mark; old
+    leather-covered lens cap.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/zeiss-tessar-1920s/index.md
+  status: OWNED
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:lenses/zeiss-tessar-1930s/index.md
+  status: OWNED
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:lenses/zeiss-tessar-1940s/index.md
+  status: OWNED
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:lenses/zeiss-tessar-1950s/index.md
+  status: OWNED
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:lenses/dallmeyer-wide-angle-anastigmat-4.25in-f6.5/index.md
+  status: OWNED
+  model: lens:dallmeyer-wide-angle-anastigmat-f6.5-1929
+  serial: '192517'
+  built:
+    earliest: 1937
+    latest: 1937
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  note: 'Markings: Front ring: ''DALLMEYER WIDE ANGLE ANASTIGMAT F/6·5 F=4¼" 192517''. Aperture scale on barrel ring: ...
+    11 - 16 - 22 - 32 - 45 (handwritten-style engraving). Small knurled brass-coloured front ring, black barrel.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/schneider-kreuznach-xenar-135mm-f4.7/index.md
+  status: OWNED
+  model: lens:xenar-f4.5-1919
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:lenses/zeiss-tessar-28mm-contax-rf/index.md
+  status: OWNED
+  lens: lens:tessar-2-8cm-f8-1933/v1@unknown#unknown
+  serial: '2391380'
+  built:
+    earliest: 1938
+    latest: 1938
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  note: 'Tessar 1:8 f=2.8 cm. Markings: Front ring ''Carl Zeiss Jena Nr. 2391380 Tessar 1:8 f=2,8cm''; aperture scale 8 11
+    16 22 32; uncoated (no red T visible); front and rear caps.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/zeiss-tessar-m42/index.md
+  status: OWNED
+  model: lens:tessar-50mm-f3.5-m42-1948
+  serial: '3469576'
+  built:
+    earliest: 1952
+    latest: 1952
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  note: 'Markings: Lens ring: ''Carl Zeiss Jena Nr. 3469576 Tessar 1:3,5 f=50mm'' + red T. Aperture/DoF scale 22-16-11-8-5,6-4-3,5.
+    Shown on a ''Praktica'' (KW logo) with clip-on prism finder labelled ''CARL ZEISS JENA 43676 GERMANY''.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/meyer-50mm/index.md
+  status: OWNED
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:lenses/meyer-35mm/index.md
+  status: OWNED
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:lenses/enna-ultra-lithagon-c-28mm-f3.5/index.md
+  status: OWNED
+  model: lens:ultra-lithagon-28mm-f3.5-1955
+  note: 'Markings: Front ring: ''...werk München  ULTRA-LITHAGON 1:3,5 f=28mm''. Preset aperture ring 22-16-11-8-5,6-4-3,5
+    with second (preset) ring; depth-of-field scale; distance scale with 0,5 m visible. Comes with black leather-look case
+    and front cap.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/nikon-nikkor-s-35mm-f2.8/index.md
+  status: OWNED
+  lens: lens:nikkor-s-auto-35mm-f2.8-1959/v1@nikon-f#pre-ai
+  note: 'Markings: Front ring ''Nikon  NIKKOR-S Auto 1:…'' — focal-length/serial part hidden by the filter rim; colour-coded
+    aperture scale and depth-of-field marks; distance scale ft (∞ 15 7 5 4 3 2.5 2) and m (∞ 5 2 1.5 1 0.8 0.7 0.6); focal
+    length (f=3.5cm / 35mm) not legible in photo.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/nikon-nikkor-28-45mm-f4.5/index.md
+  status: OWNED
+  model: lens:zoom-nikkor-28-45mm-f4.5-1975
+  note: 'AI version (according to eBay). Markings: Distance scale ft (yellow) ∞-30-15-10-7-5-4-3-2.5 / m ∞-10-5-3-2-1.5-1.2-1-0.8.
+    Two-touch zoom with separate zoom ring. Nikon front cap ''Nikon''.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/arsenal-jupiter-12-35mm-f2.8/index.md
+  status: OWNED
+  model: lens:jupiter-12-35mm-f2-8-1947
+  built:
+    earliest: 1973
+    latest: 1973
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  note: 'made from the 1940s to the 1990s; No. 7310616. Markings: Distance scale (m): ... 1,25 - 1 - 0,9; aperture scale ...
+    8 - 11 - 16 - 22. Leather front and rear caps, black bakelite case.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/nikon-nikkor-50mm-f1.8-ai-s/index.md
+  status: OWNED
+  model: lens:nikkor-ai-50mm-f1.8-1978
+  built:
+    earliest: 1980
+    latest: 1980
+  built_certainty: PROBABLE
+  note: No. 1798539, 1980/81 by serial number.
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:lenses/tokina-rmc-28-70mm-f3.5-4.5/index.md
+  status: OWNED
+  model: lens:smz-270-28-70mm-f3.5-4.5-1983
+  note: 'Yashica/Contax (Y/C) mount. Markings: Zoom scale 28 35 50 70; distance scale ∞ 5 2.5 1.7 1.2 0.9 m / ft; red IR marks
+    for 28 and 70; front lens cap marked ''SOLIGOR''.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/tokina-rmc-28-85mm-f4/index.md
+  status: OWNED
+  model: lens:rmc-28-85mm-f4-1978
+  serial: '8020049'
+  note: 'Yashica/Contax (Y/C) mount. Markings: Front ring ''RMC Tokina 28-85mm 1:4  Ø72  8020049''; Tokina cap, hard case
+    and strap; mount not visible in this photo.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/nikon-af-zoom-nikkor-24-50mm-f3.3-4.5/index.md
+  status: OWNED
+  model: lens:af-zoom-nikkor-24-50mm-f3.3-4.5-1987
+  note: 'Markings: Aperture ring 3.3(3.9)-5.6-8-11-16-22 with orange min aperture 22; M/A focus window with m/ft scale (0.6
+    m close focus); zoom marks 24/35; front ring ''24-50mm 1:3.3-4.5''; mounted on Nikon F-301 (same photo as cameras/nikon-f-301).'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/nikon-af-s-18-35mm-f3.5-4.5g-ed/index.md
+  status: OWNED
+  lens: lens:af-s-18-35mm-f3.5-4.5g-ed-2013/v1@nikon-f#af-d
+  note: 'possibly the older AF 18–35 mm D (with aperture ring). Markings: M/A–M switch; distance window ft/m; zoom scale 18
+    24 28 35; hood ''Nikon HB-66 MADE IN CHINA''; confirms the AF-S G ED version (not the older AF-D); no serial visible.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/nikon-nikkor-35-70mm-f3.5-4.8/index.md
+  status: OWNED
+  lens: lens:zoom-nikkor-ai-s-35-70mm-f3.5-4.8-1995/v1@nikon-f#ai-s
+  note: 'FM10 kit lens, made by Cosina. Markings: Front ring: ''Zoom-NIKKOR 35~70mm 1:3.…''; zoom scale 35 50 70; distance
+    scale ∞ 5 2 1 0.7 m / ft 10 5 3 2; no serial visible. Note: min. focus 0.7 m and AI-S style ring may indicate the 1980s
+    AI-S Zoom-Nikkor 35-70 f/3.5-4.8 rather than the Cosina-built FM10 kit lens (not verifiable from this single photo).'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/zenzanon-mc-150mm-f4/index.md#1
+  status: OWNED
+  lens: lens:bronica-etr-mc-150mm-f4-1976u/v1@bronica-etr#unknown
+  serial: '1523241'
+  note: '35 mm equivalent approx. 90 mm. Listed twice in the spreadsheet. Markings: Front ring ''ZENZA BRONICA ZENZANON MC
+    1:4 f=150mm 1523241''; lens hood marked ''ZENZA BRONICA 105mm–250mm''.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/zenzanon-mc-150mm-f4/index.md#2
+  status: OWNED
+  lens: lens:bronica-etr-mc-150mm-f4-1976u/v1@bronica-etr#unknown
+  serial: '1523241'
+  note: '35 mm equivalent approx. 90 mm. Listed twice in the spreadsheet. Markings: Front ring ''ZENZA BRONICA ZENZANON MC
+    1:4 f=150mm 1523241''; lens hood marked ''ZENZA BRONICA 105mm–250mm''.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/zenzanon-ps-50mm-f3.5/index.md
+  status: OWNED
+  lens: lens:bronica-sq-ps-50mm-f3.5-1986u/v1@bronica-sq#unknown
+  serial: '5506678'
+  note: 'PS series for the SQ system, 1980 at the earliest. Markings: Front ring: ''ZENZA BRONICA 1:3.5 f=50mm ZENZANON-PS
+    5506678''. Distance scale m (white) ∞-10-5-3-2-1.5-1.2-1 ... and ft (orange) ∞-30-15-10-7-5-4-3 ...; DoF scale. Front
+    and rear caps.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/mamiya-sekor-c-45mm-f2.8/index.md
+  status: OWNED
+  model: lens:645-sekor-c-45mm-f2.8-1975u
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:lenses/mamiya-sekor-c-55mm-f2.8/index.md
+  status: OWNED
+  model: lens:645-sekor-c-55mm-f2.8-1975u
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:lenses/mamiya-sekor-c-80mm-f2.8/index.md
+  status: OWNED
+  model: lens:645-sekor-c-80mm-f2.8-1975
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:lenses/zenzanon-s-105mm-f3.5/index.md
+  status: OWNED
+  lens: lens:bronica-sq-s-105mm-f3.5-1980u/v1@bronica-sq#unknown
+  note: 'Markings: Front ring ''ZENZANON-S 1:3.5 f=105mm ZENZA BRONICA''; small upside-down text near rim reads like ''TUBULFAY''?
+    (likely unrelated/illegible, low); distance scale ft/m (∞ 30 15 10 8 6 5 4 3.5 / 10 5 3 2 1.5 1.2 …); no serial visible.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/zenzanon-pe-45-90mm-f4-5.6/index.md
+  status: OWNED
+  lens: lens:bronica-etr-zenzanon-pe-45-90mm-f4-5-6-1997/v1@bronica-etr#unknown
+  note: 'Markings: Front ring: ''BRONICA ZENZANON-PE f=45-90mm 1:4-5.6 ASPHERICAL''; zoom scale 45/50/60…; Bronica front and
+    rear caps.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/voigtlaender-roll-film-camera-1929/index.md
+  status: OWNED
+  camera: camera:voigtlaender-rollfilm-1927
+  serial: '503273'
+  built:
+    earliest: 1929
+    latest: 1929
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  shutter: shutter:compur:unknown
+  note: 'Markings: Focusing scale lever on bed in ''Meter''; wire-frame finder plus brilliant finder; handwritten collector
+    label on stand.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/voigtlaender-brillant/index.md
+  status: OWNED
+  camera: camera:voigtlaender-brillant-1932
+  fitted_with: lens:skopar-f4.5-1926
+  shutter: shutter:compur:unknown
+  note: 'Markings: Lens ''Anastigmat Skopar 1:4,5 F=7,5cm Voigtländer Braunschweig''; lens serial not visible; Bakelite body,
+    folding hood with V logo.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/voigtlaender-bessa/index.md
+  status: OWNED
+  camera: camera:voigtlaender-bessa-1929
+  fitted_with: lens:voigtar-f4.5-1935
+  serial: '989261'
+  built:
+    earliest: 1934
+    latest: 1934
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  shutter: shutter:compur:unknown
+  note: 'Markings: Lens ring: ''Anastigmat Voigtar 1:4,5 F=11 cm Voigtländer-Braunschweig Nr. 989261''; aperture scale 4.5
+    5.6 … ; focus scale ∞ 15? 10 8 … (front-cell focusing); shutter rim number partly visible ''…4857''; brown leather case.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/kw-praktica/index.md
+  status: OWNED
+  camera: camera:praktica-1949
+  serial: '3469576'
+  built:
+    earliest: 1952
+    latest: 1952
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  note: 'first camera with the M42 thread. Markings: Serial is the LENS number: ''Carl Zeiss Jena Nr. 3469576 Tessar 1:3,5
+    f=50mm'' with red T (coated); aperture scale up to 22; attached prism/waist-level finder accessory marked ''CARL ZEISS
+    JENA 43676 GERMANY'' (accessory no. 43676); body serial not visible.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/kiev-iv/index.md
+  status: OWNED
+  camera: camera:kiev-4-1957
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:cameras/praktica-iv/index.md
+  status: OWNED
+  camera: camera:praktica-iv-1959
+  note: 'Markings: Fixed pentaprism with ''PRAKTICA IV'' on front; flash cable attached; no lens.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/voigtlaender-vito-ii/index.md#1
+  status: OWNED
+  camera: camera:voigtlaender-vito-ii-1949
+  fitted_with: lens:color-skopar-50mm-f3.5-1949
+  shutter: shutter:prontor-s:unknown
+  note: 'sub-model of the 1940s version. Markings: Lens ring: ''VOIGTLÄNDER COLOR-SKOPAR 1:3,5/50''. Depth-of-field scale
+    on focusing ring: 16-11-8-5,6-3,5 ▼ 3,5-5,6-8-11-16. Accessory shoe on top plate, optical viewfinder, folding body with
+    self-erecting struts.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/voigtlaender-vito-ii/index.md#2
+  status: OWNED
+  camera: camera:voigtlaender-vito-ii-1949
+  fitted_with: lens:color-skopar-50mm-f3.5-1949
+  shutter: shutter:prontor-s:unknown
+  note: 'sub-model of the 1940s version. Markings: Lens ring: ''VOIGTLÄNDER COLOR-SKOPAR 1:3,5/50''. Depth-of-field scale
+    on focusing ring: 16-11-8-5,6-3,5 ▼ 3,5-5,6-8-11-16. Accessory shoe on top plate, optical viewfinder, folding body with
+    self-erecting struts.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/yashica-44/index.md
+  status: OWNED
+  camera: camera:yashica-44-1958
+  fitted_with: lens:tlr-yashikor-60mm-f3.5-1958
+  serial: viewing lens 350265; shutter rim number approx. 5868409 (low confidence, small/rotated)
+  shutter: shutter:copal:unknown
+  note: 'Markings: Viewing lens ring: ''350265 f=60mm …''; taking lens ''Yashikor 1:3.5 f=60mm''; grey body; nameplate ''Yashica-44'';
+    film-type/ASA reminder dial on wind knob (EMPTY …); exposure calculator window on side.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/nikon-nikomat-ftn/index.md
+  status: OWNED
+  camera: camera:nikomat-ftn-1967
+  shutter: shutter:copal:unknown
+  note: 'No. 3635548. Markings: Prism front engraved ''Nikomat'' (domestic/European name; US ''Nikkormat''). Accessory shoe
+    clipped on prism, self-timer lever, depth-of-field preview button, chrome body.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/kiev-4a/index.md#1
+  status: OWNED
+  camera: camera:kiev-4a-1958
+  built: &id001
+    earliest: 1969
+    latest: 1969
+  built_certainty: PROBABLE
+  note: 'listed as "Kiev IVa" and "Kiev 4a" in the spreadsheet. Markings: Body without lens. Distance scale on mount ring
+    (m): ∞-20-10-6-4-3-2.5-2-1.7-1.5-1.3; depth-of-field scale 2-2.8-4-5.6-8-11-16-22. Accessory shoe, flash sync socket on
+    front, self-timer lever, rewind knob with film-reminder scale. No exposure meter on top.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/kiev-4a/index.md#2
+  status: OWNED
+  camera: camera:kiev-4a-1958
+  built: *id001
+  built_certainty: PROBABLE
+  note: 'listed as "Kiev IVa" and "Kiev 4a" in the spreadsheet. Markings: Body without lens. Distance scale on mount ring
+    (m): ∞-20-10-6-4-3-2.5-2-1.7-1.5-1.3; depth-of-field scale 2-2.8-4-5.6-8-11-16-22. Accessory shoe, flash sync socket on
+    front, self-timer lever, rewind knob with film-reminder scale. No exposure meter on top.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/nikon-fe/index.md
+  status: OWNED
+  camera: camera:nikon-fe-1978
+  serial: '1798539'
+  note: 'silver, with Nikkor 50 mm f/1.8 AI-S No. 1798539 (wrongly listed as a Nikon FM on eBay). Markings: Serial is the
+    LENS number: ''NIKKOR 50mm 1:1.8 1798539 Nikon'' (compact AI/AI-S-type 50/1.8 with ''Nikon'' on front ring). Body model
+    designation (FM vs. FE) not visible in this photo; silver chrome body. Accessory: ''Kenko? 52mm SL-1A'' filter (brand
+    low confidence).'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/ricoh-singlex-ii/index.md
+  status: OWNED
+  camera: camera:ricoh-singlex-ii-1976
+  note: 'Markings: Chrome body, ''RICOH'' on prism front, ''SINGLEX II'' engraved on top plate front left; accessory shoe
+    on prism; self-timer lever; stop-down/meter button on front.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/olympus-xa/index.md
+  status: OWNED
+  camera: camera:olympus-xa-1979
+  fitted_with: lens:fix-f-zuiko-35mm-f2.8-1979
+  note: 'Markings: Lens ring: ''OLYMPUS F.ZUIKO 1:… made in Japan'' (rest covered by clamshell); ASA dial 25 50 100 200 400…;
+    aperture slider with Flash, 2.8, 8, 11, 16, 22, F.No; rangefinder window.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/king-regula-picca-c/index.md
+  status: OWNED
+  camera: camera:king-regula-picca-c-1973
+  fitted_with: lens:isco-color-isconar-40mm-f2.8-1973
+  note: 'Markings: Lens: ''COLOR-ISCONAR 1:2,8/40'' (Isco), shutter ring ''RECTOMAT''; aperture/ASA ring with 2.8 … 16 visible;
+    box text: ''Kompakt-Kamera 24 x 36 mm mit Tasche, Sanft-Auslöser, Programmierter Verschluß (1/30-1/300 sec., B.), Marken-Objektiv
+    1:2,8/40 mm, Leuchtrahmensucher, Vollsynchronisation – Mittenkontakt, Schwarzwälder Qualität und Präzision''; dealer sticker
+    ''3532'' on box (not a serial).'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/zenza-bronica-etr/index.md
+  status: OWNED
+  camera: camera:bronica-etr-1976
+  note: 'Markings: Body without lens and without film back; waist-level finder with ''Z'' logo on hood; winding knob on right
+    side; Bronica body cap. Model name (ETR/ETRS/ETRSi) not readable in photo.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/zenza-bronica-etrs/index.md#1
+  status: OWNED
+  camera: camera:bronica-etrs-1978
+  note: 'Markings: Image 01: ETRS body with AE-II prism finder (ASA dial), 120 film back, Zenzanon MC 50 mm f/2.8 (filter
+    Ø62), yellow ''PASSED'' QC sticker; image 02: body only (different listing); no serial numbers visible.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/zenza-bronica-etrs/index.md#2
+  status: OWNED
+  camera: camera:bronica-etrs-1978
+  note: 'Markings: Image 01: ETRS body with AE-II prism finder (ASA dial), 120 film back, Zenzanon MC 50 mm f/2.8 (filter
+    Ø62), yellow ''PASSED'' QC sticker; image 02: body only (different listing); no serial numbers visible.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/mamiya-m645/index.md#1
+  status: OWNED
+  camera: camera:mamiya-m645-1975
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:cameras/mamiya-m645/index.md#2
+  status: OWNED
+  camera: camera:mamiya-m645-1975
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:cameras/mamiya-m645/index.md#3
+  status: OWNED
+  camera: camera:mamiya-m645-1975
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:cameras/yashica-fx-3-super/index.md
+  status: OWNED
+  camera: camera:yashica-fx-3-super-1984
+  note: 'Markings: Fitted lens ''Yashica Lens ML 50mm 1:1.9 c  Made in Japan'', aperture scale 1.9-2.8-4-5.6-8-11-16, focus
+    scale in m/ft.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/rollei-35-b/index.md
+  status: OWNED
+  camera: camera:rollei-b-35-1969
+  fitted_with: lens:rollei-35-triotar-40mm-f3.5-1969
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:cameras/rollei-35-t/index.md
+  status: OWNED
+  camera: camera:rollei-35-t-1974
+  fitted_with: lens:tessar-40mm-f3.5-rollei-35-1966
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:cameras/rollei-35-led/index.md
+  status: OWNED
+  camera: camera:rollei-35-led-1978
+  fitted_with: lens:rollei-35-triotar-40mm-f3.5-1969
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:cameras/kyocera-yashica-samurai-x3/index.md
+  status: OWNED
+  camera: camera:kyocera-yashica-samurai-x3-1987
+  fitted_with: lens:samurai-x3-25-75mm-1987
+  note: 'Markings: Side print ''SAMURAI X3.0 / AUTOMATIC FOCUSING / KYOCERA ZOOM LENS f=25mm-75mm 1:3.5-4.3''; Kyocera-branded
+    (not Yashica) example.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/nikon-f-301/index.md
+  status: OWNED
+  camera: camera:nikon-f-301-1985
+  note: 'Markings: Fitted with AF Nikkor 24-50mm 1:3.3-4.5; Nikon SB-22 flash and its manual (Autofokus-Blitzgerät) in photo;
+    Nikon lens cap and pouch.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/nikon-f4/index.md
+  status: OWNED
+  camera: camera:nikon-f4-1988
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:cameras/yashica-fx-3-super-2000/index.md
+  status: OWNED
+  camera: camera:yashica-fx-3-super-2000-1986
+  note: 'Markings: Lens with YASHICA front cap, lens name not visible; no serial visible.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/contax-tvs/index.md
+  status: OWNED
+  camera: camera:contax-tvs-1993
+  fitted_with: lens:contax-tvs-vario-sonnar-28-56mm-f3.5-6.5-1993
+  note: 'Markings: Lens ''Vario Sonnar 3.5-6.5/28-56 T*  Carl Zeiss''; accessories: ''CONTAX TVS METAL HOOD'', CONTAX filter
+    (Ø30.5 mm?), metal lens cap; box, inner case, Japanese leaflets; no serial visible.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/nikon-f90/index.md#1
+  status: OWNED
+  camera: camera:nikon-f90-1992
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:cameras/nikon-f90/index.md#2
+  status: OWNED
+  camera: camera:nikon-f90-1992
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:cameras/nikon-f100/index.md
+  status: OWNED
+  camera: camera:nikon-f100-1998
+  note: 'with MB-15 battery grip. Markings: Body with Nikon body cap (''Nikon Japan'' type cap); focus-mode selector M/S/C;
+    PC sync terminal. Separate vertical battery grip shown next to body (model designation not legible; consistent with MB-15).'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/mamiya-645-pro-tl/index.md
+  status: OWNED
+  camera: camera:mamiya-645-pro-tl-1997
+  note: 'Markings: Prism finder (metered AE prism, type not marked in view), power-drive grip WG401-type, 645 PRO TL film
+    insert/back with dark-slide (red), ''M.UP'' mirror-up switch, ''B.C.'' battery-check button, PC sync terminal, accessory
+    rails.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/mamiya-press-deluxe/index.md
+  status: OWNED
+  camera: camera:mamiya-press-1960
+  serial: 2835109 (Gehäusenummer, auf der Sucherkappe, "MADE IN JAPAN"; vom Besitzer bestätigt 15.11.2026)
+  note: 'No. 2835109; without lens, with 6×9 roll film adapter and original body cap; sold as a Super 23, body marked "Deluxe"
+    in green (checked 21 Nov 2026). Markings: Rollfilmkassette "MAMIYA ROLL FILM ADAPTER 6×9", ASA-Erinnerungsscheibe 25–400;
+    grüngraue Belederung, grau lackiert; Gehäusedeckel; kein Objektiv. Im Angebot als MPN angegeben: 2860523 (Zuordnung unklar,
+    evtl. Nummer der Kassette).'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/zenza-bronica-sq-b/index.md
+  status: OWNED
+  camera: camera:bronica-sq-b-1996
+  note: 'Markings: Lens: Zenzanon PS/B? 80 mm with petal hood (lens name partly read ''PS/B 80mm''); waist-level finder; 120
+    back; no serial visible.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/minolta-riva-zoom-70w/index.md
+  status: OWNED
+  camera: camera:minolta-capios-25-1995
+  fitted_with: lens:riva-zoom-70w-28-70mm-f3.5-8.4-1995
+  note: 'Markings: Lens ring: ''MINOLTA LENS ZOOM 28-70mm MACRO''; ''MULTI AF'' under pop-up flash.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/nikon-f75/index.md
+  status: OWNED
+  camera: camera:nikon-f75-2003
+  note: 'Markings: Black body without lens; red grip accent; built-in pop-up flash housing; no other text legible.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/nikon-f55/index.md
+  status: OWNED
+  camera: camera:nikon-f55-2002
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:cameras/fujifilm-natura-classica/index.md
+  status: OWNED
+  camera: camera:fujifilm-natura-classica-2004
+  fitted_with: lens:natura-super-ebc-fujinon-28-56mm-2004
+  note: 'made 2004–2012. Markings: Lens ''SUPER-EBC FUJINON ZOOM f=28-56mm 1:2.8-5.4''; ''NP'' (Natura Photo) logo; CR2 battery
+    shown; no serial visible.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/nikon-fm10/index.md
+  status: OWNED
+  camera: camera:nikon-fm10-1995
+  note: 'Markings: Champagne/silver-gold top cover finish; dealer watermark ''F1 Camera''.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/pentax-ist/index.md
+  status: OWNED
+  camera: camera:pentax-ist-2003
+  note: 'Markings: Silver body with ''*ist'' logo; Pentax zoom lens with aperture ring ''A 22 16 11 8 5.6 3.5''? and PENTAX
+    cap; lens name text not legible; no serial visible.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/fujifilm-instax-mini-90-neo-classic/index.md
+  status: OWNED
+  camera: camera:instax-mini-90-neo-classic-2013
+  fitted_with: lens:instax-mini-90-fujinon-60mm-f12.7-2013
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:lenses/panasonic-lumix-s-50mm-f1.8/index.md#1
+  status: OWNED
+  lens: lens:l-s-50mm-f1.8-2021/v1@leica-l#unknown
+  note: listed twice in the spreadsheet.
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:lenses/panasonic-lumix-s-50mm-f1.8/index.md#2
+  status: OWNED
+  lens: lens:l-s-50mm-f1.8-2021/v1@leica-l#unknown
+  note: listed twice in the spreadsheet.
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:lenses/panasonic-lumix-s-85mm-f1.8/index.md
+  status: OWNED
+  lens: lens:l-s-85mm-f1.8-2020/v1@leica-l#unknown
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:lenses/panasonic-lumix-g-20mm-f1.7-ii-asph/index.md
+  status: OWNED
+  model: lens:mft-g-20mm-f1.7-2009
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:lenses/panasonic-lumix-g-25mm-f1.7/index.md
+  status: OWNED
+  lens: lens:mft-g-25mm-f1.7-2015/v1@mft#unknown
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:lenses/panasonic-lumix-g-42.5mm-f1.7/index.md
+  status: OWNED
+  lens: lens:mft-g-42.5mm-f1.7-2015/v1@mft#unknown
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:lenses/olympus-m-zuiko-digital-ed-12mm-f2/index.md
+  status: OWNED
+  lens: lens:mzd-12mm-f2-2011/v1@mft#unknown
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:lenses/sigma-56mm-f1.4-dc-dn-contemporary/index.md
+  status: OWNED
+  model: lens:dc-dn-contemporary-56mm-f1.4-2018
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:cameras/nikon-d750/index.md
+  status: OWNED
+  camera: camera:nikon-d750-2014
+  note: 'No. 6181401. Markings: Body only with body cap; FX badge; serial not visible in this image (known Nr. 6181401 cannot
+    be verified from photo).'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/canon-powershot-g9-x/index.md
+  status: OWNED
+  camera: camera:canon-powershot-g9-x-2015
+  fitted_with: lens:powershot-g9-x-10.2-30.6mm-f2-4.9-2015
+  note: 'Markings: Lens ring: ''CANON ZOOM LENS 3x IS 10.2-30.6mm 1:2.0-4.9''; black body; front shows only ''G9X'' (no ''Mark
+    II'' visible); watermark ''© Ringfoto Erdmann''.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/panasonic-lumix-dmc-gx80/index.md
+  status: OWNED
+  camera: camera:panasonic-lumix-dmc-gx85-2016
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:cameras/panasonic-lumix-dmc-lx15/index.md
+  status: OWNED
+  camera: camera:panasonic-lumix-dmc-lx10-2016
+  fitted_with: lens:lx15-leica-dc-vario-summilux-8.8-26.4mm-f1.4-2.8-2016
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:cameras/panasonic-lumix-dmc-gf7/index.md
+  status: OWNED
+  camera: camera:panasonic-lumix-dmc-gf7-2015
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:cameras/panasonic-lumix-s5/index.md
+  status: OWNED
+  camera: camera:panasonic-lumix-dc-s5-2020
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:cameras/ihagee-9x12-plate-camera/index.md
+  status: OWNED
+  camera_name: Ihagee Plattenkamera 9×12, Meyer-Görlitz 6,8/135 mm
+  fitted_with: lens:veraplan-f6.8-1924
+  serial: '222871'
+  built:
+    earliest: 1924
+    latest: 1924
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  shutter: shutter:ibso:unknown
+  note: 'Markings: Lens ring: ''Doppel-Anastigmat "Veraplan" 1:6,8 F=135mm Meyer-Görlitz 222871''; aperture scale 36 25 18
+    12.5 9 6.8; distance scale plate on bed with M/F (Meter/Fuß?) markings; ground glass back with plate holder.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/clement-gilmer-panorthostigmat-197mm-f7/index.md
+  status: OWNED
+  model: lens:clement-gilmer-anastigmat-serie-i-f7-1896
+  serial: '107349'
+  note: 'with lens caps, for 4×5". Markings: Front ring: ''- PANORTHOSTIGMAT F:7 SÉRIE I - CLÉMENT & GILMER - PARIS - No 107349''.
+    Aperture scale on brass barrel: F 7 - 8 - 11 - 16 - 22 - 32 - 44 - 64? (last values crowded). Iris diaphragm. Focal length
+    not factory-engraved, only scratched by hand.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/emil-busch-anastigmat-serie-iii-190mm-f7.7/index.md
+  status: OWNED
+  lens: lens:busch-omnar-serie-iii-f7.7-1902/v1@barrel#unknown
+  note: 'Markings: Barrel engraving: ''Busch Anastigmat Ser. III Nº 3 F:7,7 Foc. 7½ ins'' and ''Patent Nº 19504''; aperture
+    scale 7.7-11-16-22-32-45; inch focal length suggests export (British) market Earlier read as serial 19504; it is the British
+    patent number 19504 (1901, Karl Martin).'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/steinheil-orthostigmat-sn59375/index.md
+  status: OWNED
+  lens: lens:steinheil-orthostigmat-typ2-f6.8-1896/v1@barrel#unknown
+  serial: '59375'
+  built:
+    earliest: 1903
+    latest: 1903
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  note: symmetrical anastigmat; focal length and aperture still to be added.
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/steinheil-sn13873/index.md
+  status: OWNED
+  lens: lens:steinheil-gruppen-antiplanet-f6-1881/v1@barrel#unknown
+  serial: '13873'
+  built:
+    earliest: 1885
+    latest: 1885
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  note: 'brass lens engraved "Patent", Antiplanet design. Markings: Hand-engraved script on barrel: ''...  Nº 13873 Patent
+    ...''; rest of line out of focus/out of frame.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/zeiss-tessar-85mm-f6.3/index.md#1
+  status: OWNED
+  model: lens:tessar-serie-iib-f6-3-1902
+  serial: 765681 / 765655
+  built: &id002
+    earliest: 1927
+    latest: 1927
+    circa: true
+  built_certainty: GUESSED
+  built_sources: &id003
+  - source:serial-number
+  note: 'date estimated. Markings: Front ring: ''Tessar 1:6,3 f=8,5 cm Carl Zeiss Jena Nr 765681'' and ''... Nr 765655''.
+    Aperture scale on lens 765681: 6,3 - 9 - 12,5 - 18 - 25 - 36 - 50 (- ?). Lens 765655 has distance scale ''Métres'' 1,7
+    - 2 - 2,5 - 3 - 4 - 5 - 8 - 15 - inf. Last digits of serials repeated on rear ring (''5681'', ''5655''). Iris diaphragm.
+    Pair suggests stereo use.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/zeiss-tessar-85mm-f6.3/index.md#2
+  status: OWNED
+  model: lens:tessar-serie-iib-f6-3-1902
+  serial: 765681 / 765655
+  built: *id002
+  built_certainty: GUESSED
+  built_sources: *id003
+  note: 'date estimated. Markings: Front ring: ''Tessar 1:6,3 f=8,5 cm Carl Zeiss Jena Nr 765681'' and ''... Nr 765655''.
+    Aperture scale on lens 765681: 6,3 - 9 - 12,5 - 18 - 25 - 36 - 50 (- ?). Lens 765655 has distance scale ''Métres'' 1,7
+    - 2 - 2,5 - 3 - 4 - 5 - 8 - 15 - inf. Last digits of serials repeated on rear ring (''5681'', ''5655''). Iris diaphragm.
+    Pair suggests stereo use.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/darlot-combination-lens-150-180mm/index.md
+  status: OWNED
+  lens: lens:darlot-trousse-objectif-universel-1866/v1@barrel#unknown
+  serial: '1321'
+  note: 'in its optical case; date estimated. Markings: Script engraving ''Darlot Opticien Paris'' plus small crowned/anchor-like
+    maker emblem on barrel; barrel base ring marked ''33''; four interchangeable lens cells/rings marked approx. ''29'', ''25'',
+    ''33'', ''33 1/2?'' (cell numbers, likely cm focal lengths of combinations?); rotating wheel (rotary) stops in front with
+    stop numbers (2, 4, ... partly legible); fitted leather case with red velvet lining, gilt lettering on lid illegible.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/meyer-doppel-anastigmat-210mm-f6.8/index.md
+  status: OWNED
+  model: lens:doppel-anastigmat-f6.8-1908
+  serial: '95110'
+  built:
+    earliest: 1915
+    latest: 1915
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  note: 'date estimated. Markings: Barrel: ''Hugo Meyer & Co - Goerlitz. No 95110'' / ''Meyer-Doppel-Anastigmat F:6,8 No 3
+    F=210mm''; aperture scale f/6.8 9 12.5 18 25 36 50 (Waterhouse-free iris ring) with additional scratched hand marks (7,
+    7.5?); rear cell rim engraved ''V'' and ''95110'' (matching cell number); brass barrel, no shutter.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/rodenstock-lumar-serie-ii/index.md
+  status: OWNED
+  lens: lens:lumar-1903/v1@barrel#unknown
+  note: 'brass lens; date estimated. Markings: Barrel engraving: ''G. Rodenstock München'' / ''Doppel-Anastigmat "Lumar"''
+    / ''Serie II  F:6  Foc. 18cm  D.R.P.a.'' (D.R.P.a. = Deutsches Reichspatent angemeldet). A hand-scratched ''V''-like mark
+    follows ''Serie II''. No aperture scale visible in the photos (knurled ring with set screw between cells).'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/goerz-doppel-anastigmat-serie-iii-no0-120mm-sn59722/index.md
+  status: OWNED
+  lens: lens:doppel-anastigmat-serie-iii-f7.7-1893/v1@barrel#unknown
+  built:
+    earliest: 1898
+    latest: 1898
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  note: 'aperture f/6 according to the listing; date estimated. Markings: Aperture scale engraved on flange next to index:
+    ''8'' then further marks (10? 12? 16?, partly upside-down, low); front-ring inscription mostly worn/out of focus — fragments
+    ''…00 …'' / ''…No …'' only (low); serial 59722 not legible in this photo; brass + black barrel.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/goerz-doppel-anastigmat-serie-iii-no00-90mm-sn40683/index.md
+  status: OWNED
+  lens: lens:doppel-anastigmat-serie-iii-f7.7-1893/v1@barrel#unknown
+  serial: '40683'
+  engraving: Doppel-Anastigmat D.R.P. Serie III/00. F. 90 m/m No. 40683. C. P. Goerz Berlin
+  built:
+    earliest: 1897
+    latest: 1897
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  note: removed from the Pipon Frères Self Worker; dated by serial number.
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/goerz-dagor-120mm-f6.8-sn183185/index.md
+  status: OWNED
+  model: lens:dagor-f6.8-1900
+  serial: '183185'
+  built:
+    earliest: 1907
+    latest: 1907
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  note: 'adapted to M42; date estimated. Markings: Front ring: ''DOPP.-ANASTIGMAT Serie III. DAGOR F=120mm 1:6,8 PAT. C.P.
+    GOERZ BERLIN No. 183185''; aperture ring with exposure-ratio scale 3(?) 6 12 24 48 96 192 (Goerz relative exposure numbers);
+    loose black tube/ring alongside.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/yashica-mat/index.md
+  status: OWNED
+  camera: camera:yashica-mat-1957
+  fitted_with: lens:tlr-yashinon-80mm-f3.5-1958
+  serial: taking lens 366997; viewing lens 367623
+  shutter: shutter:copal:unknown
+  note: 'No. MT 2091408; taking lens Yashinon 1:3.5/80 No. 366997, viewing lens View-Yashinon 1:3.2. Markings: Taking lens:
+    ''Yashinon 1:3,5 f=80mm 366997''; viewing lens: ''View-Yashinon 1:3,2 f=80mm 367623''. Aperture/speed thumb-wheels either
+    side of ''YASHICA'' plate, PC flash socket, crank focusing knob on side.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/rolleiflex-standard/index.md
+  status: OWNED
+  camera: camera:rolleiflex-standard-1932
+  fitted_with: lens:tessar-serie-ic-f4-5-1907
+  shutter: shutter:compur:unknown
+  note: 'Markings: Body number on finder hood ''No 37?…'' partly abraded/painted over — not legible (low); viewing lens ring
+    ''No 368939 … f=7,5cm'' (number high-medium; ''368939'' belongs to the viewing lens, not the body); taking-lens serial
+    not visible; aperture window shows ''f:2''? (low).'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/konica-hexanon-ar-40mm-f1.8/index.md
+  status: OWNED
+  lens: lens:hexanon-ar-40mm-f1.8-1979/v1@konica-ar#unknown
+  serial: '7588282'
+  note: 'pancake, Konica AR mount; date estimated. Markings: Front ring: ''KONICA HEXANON AR 40mm F1.8 LENS MADE IN JAPAN
+    55ø'', red ''40/1.8''; aperture scale 1.8 2.8 4 5.6 8 11 16 22 + green AE; min. focus 0.45 m; distance scale m/ft; ''OK''
+    stamped on rear; images 07-10 are dealer ads (KameraPlanet), no product info.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/konica-tc-x/index.md
+  status: OWNED
+  camera: camera:konica-tc-x-1985
+  fitted_with: lens:hexanon-52mm-f1.8-1962
+  serial: body 15235? (sticker on base, last digit obscured, possibly 1); lens 7873454
+  note: 'with Hexanon 1.8/52 mm. Markings: Lens: ''KONICA HEXANON AR 52mm F1.8 LENS MADE IN JAPAN 7873454 55ø''; aperture
+    scale 1.8 2.8 4 5.6 8 11 16 EE; distance scale to 0.45 m / 1.5 ft; body ''MADE IN JAPAN'' on base; ISO dial 50–1600 with
+    DX setting; gold ''PASSED'' QC sticker on top.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/ica-plaskop/index.md
+  status: OWNED
+  camera: camera:ica-plaskop-1925
+  fitted_with: lens:ica-novar-f6.8-1912
+  note: 'Markings: Lens rings ''Ica Novar-Anastigmat 1:6,8 F. 6 cm Nr. ...''; aperture slider scale 6.8 – 12.5 – 25; wire-frame
+    finder; plate holders included.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/zeiss-ikon-contaflex/index.md
+  status: OWNED
+  camera: camera:zeiss-ikon-contaflex-super-b-1962
+  fitted_with: lens:tessar-50mm-f2.8-contaflex-1956
+  serial: '3558887'
+  built:
+    earliest: 1963
+    latest: 1963
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  shutter: shutter:synchro-compur:unknown
+  note: 'Synchro-Compur shutter. Markings: Front: ''Carl Zeiss Tessar 2,8/50 3558887''. Large ''ZEISS IKON'' metering cell
+    window on prism front. ASA/DIN film speed dial with meter needle window (8/22). Distance scale ∞-6-3-2-1.5-1.2-1-0.9-0.8-0.7
+    m with DoF scale. Frame counter 1-36. ''Made in Germany'' on lens barrel and on base plate; ''Made in Germany'' and Zeiss
+    Ikon logo embossed in back covering. Hot shoe on prism.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/reichert-neu-combinar-180mm-f6.8-sn1111/index.md
+  status: OWNED
+  lens: lens:reichert-neu-combinar-f6.8-1909/v1@barrel#unknown
+  note: 'date estimated. Markings: Only fragment ''...f=180mm''/''...180mm'' legible on chrome barrel rim; brass knurled front
+    retaining ring. Rest of engraving faces away from camera.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/dallmeyer-wide-angle-rectilinear-no1aa-101mm-f15/index.md
+  status: OWNED
+  lens: lens:dallmeyer-wide-angle-rectilinear-f15-1866/v1@barrel#unknown
+  serial: '29510'
+  built:
+    earliest: 1880
+    latest: 1880
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  note: 'for 4×5 / 5×7"; No. 29510. Markings: Small brass barrel lens with rotating disc (wheel) stops; no engraving visible
+    on the side shown; lens rests on book ''Dictionary of Photography'' (… Edition, 10/6 net) – prop, not lens marking.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/cooke-anastigmat-5.75in-f4.5/index.md
+  status: OWNED
+  model: lens:tp-cooke-anastigmat-f4.5-1914
+  serial: '112522'
+  built:
+    earliest: 1925
+    latest: 1925
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  note: 'standard lens of the Thornton-Pickard Special Ruby Reflex ("T-P"). Markings: Front ring: ''T-P. COOKE ANASTIGMAT
+    LENS T.T.&H. LTD 5¾ INCHES f/4.5 Nº 112522''; aperture scale on ring 4.5-5.6-8-11-16.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/verascope-with-case-and-magazine/index.md
+  status: OWNED
+  camera_name: Jules Richard Vérascope (mit Tasche und Magazin)
+  fitted_with: lens:krauss-zeiss-tessar-iib-f6.3-1906
+  serial: '51880'
+  note: 'probably Model 6a (1924 catalogue), Tessar 6.3/55 lenses by Krauss. Markings: Lenses engraved ''Tessar-Zeiss 1:6,3
+    F=55 Bté  E. Krauss, Paris Nº 61291'' and ''... Nº 61266''; rear plate ''LIBRE''/''BLOQUÉ'', counter 36?; plate magazine
+    stamped ''VERASCOPE Bté S.G.D.G.'' Nº 20778 with ''VIDE'' indicator; leather case.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/ernemann-klapp-4.5x6/index.md
+  status: OWNED
+  camera: camera:ernemann-miniatur-klapp-1913
+  serial: 331187?
+  built:
+    earliest: 1919
+    latest: 1919
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  note: 'date estimated. Markings: Lens ring: ''Carl Zeiss Jena Nr. 331187'' (medium confidence). Distance scale on focus
+    ring partly legible. Strut-folding camera with folding frame/brilliant viewfinder on top, black leather.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/berthiot-perigraphe-extra-rapide/index.md
+  status: OWNED
+  lens: lens:berthiot-perigraphique-extra-rapide-f11-1892/v1@barrel#unknown
+  serial: '33115'
+  note: 'wide-angle rectilinear f/11 for 5×7". Markings: Front ring ''Lacour Berthiot Paris Perigraphe Extra-Rapide 33115''
+    (number at end of inscription, read as serial; medium-high); rotating wheel stops, numbers not legible.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/pentax-f-35-70mm-f3.5-4.5/index.md
+  status: OWNED
+  lens: lens:f-zoom-35-70mm-f3.5-4.5-1987/v1@pentax-k#unknown
+  note: 'with the Pentax *ist; date estimated. Markings: Aperture ring with A position; green ''MACRO'' marking at 70; m/ft
+    focus window; mounted on Pentax *ist (silver) film body; Pentax lens cap.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/yashica-ml-50mm-f1.9/index.md
+  status: OWNED
+  model: lens:cy-ml-50mm-f1.9-1985
+  note: 'Y/C mount, with the FX-3 Super; date estimated. Markings: Aperture ring 1.9 2.8 4 5.6 8 11 16; distance scale ft/m
+    with ∞; shown mounted on Yashica FX-3 SUPER body (shutter dial up to 1000, X 125); no lens serial visible.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/zeiss-tessar-180mm-f4.5-sn764854/index.md
+  status: OWNED
+  model: lens:tessar-serie-ic-f4-5-1907
+  serial: '764854'
+  built:
+    earliest: 1927
+    latest: 1927
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  note: 'No. 764854; formerly listed as Tele-Tessar. Markings: Front ring: ''Carl Zeiss Jena Nr 764854 Tessar 1:4,5 f=18cm''.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/zeiss-tessar-40mm-f4.5-exakta-sn2650994/index.md
+  status: OWNED
+  model: lens:tessar-serie-ic-f4-5-1907
+  built:
+    earliest: 1939
+    latest: 1939
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  note: 'date estimated (serial number). Markings: Chrome barrel with focusing helical: distance scale 1, 1.5, 1.7, 2, 2.5,
+    3, 4, … (metres); aperture scale 4.5-5.6-8-11-16 with depth-of-field ring; screw-in/push-on chrome hood.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/zenzanon-mc-50mm-f2.8/index.md
+  status: OWNED
+  model: lens:bronica-etr-mc-50mm-f2.8-1976u
+  note: 'with the Bronica ETRS; date estimated. Markings: Lens front: ''ZENZA BRONICA ZENZANON MC 1:2.8 f=50mm''; barrel ''50mm
+    62ø''; aperture scale 2.8 4 5.6 8 11 16 22; yellow ''PASSED'' QC sticker; mounted on Zenza Bronica ETRS body (badge ''ETRS
+    Zenza Bronica'') with AE-II prism finder and 120 back.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/zenzanon-ps-b-80mm-f2.8/index.md
+  status: OWNED
+  lens: lens:bronica-sq-ps-80mm-f2.8-1986u/v1@bronica-sq#unknown
+  note: 'with the Bronica SQ-B; date estimated. Markings: Lens barrel ''PS/B 80mm'' (i.e. Zenzanon-PS/B variant); aperture
+    scale 22 16 11 …; distance scale ∞ 30 10 5 m/ft; petal lens hood; body nameplate ''ZENZA BRONICA SQ-B'', 120 film back,
+    waist-level finder.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+serial_tables:
+- company: maker:goerz
+  method: LINEAR
+  points:
+  - serial: 30000
+    year: 1896
+    source: url:https://espensusort.no/vintage-lens-year-calculator
+  - serial: 100000
+    year: 1900
+    source: url:https://espensusort.no/vintage-lens-year-calculator
+skipped:
+- source: accessories/kmz-turret-finder/index.md
+  reason: 'accessory: not part of this export'
+- source: accessories/nikon-dw-20-waist-level-finder/index.md
+  reason: 'accessory: not part of this export'
+- source: accessories/rollei-rollex-6x9/index.md
+  reason: 'accessory: not part of this export'
+- source: accessories/neewer-fs230-cob-light/index.md
+  reason: 'accessory: not part of this export'
+- source: accessories/neewer-flash-softbox-11x8/index.md
+  reason: 'accessory: not part of this export'
+- source: accessories/nikon-speedlight-sb-22/index.md
+  reason: 'accessory: not part of this export'
+- source: accessories/sirui-traveler-5c/index.md
+  reason: 'accessory: not part of this export'

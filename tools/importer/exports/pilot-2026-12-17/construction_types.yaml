@@ -1,0 +1,292 @@
+export: construction_types.yaml
+format_version: 1
+generated: '2026-12-17'
+makers:
+- leitz
+- nikon
+- voigtlaender
+- goerz
+- agfa
+records:
+- key: ctype:single-lens
+  name: Single lens
+  certainty: PROBABLE
+- key: ctype:wollaston-meniscus
+  name: Wollaston meniscus
+  parent: ctype:single-lens
+  from: 1812
+  certainty: PROBABLE
+- key: ctype:landscape-lens
+  name: Landscape lens (achromat)
+  parent: ctype:single-lens
+  from: 1839
+  certainty: PROBABLE
+- key: ctype:grubb-aplanatic
+  name: Grubb aplanatic lens
+  parent: ctype:single-lens
+  from: 1857
+  certainty: PROBABLE
+- key: ctype:anastigmatic-single-lens
+  name: Anastigmatic single lens
+  parent: ctype:single-lens
+  from: 1891
+  certainty: PROBABLE
+- key: ctype:zeiss-satzlinse-vi
+  name: Zeiss convertible lens Series VI
+  parent: ctype:anastigmatic-single-lens
+  from: 1891
+  certainty: PROBABLE
+- key: ctype:protar-lens-vii
+  name: Protar lens Series VII
+  parent: ctype:anastigmatic-single-lens
+  from: 1895
+  certainty: PROBABLE
+- key: ctype:unsymmetrical
+  name: Unsymmetrical (two different components)
+  certainty: PROBABLE
+- key: ctype:chevalier-double
+  name: Chevalier double objective
+  parent: ctype:unsymmetrical
+  from: 1840
+  certainty: PROBABLE
+- key: ctype:petzval-portrait
+  name: Petzval portrait lens
+  parent: ctype:unsymmetrical
+  from: 1840
+  certainty: PROBABLE
+- key: ctype:petzval-orthoscope
+  name: Petzval Orthoscope
+  parent: ctype:unsymmetrical
+  from: 1856
+  certainty: PROBABLE
+- key: ctype:ross-doublet
+  name: Ross doublet
+  parent: ctype:unsymmetrical
+  from: 1864
+  certainty: PROBABLE
+- key: ctype:portrait-aplanat
+  name: Portrait aplanat
+  parent: ctype:unsymmetrical
+  from: 1874
+  certainty: PROBABLE
+- key: ctype:antiplanet
+  name: Antiplanet
+  parent: ctype:unsymmetrical
+  from: 1881
+  certainty: PROBABLE
+- key: ctype:symmetrical
+  name: Symmetrical (equal components around the stop)
+  certainty: PROBABLE
+- key: ctype:meniscus-doublet
+  name: Meniscus doublet
+  parent: ctype:symmetrical
+  from: 1841
+  certainty: PROBABLE
+- key: ctype:steinheil-periscope
+  name: Steinheil Periscope
+  parent: ctype:symmetrical
+  from: 1865
+  certainty: PROBABLE
+- key: ctype:aplanat
+  name: Aplanat / Rapid Rectilinear
+  parent: ctype:symmetrical
+  from: 1866
+  certainty: PROBABLE
+- key: ctype:globe-lens
+  name: Globe lens
+  parent: ctype:aplanat
+  from: 1860
+  certainty: PROBABLE
+- key: ctype:steinheil-aplanat
+  name: Steinheil Aplanat
+  parent: ctype:aplanat
+  from: 1866
+  certainty: PROBABLE
+- key: ctype:rapid-rectilinear
+  name: Dallmeyer Rapid Rectilinear
+  parent: ctype:aplanat
+  from: 1866
+  certainty: PROBABLE
+- key: ctype:wide-angle-aplanat
+  name: Wide-angle aplanat
+  parent: ctype:aplanat
+  certainty: PROBABLE
+- key: ctype:euryscope
+  name: Voigtländer Euryskop
+  parent: ctype:aplanat
+  from: 1877
+  certainty: PROBABLE
+- key: ctype:ross-concentric
+  name: Ross Concentric
+  parent: ctype:aplanat
+  from: 1888
+  certainty: PROBABLE
+- key: ctype:double-gauss
+  name: Double Gauss
+  parent: ctype:symmetrical
+  from: 1896
+  certainty: PROBABLE
+- key: ctype:anastigmat
+  name: Anastigmat
+  from: 1890
+  certainty: PROBABLE
+- key: ctype:anastigmat-unsymmetrical
+  name: Unsymmetrical anastigmat
+  parent: ctype:anastigmat
+  from: 1890
+  certainty: PROBABLE
+- key: ctype:zeiss-anastigmat
+  name: Zeiss Anastigmat / Protar
+  parent: ctype:anastigmat-unsymmetrical
+  from: 1890
+  certainty: PROBABLE
+- key: ctype:zeiss-series-iia
+  name: Zeiss Series IIa
+  parent: ctype:anastigmat-unsymmetrical
+  from: 1893
+  certainty: PROBABLE
+- key: ctype:dallmeyer-stigmatic
+  name: Dallmeyer Stigmatic
+  parent: ctype:anastigmat-unsymmetrical
+  from: 1895
+  certainty: PROBABLE
+- key: ctype:anastigmat-symmetrical
+  name: Symmetrical anastigmat
+  parent: ctype:anastigmat
+  from: 1892
+  certainty: PROBABLE
+- key: ctype:dagor
+  name: Dagor (Goerz Double Anastigmat)
+  parent: ctype:anastigmat-symmetrical
+  from: 1892
+  certainty: PROBABLE
+- key: ctype:orthostigmat
+  name: Steinheil Orthostigmat
+  parent: ctype:anastigmat-symmetrical
+  from: 1893
+  certainty: PROBABLE
+- key: ctype:collinear
+  name: Voigtländer Collinear
+  parent: ctype:anastigmat-symmetrical
+  from: 1894
+  certainty: PROBABLE
+- key: ctype:double-protar
+  name: Zeiss Double Protar VIIa
+  parent: ctype:anastigmat-symmetrical
+  from: 1895
+  certainty: PROBABLE
+- key: ctype:dialyte
+  name: Dialyte (four separate lenses, e.g. Goerz Celor)
+  parent: ctype:anastigmat-symmetrical
+  from: 1898
+  certainty: PROBABLE
+- key: ctype:plasmat
+  name: Plasmat
+  parent: ctype:anastigmat-symmetrical
+  from: 1918
+  certainty: PROBABLE
+- key: ctype:triplet
+  name: Triplet (three separate components)
+  from: 1858
+  certainty: PROBABLE
+- key: ctype:sutton-triplet
+  name: Sutton / Dallmeyer triplet
+  parent: ctype:triplet
+  from: 1858
+  certainty: PROBABLE
+- key: ctype:abbe-rudolph-triplet
+  name: Abbe-Rudolph triplet
+  parent: ctype:triplet
+  from: 1888
+  certainty: PROBABLE
+- key: ctype:cooke-triplet
+  name: Cooke triplet
+  parent: ctype:triplet
+  from: 1893
+  certainty: PROBABLE
+- key: ctype:heliar
+  name: Heliar
+  parent: ctype:cooke-triplet
+  from: 1900
+  certainty: PROBABLE
+- key: ctype:tessar
+  name: Tessar
+  parent: ctype:cooke-triplet
+  from: 1902
+  certainty: PROBABLE
+- key: ctype:ernostar
+  name: Ernostar
+  parent: ctype:cooke-triplet
+  from: 1923
+  certainty: PROBABLE
+- key: ctype:sonnar
+  name: Sonnar
+  parent: ctype:ernostar
+  from: 1929
+  certainty: PROBABLE
+- key: ctype:special
+  name: Special imaging
+  certainty: PROBABLE
+- key: ctype:telephoto
+  name: Telephoto
+  parent: ctype:special
+  from: 1891
+  certainty: PROBABLE
+- key: ctype:anamorphic
+  name: Anamorphic
+  parent: ctype:special
+  from: 1897
+  certainty: PROBABLE
+- key: ctype:retrofocus
+  name: Retrofocus (inverted telephoto)
+  parent: ctype:special
+  from: 1950
+  certainty: PROBABLE
+- key: ctype:fisheye
+  name: Fisheye
+  parent: ctype:special
+  from: 1924
+  certainty: PROBABLE
+- key: ctype:catadioptric
+  name: Catadioptric (mirror lens)
+  parent: ctype:special
+  certainty: PROBABLE
+- key: ctype:zoom
+  name: Zoom
+  parent: ctype:special
+  from: 1959
+  certainty: PROBABLE
+bauart_lines:
+- line: 'goerz: Aplanat'
+  type: ctype:aplanat
+  note: aplanats and landscape lenses (Lynkeioskop, Paraplanat)
+- line: 'goerz: Dagor'
+  type: ctype:dagor
+  note: null
+- line: 'goerz: Anastigmat'
+  type: ctype:anastigmat
+  note: air-spaced anastigmats (Celor, Syntor, Dogmar, Hypar)
+- line: 'goerz: Weitwinkel'
+  type: null
+  note: 'not one type: Hypergon (two thin hemispherical menisci) and Rectagon'
+- line: 'goerz: Tele'
+  type: ctype:telephoto
+  note: null
+- line: 'goerz: Landschaft/Achromat'
+  type: ctype:landscape-lens
+  note: null
+- line: 'goerz: Universal (Fassung)'
+  type: null
+  note: 'not a type: all-purpose lenses in barrel or shutter'
+- line: 'voigtlaender: Petzval/Achromat'
+  type: null
+  note: 'two types: Petzval portrait lenses and landscape achromats'
+- line: 'voigtlaender: Aplanat (Euryskop)'
+  type: ctype:aplanat
+  note: null
+- line: 'voigtlaender: Anastigmat'
+  type: ctype:anastigmat
+  note: Collinear, Heliar, Dynar, Skopar …
+- line: 'leitz: Großformat'
+  type: null
+  note: 'not a type: Leitz lenses in barrel for plate cameras'

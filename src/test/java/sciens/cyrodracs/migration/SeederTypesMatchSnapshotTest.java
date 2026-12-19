@@ -1,0 +1,63 @@
+package sciens.cyrodracs.migration;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.test.context.SpringBootTest;
+import sciens.cyrodracs.testsupport.TestDatabaseSession;
+
+import javax.sql.DataSource;
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.util.Set;
+import java.util.TreeSet;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+
+/**
+ * The type seeder adds nothing the snapshot does not already have
+ * (framework phase A1). The seeder only makes sure the configuration types
+ * exist; a new type must also reach both databases as a migration script.
+ * Compares the snapshot file (read-only) with the test copy after the
+ * backend started, i.e. after the seeder ran.
+ */
+@SpringBootTest
+class SeederTypesMatchSnapshotTest {
+
+    private static final String TYPES =
+            "SELECT t.code, coalesce(p.code, '-'), coalesce(t.field_name, '-'), t.is_collection, t.is_enum,"
+                    + " coalesce(t.java_type, '-') FROM app_config_type t"
+                    + " LEFT JOIN app_config_type p ON p.id = t.parent_type_id";
+
+    @Autowired
+    DataSource dataSource;
+
+    @Test
+    void theSeederAddsNoTypeTheSnapshotLacks() throws Exception {
+        Set<String> snapshot;
+        try (Connection c = DriverManager.getConnection(
+                "jdbc:sqlite:file:" + TestDatabaseSession.snapshotFile("photracs.db") + "?mode=ro")) {
+            snapshot = types(c);
+        }
+        Set<String> afterSeeder;
+        try (Connection c = dataSource.getConnection()) {
+            afterSeeder = types(c);
+        }
+        Set<String> added = new TreeSet<>(afterSeeder);
+        added.removeAll(snapshot);
+        assertEquals(Set.of(), added,
+                "types the seeder created that the snapshot lacks: write a migration script (dev/howtos.md)");
+    }
+
+    private static Set<String> types(Connection c) throws SQLException {
+        Set<String> out = new TreeSet<>();
+        try (ResultSet rs = c.createStatement().executeQuery(TYPES)) {
+            while (rs.next()) {
+                out.add(String.join("|", rs.getString(1), rs.getString(2), rs.getString(3),
+                        rs.getString(4), rs.getString(5), rs.getString(6)));
+            }
+        }
+        return out;
+    }
+}

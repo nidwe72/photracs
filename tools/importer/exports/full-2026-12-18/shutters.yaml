@@ -1,0 +1,422 @@
+export: shutters.yaml
+format_version: 1
+generated: '2026-12-18'
+makers:
+- 7artisans
+- a-schacht
+- accura
+- adlenar
+- aetna-optics
+- agfa
+- agilux
+- albinar
+- aldis
+- angenieux
+- arax
+- arco
+- arsenal
+- artizlab
+- artra-lab
+- astragon
+- astrhori
+- astro-berlin
+- astronar
+- atlas-lens-co
+- auzoux
+- avenon
+- balbreck
+- bausch-lomb
+- beck
+- beijing-camera-factory
+- belomo
+- berner
+- beroflex
+- berthiot
+- bezu-hausser
+- bolco
+- boyer
+- braun
+- brightin-star
+- burr
+- c-friedrich
+- cambron
+- canon
+- carena
+- carl-zeiss-jena
+- carl-zeiss-oberkochen
+- cauchoix
+- celestron
+- century-precision-optics
+- chadwick
+- chevalier
+- chinon
+- cima-kogaku
+- clement-gilmer
+- coastal-optics
+- colas
+- color-dennor
+- computar
+- cooke
+- corfield
+- cosina
+- crown
+- dallmeyer
+- dancer
+- darlot
+- dda-optics
+- degen
+- derogy
+- dietzler
+- digital-king
+- dj-optical
+- dk-optic
+- dr-weth
+- druopta
+- duboscq
+- dulens
+- duplouich
+- elgeet
+- elionar
+- emil-busch
+- enna
+- ernemann
+- farrand
+- fed
+- feinmess-dresden
+- filotecnica-salmoiraghi
+- fos
+- foto-quelle
+- francais
+- fritsch
+- fujifilm
+- funleader
+- gasc-charconnet
+- geekster
+- goerz
+- graf
+- gray
+- grubb
+- gundlach
+- hanimex
+- hanovia
+- harrison-schnitzer
+- hartblei
+- hartnack
+- hasselblad
+- hensoldt
+- hermagis
+- hexatar
+- holmes-booth-haydens
+- horne-thornthwaite
+- hoya
+- ib-e-optics
+- ica
+- ichizuka
+- ihagee
+- ilex
+- irix
+- isco
+- itorex
+- jarret
+- jintu
+- kalimar
+- kamlan
+- kase
+- kawakami
+- kenko
+- kenlock
+- kerlee
+- kern
+- kilfitt
+- kinoptik
+- kinoshita
+- kipon
+- kiron
+- kiyohara-kogaku
+- kmz
+- kobori
+- koch-paris
+- kodak
+- kol
+- komura
+- konica
+- korea-optical
+- koristka
+- kowa
+- kranz
+- krauss
+- kristall
+- kruess
+- kuhnert
+- kurt-kuehn
+- kw-praktica
+- kyocera
+- laack
+- lailens
+- lancaster
+- laowa
+- lee-works
+- leitmeyr
+- leitz
+- lemardeley
+- lena
+- lensbaby
+- leotax
+- lerebours-secretan
+- light-lens-lab
+- lomo
+- lomography
+- ludwig-lausa
+- lzos
+- makina
+- mamiya
+- mandler
+- maugey
+- meike
+- meyer-optik
+- miida
+- millet
+- minolta
+- minox
+- miranda
+- mitake
+- mono-werk
+- monolens
+- morrison
+- mr-ding-studio
+- ms-optics
+- mueller-wetzig
+- neewer
+- nehring
+- nicca
+- nikon
+- ninet
+- nisi
+- nittoh
+- norita
+- novoflex
+- officine-galileo
+- ofunar
+- ohnar
+- oip
+- old-delft
+- olympus
+- om-digital
+- omfa
+- opl
+- opteka
+- optis
+- optomax
+- ozunon
+- panagor
+- panasonic
+- peace-lens-atelier
+- pentax
+- pergear
+- perken-son-rayment
+- perkin-elmer
+- perseo
+- petri
+- phase-one
+- phenix
+- piesker
+- pinkham-smith
+- plagniol
+- plaubel
+- ploessl
+- polar-solaron
+- porst
+- prinzflex
+- promaster
+- questar
+- radiguet-massiot
+- reichert
+- rexatar
+- ricoh
+- rietzschel
+- risespray
+- ritz
+- roach
+- rockstar
+- rodenstock
+- roeschlein
+- rokunar
+- rollei
+- ross
+- roussel
+- ruo-optik
+- sagem
+- sainsonic
+- salmoiraghi
+- samigon
+- samsung
+- samyang
+- san-giorgio
+- schneider-kreuznach
+- schulze-bartels
+- schulze-billerbeck
+- scientific-lens
+- scovill
+- seagull
+- sears
+- sg-image
+- shepherd
+- shew
+- sigma
+- sima
+- sirui
+- slater
+- slr-magic
+- soligor
+- solinon
+- songraw
+- sony
+- spectros
+- spencer
+- spiratone
+- squire
+- staeble
+- steinheil
+- sugaya
+- sun-optical
+- sunex
+- super-cine-retro
+- suter
+- swift
+- taika
+- tamron
+- tanaka
+- tewe
+- thypoch
+- tokina
+- tomioka
+- topcon
+- trixar
+- ttartisan
+- uca
+- ulanzi
+- valdai
+- vallantin
+- varexon
+- vemar
+- viltrox
+- vivitar
+- voigtlaender
+- waechter
+- waldstein
+- waterworth
+- watson
+- wilhelm-will
+- wirgin
+- wollensak
+- wray
+- yamasaki
+- yashica
+- yasuhara
+- yongnuo
+- yus
+- zeiss-ikon
+- zentmayer
+- zenza-bronica
+- zhongyi
+- zion
+- zodel
+- zomz
+- zoomar
+- zuiho
+- zunow
+records:
+- key: shutter:compound
+  name: Compound
+  producer: maker:deckel
+  from: 1902
+  sizes:
+  - key: shutter:compound:0
+    size: '0'
+  - key: shutter:compound:I
+    size: I
+  - key: shutter:compound:II
+    size: II
+  - key: shutter:compound:III
+    size: III
+  - key: shutter:compound:IV
+    size: IV
+  - key: shutter:compound:V
+    size: V
+  - key: shutter:compound:unknown
+    size: unknown
+  certainty: PROBABLE
+  note: years, producer and sizes from general knowledge
+- key: shutter:compur
+  name: Compur
+  producer: maker:deckel
+  from: 1912
+  sizes:
+  - key: shutter:compur:00
+    size: '00'
+  - key: shutter:compur:0
+    size: '0'
+  - key: shutter:compur:1
+    size: '1'
+  - key: shutter:compur:2
+    size: '2'
+  - key: shutter:compur:3
+    size: '3'
+  - key: shutter:compur:unknown
+    size: unknown
+  certainty: PROBABLE
+  note: years, producer and sizes from general knowledge
+- key: shutter:copal
+  name: Copal
+  producer: maker:copal
+  sizes:
+  - key: shutter:copal:0
+    size: '0'
+    cell_thread: M32.5×0.5
+  - key: shutter:copal:1
+    size: '1'
+    cell_thread: M39×0.75
+  - key: shutter:copal:3
+    size: '3'
+    cell_thread: M62×0.75
+  - key: shutter:copal:unknown
+    size: unknown
+  certainty: PROBABLE
+  note: years, producer and sizes from general knowledge
+- key: shutter:ibso
+  name: Ibso
+  producer: maker:gauthier
+  from: 1912
+  sizes:
+  - key: shutter:ibso:unknown
+    size: unknown
+  certainty: GUESSED
+  note: years, producer and sizes from general knowledge
+- key: shutter:prontor-s
+  name: Prontor-S
+  producer: maker:gauthier
+  from: 1951
+  sizes:
+  - key: shutter:prontor-s:unknown
+    size: unknown
+  certainty: PROBABLE
+  note: years, producer and sizes from general knowledge
+- key: shutter:synchro-compur
+  name: Synchro-Compur
+  producer: maker:deckel
+  from: 1951
+  sizes:
+  - key: shutter:synchro-compur:00
+    size: '00'
+  - key: shutter:synchro-compur:0
+    size: '0'
+  - key: shutter:synchro-compur:1
+    size: '1'
+  - key: shutter:synchro-compur:2
+    size: '2'
+  - key: shutter:synchro-compur:3
+    size: '3'
+  - key: shutter:synchro-compur:unknown
+    size: unknown
+  certainty: PROBABLE
+  note: years, producer and sizes from general knowledge

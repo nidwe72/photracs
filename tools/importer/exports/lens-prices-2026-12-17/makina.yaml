@@ -1,0 +1,35 @@
+makina-makina-auto-multi-coated-1-2-8-135-mm-m42-1967u:
+  thelensdb:
+    date: '2026-12-07'
+    name: Makina Auto Makinon 135mm F/2.8 Macro MC
+    url: https://thelensdb.com/lenses/makina-auto-makinon-135mm-f28-macro-mc
+    used_usd: $19–$30
+    variant: false
+makina-makina-auto-multi-coated-1-2-8-24-mm-m42-1967u:
+  thelensdb:
+    date: '2026-12-07'
+    name: Makina Auto Makinon 24mm F/2.8 MC Type 2
+    url: https://thelensdb.com/lenses/makina-auto-makinon-24mm-f28-mc-type-2
+    used_usd: $55–$90
+    variant: false
+makina-makina-auto-multi-coated-1-2-8-28-mm-m42-1967u:
+  thelensdb:
+    date: '2026-12-07'
+    name: Makina Auto Makinon 28mm F/2.8 MC
+    url: https://thelensdb.com/lenses/makina-auto-makinon-28mm-f28-mc
+    used_usd: $20–$80
+    variant: false
+makina-makina-mc-reflex-1-8-500-mm-m42-1967u:
+  thelensdb:
+    date: '2026-12-07'
+    name: Makina Makinon 500mm F/8 Reflex MC
+    url: https://thelensdb.com/lenses/makina-makinon-500mm-f8-reflex-mc-1980
+    used_usd: $41–$176
+    variant: false
+makina-makinon-300mm-f5.6-1975u:
+  thelensdb:
+    date: '2026-12-07'
+    name: Makina Makinon 300mm F/5.6 Reflex MC
+    url: https://thelensdb.com/lenses/makina-makinon-300mm-f56-reflex-mc-1980
+    used_usd: $82–$146
+    variant: false

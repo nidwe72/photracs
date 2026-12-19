@@ -1,0 +1,2403 @@
+export: patents.yaml
+format_version: 1
+generated: '2026-12-17'
+makers:
+- leitz
+- nikon
+- voigtlaender
+- goerz
+- agfa
+records:
+- key: patent:DE1018236
+  country: DE
+  number: '1018236'
+  kind_code: B
+  raw_number:
+  - DE01018236
+  - DE1018236B
+  assignee:
+  - Ernst Leitz Wetzlar GmbH
+  inventor:
+  - Walter Mandler
+  certainty: PROBABLE
+- key: patent:DE102018132472
+  country: DE
+  number: '102018132472'
+  kind_code: A1
+  raw_number: DE102018132472A1
+  certainty: PROBABLE
+- key: patent:DE102024105587
+  country: DE
+  number: '102024105587'
+  kind_code: A1
+  raw_number: DE102024105587A1
+  certainty: PROBABLE
+- key: patent:DE1045120
+  country: DE
+  number: '1045120'
+  kind_code: B
+  raw_number:
+  - DE01045120
+  - DE1045120B
+  assignee:
+  - Ernst Leitz Wetzlar GmbH
+  inventor:
+  - Otto Zimmermann
+  - Gustav Kleineberg
+  - Eugen Hermanni
+  certainty: PROBABLE
+- key: patent:DE1096057
+  country: DE
+  number: '1096057'
+  kind_code: B
+  raw_number:
+  - DE01096057
+  - DE1096057B
+  assignee:
+  - Ernst Leitz Wetzlar GmbH
+  inventor:
+  - Dipl-Phys Walter Mandler
+  - Horst Schmidt
+  certainty: PROBABLE
+- key: patent:DE1183707
+  country: DE
+  number: '1183707'
+  kind_code: B
+  raw_number:
+  - DE01183707
+  - DE1183707B
+  assignee:
+  - Ernst Leitz Wetzlar GmbH
+  inventor:
+  - Otto Zimmermann
+  - Gustav Kleineberg
+  - Eugen Hermanni
+  certainty: PROBABLE
+- key: patent:DE2222892
+  country: DE
+  number: '2222892'
+  raw_number: DE02222892
+  assignee:
+  - Ernst Leitz Wetzlar GmbH
+  inventor:
+  - Hermann Desch
+  - Georg Knetsch
+  - Heinz Marquardt
+  - Walter Watz
+  certainty: PROBABLE
+- key: patent:DE2246966
+  country: DE
+  number: '2246966'
+  raw_number: DE02246966
+  assignee:
+  - Ernst Leitz Wetzlar GmbH
+  inventor:
+  - Georg Knetsch
+  - Walter Watz
+  certainty: PROBABLE
+- key: patent:DE343086
+  country: DE
+  number: '343086'
+  kind_code: C
+  raw_number: DE343086C
+  certainty: PROBABLE
+- key: patent:DE444150
+  country: DE
+  number: '444150'
+  raw_number: DE00444150
+  assignee:
+  - Voigtlander AG
+  inventor:
+  - Hans Deser
+  certainty: PROBABLE
+- key: patent:DE56109
+  country: DE
+  number: '56109'
+  kind_code: C
+  raw_number: DE56109C
+  certainty: PROBABLE
+- key: patent:EP3136147
+  country: EP
+  number: '3136147'
+  raw_number: EP3136147
+  assignee:
+  - Konica Minolta Inc
+  inventor:
+  - Daisuke Tanahashi
+  - Yoshihito Souma
+  certainty: PROBABLE
+- key: patent:FR1471493
+  country: FR
+  number: '1471493'
+  raw_number: FR1471493
+  assignee:
+  - Ernst Leitz Wetzlar GmbH
+  - Ernst Leitz GmbH
+  certainty: PROBABLE
+- key: patent:GB1238668
+  country: GB
+  number: '1238668'
+  raw_number: GB1238668
+  assignee:
+  - Asahi Optical Co Ltd
+  certainty: PROBABLE
+- key: patent:GB190213441
+  country: GB
+  number: '190213441'
+  raw_number: GB190213441
+  assignee:
+  - Individual
+  inventor:
+  - Carl August Hans Harting
+  certainty: PROBABLE
+- key: patent:JP1964-018719
+  country: JP
+  number: 1964-018719
+  raw_number: jp1964-018719_example01p
+  certainty: PROBABLE
+- key: patent:JP1967-009417
+  country: JP
+  number: 1967-009417
+  raw_number: jp1967-009417_example01p
+  certainty: PROBABLE
+- key: patent:JP1967-018597
+  country: JP
+  number: 1967-018597
+  raw_number: jp1967-018597_example01p
+  certainty: PROBABLE
+- key: patent:JP1973-071634
+  country: JP
+  number: 1973-071634
+  raw_number: jp1973-071634_example02p
+  certainty: PROBABLE
+- key: patent:JP1976-043917
+  country: JP
+  number: 1976-043917
+  raw_number: jp1976-043917_example01p
+  certainty: PROBABLE
+- key: patent:JP1976-043918
+  country: JP
+  number: 1976-043918
+  raw_number: jp1976-043918_example01p
+  certainty: PROBABLE
+- key: patent:JP1976-043920
+  country: JP
+  number: 1976-043920
+  raw_number: jp1976-043920_example01p
+  certainty: PROBABLE
+- key: patent:JP1980-166613
+  country: JP
+  number: 1980-166613
+  raw_number: jp1980-166613_example02p
+  certainty: PROBABLE
+- key: patent:JP1981-035116
+  country: JP
+  number: 1981-035116
+  raw_number: jp1981-035116_example01p
+  certainty: PROBABLE
+- key: patent:JP1983-129411
+  country: JP
+  number: 1983-129411
+  raw_number: jp1983-129411_example01p
+  certainty: PROBABLE
+- key: patent:JP1986-090115
+  country: JP
+  number: 1986-090115
+  raw_number: jp1986-090115_example04p
+  certainty: PROBABLE
+- key: patent:JP1986-169808
+  country: JP
+  number: 1986-169808
+  raw_number: jp1986-169808_example01p
+  certainty: PROBABLE
+- key: patent:JP1987-108218
+  country: JP
+  number: 1987-108218
+  raw_number: jp1987-108218_example03p
+  certainty: PROBABLE
+- key: patent:JP1988-118116
+  country: JP
+  number: 1988-118116
+  raw_number: jp1988-118116_example03p
+  certainty: PROBABLE
+- key: patent:JP1989-031113
+  country: JP
+  number: 1989-031113
+  raw_number: jp1989-031113_example05p
+  certainty: PROBABLE
+- key: patent:JP1989-078210
+  country: JP
+  number: 1989-078210
+  raw_number: jp1989-078210_example01p
+  certainty: PROBABLE
+- key: patent:JP1992-293008
+  country: JP
+  number: 1992-293008
+  raw_number: jp1992-293008_example01p
+  certainty: PROBABLE
+- key: patent:JP1995-209571
+  country: JP
+  number: 1995-209571
+  raw_number: jp1995-209571_example02p
+  certainty: PROBABLE
+- key: patent:JP1999-030748
+  country: JP
+  number: 1999-030748
+  raw_number: jp1999-030748_example01p
+  certainty: PROBABLE
+- key: patent:JP1999-142740
+  country: JP
+  number: 1999-142740
+  raw_number: jp1999-142740_example01p
+  certainty: PROBABLE
+- key: patent:JP1999-326756
+  country: JP
+  number: 1999-326756
+  raw_number: jp1999-326756_example03p
+  certainty: PROBABLE
+- key: patent:JP2000-221399
+  country: JP
+  number: 2000-221399
+  raw_number: jp2000-221399_example01p
+  certainty: PROBABLE
+- key: patent:JP2000-292689
+  country: JP
+  number: 2000-292689
+  raw_number: jp2000-292689_example02p
+  certainty: PROBABLE
+- key: patent:JP2000-321497
+  country: JP
+  number: 2000-321497
+  raw_number: jp2000-321497_example01p
+  certainty: PROBABLE
+- key: patent:JP2000019398
+  country: JP
+  number: '2000019398'
+  kind_code: A
+  raw_number: JP2000019398A
+  certainty: PROBABLE
+- key: patent:JP2001-083421
+  country: JP
+  number: 2001-083421
+  raw_number: jp2001-083421_example01p
+  certainty: PROBABLE
+- key: patent:JP2003-241093
+  country: JP
+  number: 2003-241093
+  raw_number: jp2003-241093_example02p
+  certainty: PROBABLE
+- key: patent:JP2003270529
+  country: JP
+  number: '2003270529'
+  kind_code: A
+  raw_number: JP2003270529A
+  certainty: PROBABLE
+- key: patent:JP2004-101880
+  country: JP
+  number: 2004-101880
+  raw_number: jp2004-101880_example02p
+  certainty: PROBABLE
+- key: patent:JP2008-151949
+  country: JP
+  number: 2008-151949
+  raw_number: jp2008-151949_example02p
+  certainty: PROBABLE
+- key: patent:JP2008151949
+  country: JP
+  number: '2008151949'
+  kind_code: A
+  raw_number: JP2008151949A
+  certainty: PROBABLE
+- key: patent:JP2011-221421
+  country: JP
+  number: 2011-221421
+  raw_number: jp2011-221421_example04p
+  certainty: PROBABLE
+- key: patent:JP2011-248340
+  country: JP
+  number: 2011-248340
+  raw_number: jp2011-248340_example01p
+  certainty: PROBABLE
+- key: patent:JP2011221421
+  country: JP
+  number: '2011221421'
+  kind_code: A
+  raw_number: JP2011221421A
+  certainty: PROBABLE
+- key: patent:JP2011248340
+  country: JP
+  number: '2011248340'
+  kind_code: A
+  raw_number: JP2011248340A
+  certainty: PROBABLE
+- key: patent:JP2013-250293
+  country: JP
+  number: 2013-250293
+  raw_number: jp2013-250293_example01p
+  certainty: PROBABLE
+- key: patent:JP2013019993
+  country: JP
+  number: '2013019993'
+  kind_code: A
+  raw_number: JP2013019993A
+  certainty: PROBABLE
+- key: patent:JP2013250293
+  country: JP
+  number: '2013250293'
+  kind_code: A
+  raw_number: JP2013250293A
+  certainty: PROBABLE
+- key: patent:JP2014-209144
+  country: JP
+  number: 2014-209144
+  raw_number: jp2014-209144_example02p
+  certainty: PROBABLE
+- key: patent:JP2014209144
+  country: JP
+  number: '2014209144'
+  kind_code: A
+  raw_number: JP2014209144A
+  certainty: PROBABLE
+- key: patent:JP2015-215560
+  country: JP
+  number: 2015-215560
+  raw_number: jp2015-215560_example01p
+  certainty: PROBABLE
+- key: patent:JP2015102852
+  country: JP
+  number: '2015102852'
+  kind_code: A
+  raw_number: JP2015102852A
+  certainty: PROBABLE
+- key: patent:JP2015215559
+  country: JP
+  number: '2015215559'
+  kind_code: A
+  raw_number: JP2015215559A
+  certainty: PROBABLE
+- key: patent:JP2015215560
+  country: JP
+  number: '2015215560'
+  kind_code: A
+  raw_number: JP2015215560A
+  certainty: PROBABLE
+- key: patent:JP2016-021011
+  country: JP
+  number: 2016-021011
+  raw_number: jp2016-021011_example04p
+  certainty: PROBABLE
+- key: patent:JP2016-090725
+  country: JP
+  number: 2016-090725
+  raw_number: jp2016-090725_example09p
+  certainty: PROBABLE
+- key: patent:JP2016-133764
+  country: JP
+  number: 2016-133764
+  raw_number: jp2016-133764_example06p
+  certainty: PROBABLE
+- key: patent:JP2016-139125
+  country: JP
+  number: 2016-139125
+  raw_number: jp2016-139125_example01p
+  certainty: PROBABLE
+- key: patent:JP2016021011
+  country: JP
+  number: '2016021011'
+  kind_code: A
+  raw_number: JP2016021011A
+  certainty: PROBABLE
+- key: patent:JP2017-003807
+  country: JP
+  number: 2017-003807
+  raw_number: jp2017-003807_example04p
+  certainty: PROBABLE
+- key: patent:JP2017-161685
+  country: JP
+  number: 2017-161685
+  raw_number: jp2017-161685_example02p
+  certainty: PROBABLE
+- key: patent:JP2017-227799
+  country: JP
+  number: 2017-227799
+  raw_number: jp2017-227799_example01p
+  certainty: PROBABLE
+- key: patent:JP2017003807
+  country: JP
+  number: '2017003807'
+  kind_code: A
+  raw_number: JP2017003807A
+  certainty: PROBABLE
+- key: patent:JP2017068114
+  country: JP
+  number: '2017068114'
+  kind_code: A
+  raw_number: JP2017068114A
+  certainty: PROBABLE
+- key: patent:JP2017161685
+  country: JP
+  number: '2017161685'
+  kind_code: A
+  raw_number: JP2017161685A
+  certainty: PROBABLE
+- key: patent:JP2017227799
+  country: JP
+  number: '2017227799'
+  kind_code: A
+  raw_number: JP2017227799A
+  certainty: PROBABLE
+- key: patent:JP2018-087903
+  country: JP
+  number: 2018-087903
+  raw_number: jp2018-087903_example01p
+  certainty: PROBABLE
+- key: patent:JP2018017857
+  country: JP
+  number: '2018017857'
+  kind_code: A
+  raw_number: JP2018017857A
+  certainty: PROBABLE
+- key: patent:JP2019-008031
+  country: JP
+  number: 2019-008031
+  raw_number: jp2019-008031_example01p
+  certainty: PROBABLE
+- key: patent:JP2019-090947
+  country: JP
+  number: 2019-090947
+  raw_number: jp2019-090947_example04p
+  certainty: PROBABLE
+- key: patent:JP2019-152887
+  country: JP
+  number: 2019-152887
+  raw_number: jp2019-152887_example03p
+  certainty: PROBABLE
+- key: patent:JP2019008031
+  country: JP
+  number: '2019008031'
+  kind_code: A
+  raw_number: JP2019008031A
+  certainty: PROBABLE
+- key: patent:JP2019090947
+  country: JP
+  number: '2019090947'
+  kind_code: A
+  raw_number: JP2019090947A
+  certainty: PROBABLE
+- key: patent:JP2020-173366
+  country: JP
+  number: 2020-173366
+  raw_number: jp2020-173366_example03p
+  certainty: PROBABLE
+- key: patent:JP2020-177057
+  country: JP
+  number: 2020-177057
+  raw_number: jp2020-177057_example01p
+  certainty: PROBABLE
+- key: patent:JP2020173366
+  country: JP
+  number: '2020173366'
+  kind_code: A
+  raw_number: JP2020173366A
+  certainty: PROBABLE
+- key: patent:JP2020177057
+  country: JP
+  number: '2020177057'
+  kind_code: A
+  raw_number: JP2020177057A
+  certainty: PROBABLE
+- key: patent:JP2021-036283
+  country: JP
+  number: 2021-036283
+  raw_number: jp2021-036283_example01p
+  certainty: PROBABLE
+- key: patent:JP2021-189311
+  country: JP
+  number: 2021-189311
+  raw_number: jp2021-189311_example01p
+  certainty: PROBABLE
+- key: patent:JP2021-189351
+  country: JP
+  number: 2021-189351
+  raw_number: jp2021-189351_example04p
+  certainty: PROBABLE
+- key: patent:JP2021-189377
+  country: JP
+  number: 2021-189377
+  raw_number: jp2021-189377_example01p
+  certainty: PROBABLE
+- key: patent:JP2021189351
+  country: JP
+  number: '2021189351'
+  kind_code: A
+  raw_number: JP2021189351A
+  certainty: PROBABLE
+- key: patent:JP2021189377
+  country: JP
+  number: '2021189377'
+  kind_code: A
+  raw_number: JP2021189377A
+  certainty: PROBABLE
+- key: patent:JP2022-092388
+  country: JP
+  number: 2022-092388
+  raw_number: jp2022-092388_example01p
+  certainty: PROBABLE
+- key: patent:JP2022-100641
+  country: JP
+  number: 2022-100641
+  raw_number: jp2022-100641_example01p
+  certainty: PROBABLE
+- key: patent:JP2023-063766
+  country: JP
+  number: 2023-063766
+  raw_number: jp2023-063766_example01p
+  certainty: PROBABLE
+- key: patent:JP2024098672
+  country: JP
+  number: '2024098672'
+  kind_code: A
+  raw_number: JP2024098672A
+  certainty: PROBABLE
+- key: patent:JP2025-052870
+  country: JP
+  number: 2025-052870
+  raw_number: jp2025-052870_example01p
+  certainty: PROBABLE
+- key: patent:JP2025-058577
+  country: JP
+  number: 2025-058577
+  raw_number: jp2025-058577_example01p
+  certainty: PROBABLE
+- key: patent:JP2026-120386
+  country: JP
+  number: 2026-120386
+  raw_number: jp2026-120386_example01p
+  certainty: PROBABLE
+- key: patent:JP2026-121744
+  country: JP
+  number: 2026-121744
+  raw_number: jp2026-121744_example03p
+  certainty: PROBABLE
+- key: patent:JPH10206733A
+  country: JP
+  number: H10206733A
+  raw_number: JPH10206733A
+  certainty: PROBABLE
+- key: patent:US10690896
+  country: US
+  number: '10690896'
+  kind_code: B2
+  raw_number:
+  - US010690896
+  - US10690896B2
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Kosuke MACHIDA
+  - Takeshi Suzuki
+  - Takeru Uehara
+  certainty: PROBABLE
+- key: patent:US11221469
+  country: US
+  number: '11221469'
+  kind_code: B2
+  raw_number: US11221469B2
+  certainty: PROBABLE
+- key: patent:US1975678
+  country: US
+  number: '1975678'
+  kind_code: A
+  raw_number: US1975678A
+  certainty: PROBABLE
+- key: patent:US1998704
+  country: US
+  number: '1998704'
+  kind_code: A
+  raw_number: US1998704A
+  certainty: PROBABLE
+- key: patent:US20010030812
+  country: US
+  number: '20010030812'
+  raw_number: US20010030812
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Akiko Furuta
+  certainty: PROBABLE
+- key: patent:US20010040736
+  country: US
+  number: '20010040736'
+  raw_number: US20010040736
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Atsushi Shibayama
+  certainty: PROBABLE
+- key: patent:US20040218274
+  country: US
+  number: '20040218274'
+  raw_number: US20040218274
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Misako Aoki
+  certainty: PROBABLE
+- key: patent:US20050013015
+  country: US
+  number: '20050013015'
+  raw_number: US20050013015
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Takayuki Sensui
+  certainty: PROBABLE
+- key: patent:US20050068636
+  country: US
+  number: '20050068636'
+  raw_number: US20050068636
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Satoshi Hayakawa
+  certainty: PROBABLE
+- key: patent:US20050157403
+  country: US
+  number: '20050157403'
+  kind_code: A1
+  raw_number:
+  - US20050157403
+  - US20050157403A1
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Susumu Sato
+  certainty: PROBABLE
+- key: patent:US20050219708
+  country: US
+  number: '20050219708'
+  raw_number: US20050219708
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Atsushi Shibayama
+  - Keiko Mizuguchi
+  certainty: PROBABLE
+- key: patent:US20060007559
+  country: US
+  number: '20060007559'
+  raw_number: US20060007559
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Haruo Sato
+  certainty: PROBABLE
+- key: patent:US20060245079
+  country: US
+  number: '20060245079'
+  raw_number: US20060245079
+  assignee:
+  - Individual
+  inventor:
+  - Hiroshi Yamamoto
+  - Keiko Mizuguchi
+  certainty: PROBABLE
+- key: patent:US20070070521
+  country: US
+  number: '20070070521'
+  raw_number: US20070070521
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Satoshi Hayakawa
+  certainty: PROBABLE
+- key: patent:US20070183042
+  country: US
+  number: '20070183042'
+  raw_number: US20070183042
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Keiko Mizuguchi
+  certainty: PROBABLE
+- key: patent:US20080019018
+  country: US
+  number: '20080019018'
+  raw_number: US20080019018
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Tomoki Ito
+  certainty: PROBABLE
+- key: patent:US20080158694
+  country: US
+  number: '20080158694'
+  raw_number: US20080158694
+  assignee:
+  - Fujinon Corp
+  inventor:
+  - Kazunori Ohno
+  certainty: PROBABLE
+- key: patent:US20090034100
+  country: US
+  number: '20090034100'
+  raw_number: US20090034100
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Satoru Shibata
+  - Satoshi Hayakawa
+  certainty: PROBABLE
+- key: patent:US20090190220
+  country: US
+  number: '20090190220'
+  kind_code: A1
+  raw_number: US20090190220A1
+  certainty: PROBABLE
+- key: patent:US20090190239
+  country: US
+  number: '20090190239'
+  raw_number: US20090190239
+  assignee:
+  - Fujinon Corp
+  inventor:
+  - Takashi Suzuki
+  certainty: PROBABLE
+- key: patent:US20100220400
+  country: US
+  number: '20100220400'
+  kind_code: A1
+  raw_number:
+  - US20100220400
+  - US20100220400A1
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Hiroshi Yamamoto
+  - Satoshi Miwa
+  - Takeshi Suzuki
+  - Haruo Sato
+  certainty: PROBABLE
+- key: patent:US20100238560
+  country: US
+  number: '20100238560'
+  kind_code: A1
+  raw_number:
+  - US20100238560
+  - US20100238560A1
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Makoto Fujimoto
+  certainty: PROBABLE
+- key: patent:US20110102905
+  country: US
+  number: '20110102905'
+  raw_number: US20110102905
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Hiroki Harada
+  certainty: PROBABLE
+- key: patent:US20110176215
+  country: US
+  number: '20110176215'
+  raw_number: US20110176215
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Motohisa Mouri
+  - Issei Tanaka
+  certainty: PROBABLE
+- key: patent:US20120019926
+  country: US
+  number: '20120019926'
+  kind_code: A1
+  raw_number: US20120019926A1
+  certainty: PROBABLE
+- key: patent:US20150153549
+  country: US
+  number: '20150153549'
+  raw_number: US20150153549
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Mami Muratani
+  certainty: PROBABLE
+- key: patent:US20150185495
+  country: US
+  number: '20150185495'
+  raw_number: US20150185495
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Takeru Uehara
+  - Takeshi Suzuki
+  certainty: PROBABLE
+- key: patent:US20160070086
+  country: US
+  number: '20160070086'
+  raw_number: US20160070086
+  assignee:
+  - Leica Camera AG
+  inventor:
+  - Alexander Martin
+  certainty: PROBABLE
+- key: patent:US20160266350
+  country: US
+  number: '20160266350'
+  raw_number: US20160266350
+  assignee:
+  - Panasonic Intellectual Property Management Co Ltd
+  inventor:
+  - Tomoko Iiyama
+  - Masafumi Sueyoshi
+  certainty: PROBABLE
+- key: patent:US20170315337
+  country: US
+  number: '20170315337'
+  kind_code: A1
+  raw_number:
+  - US20170315337
+  - US20170315337A1
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Satoshi Yamaguchi
+  - Issei Tanaka
+  certainty: PROBABLE
+- key: patent:US20180031811
+  country: US
+  number: '20180031811'
+  kind_code: A1
+  raw_number:
+  - US20180031811
+  - US20180031811A1
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Satoshi Miwa
+  - Masashi Yamashita
+  certainty: PROBABLE
+- key: patent:US20180136444
+  country: US
+  number: '20180136444'
+  kind_code: A1
+  raw_number: US20180136444A1
+  certainty: PROBABLE
+- key: patent:US20180196240
+  country: US
+  number: '20180196240'
+  raw_number: US20180196240
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Makoto Fujimoto
+  - Takeshi Umeda
+  certainty: PROBABLE
+- key: patent:US20180252903
+  country: US
+  number: '20180252903'
+  raw_number: US20180252903
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Satoshi Yamaguchi
+  certainty: PROBABLE
+- key: patent:US20190353880
+  country: US
+  number: '20190353880'
+  raw_number: US20190353880
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Kosuke MACHIDA
+  certainty: PROBABLE
+- key: patent:US20200049962
+  country: US
+  number: '20200049962'
+  raw_number: US20200049962
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Tomoki Ito
+  certainty: PROBABLE
+- key: patent:US20200142168
+  country: US
+  number: '20200142168'
+  raw_number: US20200142168
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Hiroki Harada
+  certainty: PROBABLE
+- key: patent:US20200341238
+  country: US
+  number: '20200341238'
+  raw_number: US20200341238
+  assignee:
+  - Panasonic Intellectual Property Management Co Ltd
+  inventor:
+  - Hideki Kai
+  certainty: PROBABLE
+- key: patent:US20200348497
+  country: US
+  number: '20200348497'
+  raw_number: US20200348497
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Akihiko Obama
+  - Masashi Yamashita
+  certainty: PROBABLE
+- key: patent:US20210026133
+  country: US
+  number: '20210026133'
+  raw_number: US20210026133
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Masashi Yamashita
+  - Tomoki Ito
+  - Hiroshi YABUMOTO
+  - Hiroshi Yamamoto
+  certainty: PROBABLE
+- key: patent:US20210103133
+  country: US
+  number: '20210103133'
+  raw_number: US20210103133
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Akihiko Obama
+  - Norikazu Yokoi
+  - Issei Tanaka
+  certainty: PROBABLE
+- key: patent:US20210208373
+  country: US
+  number: '20210208373'
+  kind_code: A1
+  raw_number: US20210208373A1
+  certainty: PROBABLE
+- key: patent:US20220066176
+  country: US
+  number: '20220066176'
+  raw_number: US20220066176
+  assignee:
+  - Leica Camera AG
+  inventor:
+  - Stefan Roth
+  - Kathrin Keller
+  certainty: PROBABLE
+- key: patent:US20240241349
+  country: US
+  number: '20240241349'
+  raw_number: US20240241349
+  assignee:
+  - Panasonic Intellectual Property Management Co Ltd
+  inventor:
+  - Takehiro Nishioka
+  - Yoshiaki Kurioka
+  certainty: PROBABLE
+- key: patent:US2031792
+  country: US
+  number: '2031792'
+  kind_code: A
+  raw_number: US2031792A
+  certainty: PROBABLE
+- key: patent:US2171640
+  country: US
+  number: '2171640'
+  kind_code: A
+  raw_number: US2171640A
+  certainty: PROBABLE
+- key: patent:US2622478
+  country: US
+  number: '2622478'
+  kind_code: A
+  raw_number: US2622478A
+  certainty: PROBABLE
+- key: patent:US2627204
+  country: US
+  number: '2627204'
+  raw_number: US002627204
+  assignee:
+  - Voigtlander AG
+  inventor:
+  - Tronnier Albrecht Wilhelm
+  certainty: PROBABLE
+- key: patent:US2645155
+  country: US
+  number: '2645155'
+  kind_code: A
+  raw_number: US2645155A
+  certainty: PROBABLE
+- key: patent:US2645156
+  country: US
+  number: '2645156'
+  kind_code: A
+  raw_number: US2645156A
+  certainty: PROBABLE
+- key: patent:US2745315
+  country: US
+  number: '2745315'
+  raw_number: US002745315
+  assignee:
+  - Agfa Camera Werk AG
+  inventor:
+  - Brendel Theodor
+  certainty: PROBABLE
+- key: patent:US2784646
+  country: US
+  number: '2784646'
+  kind_code: A
+  raw_number: US2784646A
+  certainty: PROBABLE
+- key: patent:US2819651
+  country: US
+  number: '2819651'
+  raw_number: US002819651
+  assignee:
+  - AGFA CAMERA WERK AG FA
+  inventor:
+  - Baur Carl
+  - Otzen Christian
+  certainty: PROBABLE
+- key: patent:US2828671
+  country: US
+  number: '2828671'
+  kind_code: A
+  raw_number:
+  - US002828671
+  - US2828671A
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Murakami Saburo
+  certainty: PROBABLE
+- key: patent:US2896506
+  country: US
+  number: '2896506'
+  kind_code: A
+  raw_number:
+  - US002896506
+  - US2896506A
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Azuma Hideo
+  certainty: PROBABLE
+- key: patent:US2913957
+  country: US
+  number: '2913957'
+  kind_code: A
+  raw_number: US2913957A
+  certainty: PROBABLE
+- key: patent:US2927506
+  country: US
+  number: '2927506'
+  raw_number: US002927506
+  assignee:
+  - Voigtlander AG
+  inventor:
+  - Determann Fritz
+  certainty: PROBABLE
+- key: patent:US2995980
+  country: US
+  number: '2995980'
+  raw_number: US002995980
+  assignee:
+  - Ernst Leitz Wetzlar GmbH
+  inventor:
+  - Zimmermann Otto
+  - Knetsch Georg
+  certainty: PROBABLE
+- key: patent:US3076383
+  country: US
+  number: '3076383'
+  raw_number: US003076383
+  assignee:
+  - Ernst Leitz Wetzlar GmbH
+  inventor:
+  - Mandler Walter
+  - Wagner Erich
+  certainty: PROBABLE
+- key: patent:US3108152
+  country: US
+  number: '3108152'
+  raw_number: US003108152
+  assignee:
+  - Ernst Leitz Wetzlar GmbH
+  inventor:
+  - Hermanni Eugen
+  certainty: PROBABLE
+- key: patent:US3143590
+  country: US
+  number: '3143590'
+  kind_code: A
+  raw_number: US3143590A
+  certainty: PROBABLE
+- key: patent:US3291553
+  country: US
+  number: '3291553'
+  raw_number: US003291553
+  assignee:
+  - Ernst Leitz Wetzlar GmbH
+  inventor:
+  - Mandler Walter
+  certainty: PROBABLE
+- key: patent:US3410632
+  country: US
+  number: '3410632'
+  raw_number: US003410632
+  assignee:
+  - Jos Schneider Optische Werke GmbH
+  inventor:
+  - Woltche Walter
+  certainty: PROBABLE
+- key: patent:US3507556
+  country: US
+  number: '3507556'
+  raw_number: US003507556
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Yoshiyuki Shimizu
+  certainty: PROBABLE
+- key: patent:US3507558
+  country: US
+  number: '3507558'
+  kind_code: A
+  raw_number:
+  - US003507558
+  - US3507558A
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Yoshiyuki Shimizu
+  certainty: PROBABLE
+- key: patent:US3507559
+  country: US
+  number: '3507559'
+  kind_code: A
+  raw_number: US3507559A
+  certainty: PROBABLE
+- key: patent:US3512874
+  country: US
+  number: '3512874'
+  raw_number: US003512874
+  assignee:
+  - Jos Schneider Optische Werke GmbH
+  inventor:
+  - Walter Woltche
+  certainty: PROBABLE
+- key: patent:US3524697
+  country: US
+  number: '3524697'
+  raw_number: US003524697
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Masaki Isshiki
+  - Keiji Matsuki
+  certainty: PROBABLE
+- key: patent:US3536379
+  country: US
+  number: '3536379'
+  raw_number: US003536379
+  assignee:
+  - Ernst Leitz Wetzlar GmbH
+  inventor:
+  - Georg Knetsch
+  certainty: PROBABLE
+- key: patent:US3549241
+  country: US
+  number: '3549241'
+  kind_code: A
+  raw_number:
+  - US003549241
+  - US3549241A
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Ikuo Mori
+  certainty: PROBABLE
+- key: patent:US3552833
+  country: US
+  number: '3552833'
+  raw_number: US003552833
+  assignee:
+  - Ernst Leitz Wetzlar GmbH
+  inventor:
+  - Heinz Marquardt
+  certainty: PROBABLE
+- key: patent:US3560079
+  country: US
+  number: '3560079'
+  kind_code: A
+  raw_number:
+  - US003560079
+  - US3560079A
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Zenji Wakimoto
+  - Yoshiyuki Simizu
+  certainty: PROBABLE
+- key: patent:US3572901
+  country: US
+  number: '3572901'
+  kind_code: A
+  raw_number: US3572901A
+  certainty: PROBABLE
+- key: patent:US3576360
+  country: US
+  number: '3576360'
+  kind_code: A
+  raw_number:
+  - US003576360
+  - US3576360A
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Yoshiyuki Shimizu
+  certainty: PROBABLE
+- key: patent:US3591257
+  country: US
+  number: '3591257'
+  raw_number: US003591257
+  assignee:
+  - Ernst Leitz Wetzlar GmbH
+  inventor:
+  - Walter Mandler
+  - Garry Edwards
+  - Erich Wagner
+  certainty: PROBABLE
+- key: patent:US3615125
+  country: US
+  number: '3615125'
+  kind_code: A
+  raw_number:
+  - US003615125
+  - US3615125A
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Takashi Higuchi
+  - Soichi Nakamura
+  certainty: PROBABLE
+- key: patent:US3622227
+  country: US
+  number: '3622227'
+  kind_code: A
+  raw_number:
+  - US003622227
+  - US3622227A
+  assignee:
+  - Individual
+  inventor:
+  - Yoshiyuki Shimizu
+  certainty: PROBABLE
+- key: patent:US3632190
+  country: US
+  number: '3632190'
+  raw_number: US003632190
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Yoshiyuki Shimizu
+  certainty: PROBABLE
+- key: patent:US3635546
+  country: US
+  number: '3635546'
+  kind_code: A
+  raw_number: US3635546A
+  certainty: PROBABLE
+- key: patent:US3649104
+  country: US
+  number: '3649104'
+  raw_number: US003649104
+  assignee:
+  - Ernst Leitz Wetzlar GmbH
+  inventor:
+  - Garry Edwards
+  - Walter Mandler
+  - Erich Wagner
+  certainty: PROBABLE
+- key: patent:US3663095
+  country: US
+  number: '3663095'
+  raw_number: US003663095
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Ikuo Mori
+  certainty: PROBABLE
+- key: patent:US3728011
+  country: US
+  number: '3728011'
+  kind_code: A
+  raw_number: US3728011A
+  certainty: PROBABLE
+- key: patent:US3731989
+  country: US
+  number: '3731989'
+  kind_code: A
+  raw_number: US3731989A
+  certainty: PROBABLE
+- key: patent:US3734600
+  country: US
+  number: '3734600'
+  kind_code: A
+  raw_number: US3734600A
+  certainty: PROBABLE
+- key: patent:US3736049
+  country: US
+  number: '3736049'
+  kind_code: A
+  raw_number:
+  - US003736049
+  - US3736049A
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Y Shimizu
+  certainty: PROBABLE
+- key: patent:US3737214
+  country: US
+  number: '3737214'
+  kind_code: A
+  raw_number:
+  - US003737214
+  - US3737214A
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Y Shimizu
+  certainty: PROBABLE
+- key: patent:US3738736
+  country: US
+  number: '3738736'
+  kind_code: A
+  raw_number: US3738736A
+  certainty: PROBABLE
+- key: patent:US3740120
+  country: US
+  number: '3740120'
+  raw_number: US003740120
+  assignee:
+  - Ernst Leitz Wetzlar GmbH
+  inventor:
+  - R Ruhl
+  certainty: PROBABLE
+- key: patent:US3743384
+  country: US
+  number: '3743384'
+  raw_number: US003743384
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - S Nakamura
+  certainty: PROBABLE
+- key: patent:US3771853
+  country: US
+  number: '3771853'
+  kind_code: A
+  raw_number:
+  - US003771853
+  - US3771853A
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - S Nakamura
+  certainty: PROBABLE
+- key: patent:US3774991
+  country: US
+  number: '3774991'
+  kind_code: A
+  raw_number:
+  - US003774991
+  - US3774991A
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Y Shimizu
+  certainty: PROBABLE
+- key: patent:US3874770
+  country: US
+  number: '3874770'
+  raw_number: US003874770
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Yoshiyuki Shimizu
+  certainty: PROBABLE
+- key: patent:US4057330
+  country: US
+  number: '4057330'
+  raw_number: US004057330
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Sei Matui
+  certainty: PROBABLE
+- key: patent:US4062630
+  country: US
+  number: '4062630'
+  kind_code: A
+  raw_number:
+  - US004062630
+  - US4062630A
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Sei Matsui
+  certainty: PROBABLE
+- key: patent:US4099850
+  country: US
+  number: '4099850'
+  kind_code: A
+  raw_number:
+  - US004099850
+  - US4099850A
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Sei Matsui
+  certainty: PROBABLE
+- key: patent:US4113357
+  country: US
+  number: '4113357'
+  kind_code: A
+  raw_number: US4113357A
+  certainty: PROBABLE
+- key: patent:US4123144
+  country: US
+  number: '4123144'
+  raw_number: US004123144
+  assignee:
+  - Ernst Leitz Wetzlar GmbH
+  inventor:
+  - Walter Mandler
+  - Garry Edwards
+  - Erich Wagner
+  certainty: PROBABLE
+- key: patent:US4154508
+  country: US
+  number: '4154508'
+  raw_number: US004154508
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Soichi Nakamura
+  certainty: PROBABLE
+- key: patent:US4163603
+  country: US
+  number: '4163603'
+  raw_number: US004163603
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Teruyoshi Tsunashima
+  certainty: PROBABLE
+- key: patent:US4176913
+  country: US
+  number: '4176913'
+  raw_number: US004176913
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Soichi Nakamura
+  - Kiyoshi Hayashi
+  certainty: PROBABLE
+- key: patent:US4176915
+  country: US
+  number: '4176915'
+  raw_number: US004176915
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Ikuo Mori
+  certainty: PROBABLE
+- key: patent:US4189212
+  country: US
+  number: '4189212'
+  kind_code: A
+  raw_number:
+  - US004189212
+  - US4189212A
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Norio Mizutani
+  - Soichi Nakamura
+  certainty: PROBABLE
+- key: patent:US4189213
+  country: US
+  number: '4189213'
+  kind_code: A
+  raw_number: US4189213A
+  certainty: PROBABLE
+- key: patent:US4203653
+  country: US
+  number: '4203653'
+  raw_number: US004203653
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Ikuo Mori
+  certainty: PROBABLE
+- key: patent:US4206971
+  country: US
+  number: '4206971'
+  raw_number: US004206971
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Yoshinari Hamanishi
+  - Soichi Nakamura
+  certainty: PROBABLE
+- key: patent:US4223981
+  country: US
+  number: '4223981'
+  kind_code: A
+  raw_number:
+  - US004223981
+  - US4223981A
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Norio Mizutani
+  - Yoshinari Hamanishi
+  certainty: PROBABLE
+- key: patent:US4234242
+  country: US
+  number: '4234242'
+  kind_code: A
+  raw_number: US4234242A
+  certainty: PROBABLE
+- key: patent:US4260223
+  country: US
+  number: '4260223'
+  kind_code: A
+  raw_number:
+  - US004260223
+  - US4260223A
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Yoshinari Hamanishi
+  certainty: PROBABLE
+- key: patent:US4266860
+  country: US
+  number: '4266860'
+  kind_code: A
+  raw_number:
+  - US004266860
+  - US4266860A
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Kiyoshi Hayashi
+  certainty: PROBABLE
+- key: patent:US4303314
+  country: US
+  number: '4303314'
+  kind_code: A
+  raw_number:
+  - US004303314
+  - US4303314A
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Sei Matsui
+  certainty: PROBABLE
+- key: patent:US4311367
+  country: US
+  number: '4311367'
+  kind_code: A
+  raw_number: US4311367A
+  certainty: PROBABLE
+- key: patent:US4338001
+  country: US
+  number: '4338001'
+  kind_code: A
+  raw_number:
+  - US004338001
+  - US4338001A
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Sei Matsui
+  certainty: PROBABLE
+- key: patent:US4380375
+  country: US
+  number: '4380375'
+  kind_code: A
+  raw_number: US4380375A
+  certainty: PROBABLE
+- key: patent:US4392724
+  country: US
+  number: '4392724'
+  kind_code: A
+  raw_number:
+  - US004392724
+  - US4392724A
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Yoshinari Hamanishi
+  certainty: PROBABLE
+- key: patent:US4396256
+  country: US
+  number: '4396256'
+  kind_code: A
+  raw_number:
+  - US004396256
+  - US4396256A
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Daijiro Fujie
+  certainty: PROBABLE
+- key: patent:US4398807
+  country: US
+  number: '4398807'
+  kind_code: A
+  raw_number: US4398807A
+  certainty: PROBABLE
+- key: patent:US4437734
+  country: US
+  number: '4437734'
+  raw_number: US004437734
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Yutaka Iizuka
+  certainty: PROBABLE
+- key: patent:US444714
+  country: US
+  number: '444714'
+  kind_code: A
+  raw_number: US444714A
+  certainty: PROBABLE
+- key: patent:US4448497
+  country: US
+  number: '4448497'
+  raw_number:
+  - US004448497
+  - US4448497
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Koichi Wakamiya
+  certainty: PROBABLE
+- key: patent:US4452513
+  country: US
+  number: '4452513'
+  kind_code: A
+  raw_number:
+  - US004452513
+  - US4452513A
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Yoshinari Hamanishi
+  certainty: PROBABLE
+- key: patent:US4457596
+  country: US
+  number: '4457596'
+  raw_number: US004457596
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Koichi Wakamiya
+  certainty: PROBABLE
+- key: patent:US4468097
+  country: US
+  number: '4468097'
+  kind_code: A
+  raw_number:
+  - US004468097
+  - US4468097A
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Yoshinari Hamanishi
+  certainty: PROBABLE
+- key: patent:US4497547
+  country: US
+  number: '4497547'
+  kind_code: A
+  raw_number: US4497547A
+  certainty: PROBABLE
+- key: patent:US4514051
+  country: US
+  number: '4514051'
+  raw_number: US004514051
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Yoshinari Hamanishi
+  certainty: PROBABLE
+- key: patent:US4621909
+  country: US
+  number: '4621909'
+  raw_number: US004621909
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Yoshinari Hamanishi
+  certainty: PROBABLE
+- key: patent:US4666259
+  country: US
+  number: '4666259'
+  raw_number: US004666259
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Yutaka Iizuka
+  certainty: PROBABLE
+- key: patent:US4690517
+  country: US
+  number: '4690517'
+  kind_code: A
+  raw_number:
+  - US004690517
+  - US4690517A
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Daijiro Fujie
+  certainty: PROBABLE
+- key: patent:US4699475
+  country: US
+  number: '4699475'
+  kind_code: A
+  raw_number: US4699475A
+  certainty: PROBABLE
+- key: patent:US4705364
+  country: US
+  number: '4705364'
+  kind_code: A
+  raw_number: US4705364A
+  certainty: PROBABLE
+- key: patent:US4732459
+  country: US
+  number: '4732459'
+  raw_number: US004732459
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Kiyoshi Hayashi
+  certainty: PROBABLE
+- key: patent:US4770509
+  country: US
+  number: '4770509'
+  raw_number: US004770509
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Kiyoshi Hayashi
+  - Yutaka Iizuka
+  certainty: PROBABLE
+- key: patent:US4770511
+  country: US
+  number: '4770511'
+  kind_code: A
+  raw_number:
+  - US004770511
+  - US4770511A
+  assignee:
+  - Nippon Kogaku KK
+  inventor:
+  - Yasuo Yonezawa
+  - Yasuhiro Aono
+  - Tomowaki Takahashi
+  certainty: PROBABLE
+- key: patent:US4806000
+  country: US
+  number: '4806000'
+  raw_number: US004806000
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Yoshiharu Shiokama
+  - Naoto Ohta
+  - Hiroshi Okano
+  - Kiyotaka Inadome
+  certainty: PROBABLE
+- key: patent:US4908639
+  country: US
+  number: '4908639'
+  kind_code: A
+  raw_number: US4908639A
+  certainty: PROBABLE
+- key: patent:US4986643
+  country: US
+  number: '4986643'
+  kind_code: A
+  raw_number: US4986643A
+  certainty: PROBABLE
+- key: patent:US5161060
+  country: US
+  number: '5161060'
+  raw_number: US005161060
+  assignee:
+  - Leica Camera AG
+  inventor:
+  - Walter Watz
+  certainty: PROBABLE
+- key: patent:US5243468
+  country: US
+  number: '5243468'
+  raw_number: US005243468
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Motoyuki Ohtake
+  certainty: PROBABLE
+- key: patent:US5253112
+  country: US
+  number: '5253112'
+  raw_number: US005253112
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Kenzaburo Suzuki
+  - Yoshinari Hamanishi
+  certainty: PROBABLE
+- key: patent:US5257137
+  country: US
+  number: '5257137'
+  kind_code: A
+  raw_number:
+  - US005257137
+  - US5257137A
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Fumio Suzuki
+  - Yoshinari Hamanishi
+  certainty: PROBABLE
+- key: patent:US5276553
+  country: US
+  number: '5276553'
+  kind_code: A
+  raw_number: US5276553A
+  certainty: PROBABLE
+- key: patent:US528155
+  country: US
+  number: '528155'
+  kind_code: A
+  raw_number: US528155A
+  certainty: PROBABLE
+- key: patent:US5315441
+  country: US
+  number: '5315441'
+  raw_number:
+  - US005315441
+  - US5315441
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Kenji Hori
+  - Wataru Tatsuno
+  certainty: PROBABLE
+- key: patent:US5323270
+  country: US
+  number: '5323270'
+  kind_code: A
+  raw_number: US5323270A
+  certainty: PROBABLE
+- key: patent:US5388006
+  country: US
+  number: '5388006'
+  raw_number: US005388006
+  assignee:
+  - Leica Camera AG
+  inventor:
+  - Lothar Koelsch
+  certainty: PROBABLE
+- key: patent:US5402268
+  country: US
+  number: '5402268'
+  kind_code: A
+  raw_number: US5402268A
+  certainty: PROBABLE
+- key: patent:US5434713
+  country: US
+  number: '5434713'
+  raw_number: US005434713
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Haruo Sato
+  certainty: PROBABLE
+- key: patent:US5438455
+  country: US
+  number: '5438455'
+  kind_code: A
+  raw_number:
+  - US005438455
+  - US5438455A
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Masahiro Nakatsuji
+  - Susumu Sato
+  certainty: PROBABLE
+- key: patent:US5442486
+  country: US
+  number: '5442486'
+  kind_code: A
+  raw_number: US5442486A
+  certainty: PROBABLE
+- key: patent:US5485314
+  country: US
+  number: '5485314'
+  kind_code: A
+  raw_number: US5485314A
+  certainty: PROBABLE
+- key: patent:US5490012
+  country: US
+  number: '5490012'
+  raw_number: US005490012
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Koichi Ohshita
+  certainty: PROBABLE
+- key: patent:US5528428
+  country: US
+  number: '5528428'
+  raw_number: US005528428
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Motoyuki Ohtake
+  - Motohisa Mori
+  certainty: PROBABLE
+- key: patent:US5557473
+  country: US
+  number: '5557473'
+  kind_code: A
+  raw_number:
+  - US005557473
+  - US5557473A
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Yoshikazu Sugiyama
+  - Haruo Sato
+  certainty: PROBABLE
+- key: patent:US5579169
+  country: US
+  number: '5579169'
+  kind_code: A
+  raw_number:
+  - US005579169
+  - US5579169A
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Motohisa Mouri
+  certainty: PROBABLE
+- key: patent:US5640277
+  country: US
+  number: '5640277'
+  raw_number:
+  - US005640277
+  - US5640277
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Koichi Ohshita
+  certainty: PROBABLE
+- key: patent:US5666230
+  country: US
+  number: '5666230'
+  raw_number: US005666230
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Wataru Tatsuno
+  certainty: PROBABLE
+- key: patent:US568052
+  country: US
+  number: '568052'
+  kind_code: A
+  raw_number: US568052A
+  certainty: PROBABLE
+- key: patent:US5717527
+  country: US
+  number: '5717527'
+  kind_code: A
+  raw_number:
+  - US005717527
+  - US5717527A
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Atsushi Shibayama
+  certainty: PROBABLE
+- key: patent:US5734508
+  country: US
+  number: '5734508'
+  raw_number:
+  - US005734508
+  - US5734508
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Haruo Sato
+  certainty: PROBABLE
+- key: patent:US5745306
+  country: US
+  number: '5745306'
+  kind_code: A
+  raw_number: US5745306A
+  certainty: PROBABLE
+- key: patent:US5751485
+  country: US
+  number: '5751485'
+  raw_number: US005751485
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Kenzaburo Suzuki
+  certainty: PROBABLE
+- key: patent:US5917663
+  country: US
+  number: '5917663'
+  raw_number: US005917663
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Kenzaburo Suzuki
+  certainty: PROBABLE
+- key: patent:US6141156
+  country: US
+  number: '6141156'
+  kind_code: A
+  raw_number:
+  - US006141156
+  - US6141156A
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Masayuki Aoki
+  certainty: PROBABLE
+- key: patent:US6239919
+  country: US
+  number: '6239919'
+  kind_code: B1
+  raw_number:
+  - US006239919
+  - US6239919B1
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Susumu Sato
+  certainty: PROBABLE
+- key: patent:US6320698
+  country: US
+  number: '6320698'
+  kind_code: B1
+  raw_number:
+  - US006320698
+  - US6320698B1
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Kenzaburo Suzuki
+  certainty: PROBABLE
+- key: patent:US6621643
+  country: US
+  number: '6621643'
+  kind_code: B2
+  raw_number: US6621643B2
+  certainty: PROBABLE
+- key: patent:US6693750
+  country: US
+  number: '6693750'
+  kind_code: B2
+  raw_number:
+  - US006693750
+  - US6693750B2
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Susumu Sato
+  certainty: PROBABLE
+- key: patent:US6940655
+  country: US
+  number: '6940655'
+  kind_code: B2
+  raw_number:
+  - US006940655
+  - US6940655B2
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Haruo Sato
+  certainty: PROBABLE
+- key: patent:US706650
+  country: US
+  number: '706650'
+  kind_code: A
+  raw_number: US706650A
+  certainty: PROBABLE
+- key: patent:US7161746
+  country: US
+  number: '7161746'
+  kind_code: B2
+  raw_number:
+  - US007161746
+  - US7161746B2
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Keiko Mizuguchi
+  certainty: PROBABLE
+- key: patent:US7218457
+  country: US
+  number: '7218457'
+  raw_number:
+  - US007218457
+  - US7218457
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Takayuki Sensui
+  certainty: PROBABLE
+- key: patent:US7359125
+  country: US
+  number: '7359125'
+  kind_code: B2
+  raw_number:
+  - US007359125
+  - US7359125B2
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Yoko Kimura
+  - Haruo Sato
+  certainty: PROBABLE
+- key: patent:US7411745
+  country: US
+  number: '7411745'
+  raw_number: US7411745
+  certainty: PROBABLE
+- key: patent:US7508592
+  country: US
+  number: '7508592'
+  kind_code: B2
+  raw_number:
+  - US007508592
+  - US7508592B2
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Hiroki Harada
+  certainty: PROBABLE
+- key: patent:US765006
+  country: US
+  number: '765006'
+  kind_code: A
+  raw_number: US765006A
+  certainty: PROBABLE
+- key: patent:US7656591
+  country: US
+  number: '7656591'
+  kind_code: B2
+  raw_number:
+  - US007656591
+  - US7656591B2
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Hiroshi Yamamoto
+  certainty: PROBABLE
+- key: patent:US7663816
+  country: US
+  number: '7663816'
+  raw_number: US7663816
+  certainty: PROBABLE
+- key: patent:US7898744
+  country: US
+  number: '7898744'
+  raw_number: US007898744
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Mitsuaki Wada
+  certainty: PROBABLE
+- key: patent:US8169718
+  country: US
+  number: '8169718'
+  kind_code: B2
+  raw_number:
+  - US008169718
+  - US8169718B2
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Dayong Li
+  - Hiroshi Yamamoto
+  - Hiroki Harada
+  certainty: PROBABLE
+- key: patent:US8416506
+  country: US
+  number: '8416506'
+  kind_code: B2
+  raw_number:
+  - US008416506
+  - US8416506B2
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Tomoki Ito
+  certainty: PROBABLE
+- key: patent:US8416512
+  country: US
+  number: '8416512'
+  raw_number:
+  - US008416512
+  - US8416512
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Hiroki Harada
+  - Yasushi Yamamoto
+  certainty: PROBABLE
+- key: patent:US8508864
+  country: US
+  number: '8508864'
+  raw_number: US008508864
+  assignee:
+  - ACM Projektentwicklung GmbH
+  inventor:
+  - Iain A. Neil
+  certainty: PROBABLE
+- key: patent:US8767319
+  country: US
+  number: '8767319'
+  kind_code: B2
+  raw_number:
+  - US008767319
+  - US8767319B2
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Yoshihito Souma
+  - Satoru Shibata
+  certainty: PROBABLE
+- key: patent:US8879901
+  country: US
+  number: '8879901'
+  raw_number: US008879901
+  assignee:
+  - Caldwell Photographic Inc
+  inventor:
+  - J. Brian Caldwell
+  - Wilfried Bittner
+  certainty: PROBABLE
+- key: patent:US8896941
+  country: US
+  number: '8896941'
+  kind_code: B2
+  raw_number: US8896941B2
+  certainty: PROBABLE
+- key: patent:US9256059
+  country: US
+  number: '9256059'
+  kind_code: B2
+  raw_number:
+  - US009256059
+  - US9256059B2
+  assignee:
+  - Nikon Corp
+  inventor:
+  - Kana Inoue
+  - Mamoru Terada
+  - Haruo Sato
+  certainty: PROBABLE
+- key: patent:WO2014061226
+  country: WO
+  number: '2014061226'
+  kind_code: A1
+  raw_number: WO2014061226A1
+  certainty: PROBABLE
+- key: patent:WO2015141574
+  country: WO
+  number: '2015141574'
+  kind_code: A1
+  raw_number: WO2015141574A1
+  certainty: PROBABLE
+- key: patent:WO2018092297
+  country: WO
+  number: '2018092297'
+  kind_code: A1
+  raw_number: WO2018092297A1
+  certainty: PROBABLE
+- key: patent:WO2019049372
+  country: WO
+  number: '2019049372'
+  kind_code: A1
+  raw_number: WO2019049372A1
+  certainty: PROBABLE
+- key: patent:WO2019097669
+  country: WO
+  number: '2019097669'
+  kind_code: A1
+  raw_number: WO2019097669A1
+  certainty: PROBABLE
+- key: patent:WO2019116563
+  country: WO
+  number: '2019116563'
+  kind_code: A1
+  raw_number: WO2019116563A1
+  certainty: PROBABLE
+- key: patent:WO2019131993
+  country: WO
+  number: '2019131993'
+  kind_code: A1
+  raw_number: WO2019131993A1
+  certainty: PROBABLE
+- key: patent:WO2019220618
+  country: WO
+  number: '2019220618'
+  kind_code: A1
+  raw_number: WO2019220618A1
+  certainty: PROBABLE
+- key: patent:WO2019229849
+  country: WO
+  number: '2019229849'
+  kind_code: A1
+  raw_number: WO2019229849A1
+  certainty: PROBABLE
+- key: patent:WO2020012638
+  country: WO
+  number: '2020012638'
+  kind_code: A1
+  raw_number: WO2020012638A1
+  certainty: PROBABLE
+- key: patent:WO2020105104
+  country: WO
+  number: '2020105104'
+  kind_code: A1
+  raw_number: WO2020105104A1
+  certainty: PROBABLE
+- key: patent:WO2020136749
+  country: WO
+  number: '2020136749'
+  kind_code: A1
+  raw_number: WO2020136749A1
+  certainty: PROBABLE
+- key: patent:WO2020170590
+  country: WO
+  number: '2020170590'
+  kind_code: A1
+  raw_number: WO2020170590A1
+  certainty: PROBABLE

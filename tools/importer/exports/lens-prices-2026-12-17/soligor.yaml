@@ -1,0 +1,14 @@
+soligor-soligor-1-2-100-mm-1978:
+  thelensdb:
+    date: '2026-12-06'
+    name: Auto Soligor [MC] 100mm F/2 (Spiratone Pluracoat Minitel)
+    url: https://thelensdb.com/lenses/auto-soligor-mc-100mm-f2
+    used_usd: $56
+    variant: false
+soligor-soligor-sm-1-8-8-500-mm-mirror-mc-1989:
+  thelensdb:
+    date: '2026-12-06'
+    name: MC Soligor S/M 500mm F/8.8 Mirror (Cambron, Sirius)
+    url: https://thelensdb.com/lenses/mc-soligor-s-m-500mm-f88-mirror-1989
+    used_usd: $31
+    variant: false

@@ -1,0 +1,14 @@
+avenon-avenon-28mm-f3.5-1981:
+  thelensdb:
+    date: '2026-12-06'
+    name: Avenon 28mm F/3.5 [MC] LSM
+    url: https://thelensdb.com/lenses/avenon-28mm-f35-mc-lsm-1981
+    used_usd: $290–$380
+    variant: false
+avenon-avenon-super-wide-21mm-f2.8-1994:
+  thelensdb:
+    date: '2026-12-06'
+    name: Avenon Super Wide 21mm F/2.8 LSM Millennium Edition
+    url: https://thelensdb.com/lenses/avenon-super-wide-21mm-f28-lsm-millennium-edition-sn-20xxx-2000
+    used_usd: $180–$440
+    variant: true

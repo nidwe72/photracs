@@ -1,0 +1,245 @@
+domiplan-50mm-f2.8-1962:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz Domiplan 50mm F/2.8 automatic (Pentaflex-Color, Orestor)
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-domiplan-50mm-f28-automatic-1961
+    used_usd: $39–$80
+    variant: false
+domiron-50mm-f2-1960:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz Domiron 50mm F/2
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-domiron-50mm-f2-1960
+    used_usd: $697–$1,007
+    variant: false
+helioplan-40mm-f4.5-1949:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz HELIOPLAN 40mm F/4.5 V Black
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-helioplan-40mm-f45-v-black
+    used_usd: $50–$345
+    variant: false
+lydith-30mm-f3.5-1964:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz Lydith 30mm F/3.5
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-lydith-30mm-f35-1963
+    used_usd: $40–$155
+    variant: true
+mog-lydith-30mm-f3.5-ii-2020:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz LYDITH 30mm F/3.5 II MILC
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-lydith-30mm-f35-ii-milc-2020
+    used_usd: $47–$200
+    variant: false
+mog-primoplan-58mm-f1.9-ii-2021:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz PRIMOPLAN 58mm F/1.9 II
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-primoplan-58mm-f19-ii-2021
+    used_usd: $149–$375
+    variant: false
+mog-primoplan-75mm-f1.9-ii-2020:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz PRIMOPLAN 75mm F/1.9 II MILC
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-primoplan-75mm-f19-ii-milc-2020
+    used_usd: $595–$999
+    variant: false
+mog-trioplan-100mm-f2.8-ii-2020:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz TRIOPLAN 100mm F/2.8 II MILC
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-trioplan-100mm-f28-ii-milc-2020
+    used_usd: $250–$700
+    variant: false
+mog-trioplan-50mm-f2.8-ii-2020:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz TRIOPLAN 50mm F/2.8 II
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-trioplan-50mm-f28-ii-2020
+    used_usd: $50
+    variant: false
+orestegon-29mm-f2.8-1970:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz Orestegon 29mm F/2.8
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-orestegon-29mm-f28-1966
+    used_usd: $22–$160
+    variant: false
+orestegor-200mm-f4-1963:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz Orestegor 200mm F/4
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-orestegor-200mm-f4-1963
+    used_usd: $33–$66
+    variant: true
+orestegor-300mm-f4-1968:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz Orestegor 300mm F/4
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-orestegor-300mm-f4-1967
+    used_usd: $128–$190
+    variant: true
+orestegor-500mm-f5.6-1965:
+  thelensdb:
+    date: '2026-12-06'
+    name: Pentacon 500mm F/5.6 [MC]
+    url: https://thelensdb.com/lenses/pentacon-500mm-f56-mc-1971
+    used_usd: $119–$381
+    variant: false
+oreston-50mm-f1.8-1970:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz Oreston 50mm F/1.8
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-oreston-50mm-f18-1965
+    used_usd: $45–$110
+    variant: false
+orestor-100mm-f2.8-1970:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz Orestor 100mm F/2.8
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-orestor-100mm-f28-1967
+    used_usd: $53–$250
+    variant: false
+orestor-135mm-f2.8-1969:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz Orestor 135mm F/2.8
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-orestor-135mm-f28-1966
+    used_usd: $87–$219
+    variant: false
+primagon-35mm-f4.5-1955:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz Primagon 35mm F/4.5 [V]
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-primagon-35mm-f45-v-1955
+    used_usd: $55–$103
+    variant: false
+primoplan-50mm-f1.9-contax-1935:
+  thelensdb:
+    date: '2026-12-06'
+    name: Meyer-Optik Görlitz Primoplan 50mm F/1.9 for Contax
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-primoplan-50mm-f19-for-contax-1935
+    used_usd: $400
+    variant: false
+primoplan-58mm-f1.9-1937:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz Primoplan 58mm F/1.9 V
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-primoplan-58mm-f19-v-1952
+    used_usd: $140–$375
+    variant: false
+primoplan-75mm-f1.9-1936:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz Primoplan 75mm F/1.9 V
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-primoplan-75mm-f19-v-1952
+    used_usd: $450–$1,350
+    variant: false
+primotar-135mm-f3.5-1953:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz Primotar 135mm F/3.5 [V]
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-primotar-135mm-f35-v-1955
+    used_usd: $53–$169
+    variant: false
+primotar-180mm-f3.5-1950:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz PRIMOTAR 180mm F/3.5
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-primotar-180mm-f35
+    used_usd: $50–$159
+    variant: false
+primotar-50mm-f2.8-1960:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz Primotar 50mm F/2.8
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-primotar-50mm-f28-1959
+    used_usd: $50–$199
+    variant: false
+primotar-80mm-f3.5-1952u:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz PRIMOTAR 80mm F/3.5 V
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-primotar-80mm-f35-v-1956
+    used_usd: $102–$375
+    variant: false
+primotar-e-50mm-f3.5-1956:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz Primotar E 50mm F/3.5 [V]
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-primotar-e-50mm-f35-v-1956
+    used_usd: $49–$110
+    variant: false
+primotar-f3.5-1936:
+  thelensdb:
+    date: '2026-12-06'
+    name: Meyer-Optik Gorlitz PRIMOTAR 85mm F/3.5 V
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-primotar-85mm-f35-v-2
+    used_usd: $125
+    variant: false
+tele-megor-150mm-f5.5-1936:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz Telemegor 150mm F/5.5 [V]
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-telemegor-150mm-f55-v
+    used_usd: $50–$215
+    variant: false
+tele-megor-180mm-f5.5-1933:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz Telemegor 180mm F/5.5 [V]
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-telemegor-180mm-f55-v-1952
+    used_usd: $28–$159
+    variant: false
+tele-megor-250mm-f5.5-1933:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz TELEMEGOR 250mm F/5.5 [V] Type 2
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-telemegor-250mm-f55-v-type-2-1953
+    used_usd: $35–$165
+    variant: false
+tele-megor-400mm-f5.5-1952:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz Telemegor 400mm F/5.5 [V] Type 2
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-telemegor-400mm-f55-v-type-2-1964
+    used_usd: $39–$150
+    variant: false
+telefogar-90mm-f3.5-1957:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz Telefogar 90mm F/3.5 V
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-telefogar-90mm-f35-v-1957
+    used_usd: $125
+    variant: false
+telemegor-300mm-f4.5-1956:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz Telemegor 300mm F/4.5 [V]
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-telemegor-300mm-f45-v-1955
+    used_usd: $120
+    variant: false
+trioplan-100mm-f2.8-1938:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz TRIOPLAN 100mm F/2.8 V Type 2
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-trioplan-100mm-f28-v-type-2
+    used_usd: $141–$475
+    variant: false
+trioplan-50mm-f2.9-1946u:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz TRIOPLAN 50mm F/2.9 [V] Type 2
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-trioplan-50mm-f29-v-type-2-1955
+    used_usd: $95–$750
+    variant: false
+trioplan-n-100mm-f2.8-1962:
+  thelensdb:
+    date: '2026-12-07'
+    name: Meyer-Optik Gorlitz Trioplan N 100mm F/2.8 [V]
+    url: https://thelensdb.com/lenses/meyer-optik-gorlitz-trioplan-n-100mm-f28-v-1960
+    used_usd: $197–$558
+    variant: false

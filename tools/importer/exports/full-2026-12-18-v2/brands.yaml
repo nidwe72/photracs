@@ -1,0 +1,474 @@
+export: brands.yaml
+format_version: 1
+generated: '2026-12-18'
+makers:
+- 7artisans
+- a-schacht
+- accura
+- adlenar
+- aetna-optics
+- agfa
+- agilux
+- albinar
+- aldis
+- angenieux
+- arax
+- arco
+- arsenal
+- artizlab
+- artra-lab
+- astragon
+- astrhori
+- astro-berlin
+- astronar
+- atlas-lens-co
+- auzoux
+- avenon
+- balbreck
+- bausch-lomb
+- beck
+- beijing-camera-factory
+- belomo
+- berner
+- beroflex
+- berthiot
+- bezu-hausser
+- bolco
+- boyer
+- braun
+- brightin-star
+- burr
+- c-friedrich
+- cambron
+- canon
+- carena
+- carl-zeiss-jena
+- carl-zeiss-oberkochen
+- cauchoix
+- celestron
+- century-precision-optics
+- chadwick
+- chevalier
+- chinon
+- cima-kogaku
+- clement-gilmer
+- coastal-optics
+- colas
+- color-dennor
+- computar
+- cooke
+- corfield
+- cosina
+- crown
+- dallmeyer
+- dancer
+- darlot
+- dda-optics
+- degen
+- derogy
+- dietzler
+- digital-king
+- dj-optical
+- dk-optic
+- dr-weth
+- druopta
+- duboscq
+- dulens
+- duplouich
+- elgeet
+- elionar
+- emil-busch
+- enna
+- ernemann
+- farrand
+- fed
+- feinmess-dresden
+- filotecnica-salmoiraghi
+- fos
+- foto-quelle
+- francais
+- fritsch
+- fujifilm
+- funleader
+- gasc-charconnet
+- geekster
+- goerz
+- graf
+- gray
+- grubb
+- gundlach
+- hanimex
+- hanovia
+- harrison-schnitzer
+- hartblei
+- hartnack
+- hasselblad
+- hensoldt
+- hermagis
+- hexatar
+- holmes-booth-haydens
+- horne-thornthwaite
+- hoya
+- ib-e-optics
+- ica
+- ichizuka
+- ihagee
+- ilex
+- irix
+- isco
+- itorex
+- jarret
+- jintu
+- kalimar
+- kamlan
+- kase
+- kawakami
+- kenko
+- kenlock
+- kerlee
+- kern
+- kilfitt
+- kinoptik
+- kinoshita
+- kipon
+- kiron
+- kiyohara-kogaku
+- kmz
+- kobori
+- koch-paris
+- kodak
+- kol
+- komura
+- konica
+- korea-optical
+- koristka
+- kowa
+- kranz
+- krauss
+- kristall
+- kruess
+- kuhnert
+- kurt-kuehn
+- kw-praktica
+- kyocera
+- laack
+- lailens
+- lancaster
+- laowa
+- lee-works
+- leitmeyr
+- leitz
+- lemardeley
+- lena
+- lensbaby
+- leotax
+- lerebours-secretan
+- light-lens-lab
+- lomo
+- lomography
+- ludwig-lausa
+- lzos
+- makina
+- mamiya
+- mandler
+- maugey
+- meike
+- meyer-optik
+- miida
+- millet
+- minolta
+- minox
+- miranda
+- mitake
+- mono-werk
+- monolens
+- morrison
+- mr-ding-studio
+- ms-optics
+- mueller-wetzig
+- neewer
+- nehring
+- nicca
+- nikon
+- ninet
+- nisi
+- nittoh
+- norita
+- novoflex
+- officine-galileo
+- ofunar
+- ohnar
+- oip
+- old-delft
+- olympus
+- om-digital
+- omfa
+- opl
+- opteka
+- optis
+- optomax
+- ozunon
+- panagor
+- panasonic
+- peace-lens-atelier
+- pentax
+- pergear
+- perken-son-rayment
+- perkin-elmer
+- perseo
+- petri
+- phase-one
+- phenix
+- piesker
+- pinkham-smith
+- plagniol
+- plaubel
+- ploessl
+- polar-solaron
+- porst
+- prinzflex
+- promaster
+- questar
+- radiguet-massiot
+- reichert
+- rexatar
+- ricoh
+- rietzschel
+- risespray
+- ritz
+- roach
+- rockstar
+- rodenstock
+- roeschlein
+- rokunar
+- rollei
+- ross
+- roussel
+- ruo-optik
+- sagem
+- sainsonic
+- salmoiraghi
+- samigon
+- samsung
+- samyang
+- san-giorgio
+- schneider-kreuznach
+- schulze-bartels
+- schulze-billerbeck
+- scientific-lens
+- scovill
+- seagull
+- sears
+- sg-image
+- shepherd
+- shew
+- sigma
+- sima
+- sirui
+- slater
+- slr-magic
+- soligor
+- solinon
+- songraw
+- sony
+- spectros
+- spencer
+- spiratone
+- squire
+- staeble
+- steinheil
+- sugaya
+- sun-optical
+- sunex
+- super-cine-retro
+- suter
+- swift
+- taika
+- tamron
+- tanaka
+- tewe
+- thypoch
+- tokina
+- tomioka
+- topcon
+- trixar
+- ttartisan
+- uca
+- ulanzi
+- valdai
+- vallantin
+- varexon
+- vemar
+- viltrox
+- vivitar
+- voigtlaender
+- waechter
+- waldstein
+- waterworth
+- watson
+- wilhelm-will
+- wirgin
+- wollensak
+- wray
+- yamasaki
+- yashica
+- yasuhara
+- yongnuo
+- yus
+- zeiss-ikon
+- zentmayer
+- zenza-bronica
+- zhongyi
+- zion
+- zodel
+- zomz
+- zoomar
+- zuiho
+- zunow
+records:
+- key: brand:contax
+  name: Contax
+  certainty: PROBABLE
+  ownerships:
+  - company: maker:carl-zeiss-oberkochen
+    kind: OWNER
+    from: 1974
+    certainty: PROBABLE
+    note: Carl Zeiss owns the Contax brand; from-year = start of the Yashica licence, earlier ownership not exported
+  - company: maker:yashica
+    kind: LICENCE
+    from: 1974
+    to: 1983
+    certainty: PROBABLE
+    note: Contax brand from Carl Zeiss at Yashica (segment 'Marke bei Yashica (Lizenz Carl Zeiss)')
+- key: brand:kodak
+  name: Kodak
+  certainty: PROBABLE
+  ownerships:
+  - company: maker:kodak
+    kind: OWNER
+    from: 1892
+    certainty: PROBABLE
+  - company: maker:jk-imaging
+    kind: LICENCE
+    from: 2013
+    certainty: PROBABLE
+    note: Kodak brand licence for digital cameras
+- key: brand:miranda
+  name: Miranda
+  certainty: PROBABLE
+  ownerships:
+  - company: maker:miranda
+    kind: OWNER
+    from: 1957
+    to: 1976
+    certainty: PROBABLE
+  note: From 1985 the Miranda brand (then held by the retailer Dixons) was used on cameras built by Cosina.
+- key: brand:rollei
+  name: Rollei
+  certainty: PROBABLE
+  ownerships:
+  - company: maker:rollei
+    kind: OWNER
+    from: 1920
+    certainty: PROBABLE
+  - company: maker:mint
+    kind: LICENCE
+    from: 2024
+    certainty: PROBABLE
+    note: Mint Rollei 35AF under a brand licence
+- key: brand:voigtlaender
+  name: Voigtländer
+  ownerships:
+  - company: maker:voigtlaender
+    kind: OWNER
+    from: 1756
+    to: 1972
+    certainty: PROBABLE
+  - company: maker:rollei
+    kind: OWNER
+    from: 1972
+    to: 1999
+    certainty: PROBABLE
+    note: brand at Rollei and others (segment 'Marke bei Rollei und anderen')
+  - company: maker:cosina
+    kind: LICENCE
+    from: 1999
+    certainty: PROBABLE
+    note: Voigtländer brand at Cosina
+  certainty: PROBABLE
+  sources:
+  - url:https://de.wikipedia.org/wiki/Voigtl%C3%A4nder
+skipped:
+- source: maker:aetna-optics
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:albinar
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:astragon
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:beroflex
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:cambron
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:carena
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:computar
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:dda-optics
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:foto-quelle
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:hanimex
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:itorex
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:kawakami
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:kenlock
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:miida
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:mono-werk
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:ohnar
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:opteka
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:optomax
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:panagor
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:pergear
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:porst
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:prinzflex
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:promaster
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:rexatar
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:ritz
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:rokunar
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:sainsonic
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:samigon
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:sears
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:soligor
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:spiratone
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:taika
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:varexon
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:vemar
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:vivitar
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'
+- source: maker:zodel
+  reason: 'trade_brand: stays a company in photracs (decision BR = A)'

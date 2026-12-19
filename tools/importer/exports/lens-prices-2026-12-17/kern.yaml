@@ -1,0 +1,21 @@
+kern-macro-switar-50mm-f1.8-alpa-1958:
+  thelensdb:
+    date: '2026-12-07'
+    name: Kern Macro-Switar 50mm F/1.8 AR
+    url: https://thelensdb.com/lenses/kern-macro-switar-50mm-f18-ar-1958
+    used_usd: $510–$2,400
+    variant: false
+kern-macro-switar-50mm-f1.9-alpa-1968:
+  thelensdb:
+    date: '2026-12-07'
+    name: Kern Macro-SWITAR 50mm F/1.9 AR Gold
+    url: https://thelensdb.com/lenses/kern-macro-switar-50mm-f19-ar-gold
+    used_usd: $1,952–$2,199
+    variant: false
+kern-switar-50mm-f1.8-alpa-1951:
+  thelensdb:
+    date: '2026-12-07'
+    name: Kern [Aarau] Switar 50mm F/1.8 AR
+    url: https://thelensdb.com/lenses/kern-aarau-switar-50mm-f18-ar-1952
+    used_usd: $699–$2,400
+    variant: false

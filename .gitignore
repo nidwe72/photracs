@@ -1,0 +1,9 @@
+target/
+.cache/
+__pycache__/
+*.log
+.idea/
+*.iml
+.vscode/
+.mvn/wrapper/maven-wrapper.jar
+*.db

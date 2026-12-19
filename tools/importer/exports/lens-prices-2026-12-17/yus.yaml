@@ -1,0 +1,21 @@
+yus-135mm-f2.8-automatic-1975u:
+  thelensdb:
+    date: '2026-12-06'
+    name: YUS Automatic 135mm F/2.8 Type 3
+    url: https://thelensdb.com/lenses/yus-automatic-135mm-f28-type-3
+    used_usd: $10–$24
+    variant: false
+yus-28mm-f2.8-automatic-1975u:
+  thelensdb:
+    date: '2026-12-06'
+    name: YUS Automatic 28mm F/2.8 Type 3
+    url: https://thelensdb.com/lenses/yus-automatic-28mm-f28-type-3
+    used_usd: $17–$30
+    variant: false
+yus-75-150mm-f3.9-automatic-1975u:
+  thelensdb:
+    date: '2026-12-06'
+    name: YUS 75-150mm F/3.9 Automatic
+    url: https://thelensdb.com/lenses/yus-75-150mm-f39-automatic
+    used_usd: $15
+    variant: false

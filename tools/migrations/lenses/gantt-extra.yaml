@@ -1,0 +1,1340 @@
+# Zusätzliche photographische Hersteller für das Gantt-Diagramm (Schema: BRIEF-gantt.md)
+# Web-geprüft 29.11.2026 (Wikipedia en/de, camera-wiki.org); unsichere Werte mit doubt/photo_doubt.
+makers:
+- id: hasselblad
+  name: Hasselblad
+  country: SE
+  place: Göteborg
+  segments:
+  - from: 1841
+    to: 1940
+    name: F. W. Hasselblad & Co. (Handelshaus)
+  - from: 1940
+    to: 1976
+    name: Victor Hasselblad (Ross AB, dann Victor Hasselblad AB)
+  - from: 1976
+    to: 2003
+    name: Hasselblad AB (Säfveån AB)
+  - from: 2003
+    to: 2011
+    name: Hasselblad (Shriro-Mehrheit)
+  - from: 2011
+    to: 2017
+    name: Hasselblad (Ventizz)
+  - from: 2017
+    to: null
+    name: Hasselblad (DJI-Tochter)
+  events:
+  - year: 1940
+    label: Luftbildkamera HK-7 für die schwedische Armee
+    type: camera
+  - year: 1948
+    label: 1600F, erste zivile Kamera (modulare 6×6-Spiegelreflex)
+    type: camera
+    important: true
+  - year: 1954
+    label: SWA (Superwide mit Biogon 38 mm)
+    type: camera
+  - year: 1957
+    label: 500C (Zentralverschluss im Objektiv, V-System)
+    type: camera
+    important: true
+  - year: 1965
+    label: 500EL (erste motorisierte Hasselblad, für NASA)
+    type: camera
+  - year: 1969
+    label: Kameras bei Apollo 11 auf dem Mond
+    type: event
+  - year: 1998
+    label: XPan (Panorama-Messsucher, gebaut von Fujifilm)
+    type: camera
+  - year: 2002
+    label: H1 (Autofokus-Mittelformat 6×4,5, H-System)
+    type: camera
+  - year: 2016
+    label: X1D-50c (erste spiegellose Mittelformatkamera, XCD)
+    type: camera
+    important: true
+  people:
+  - name: Victor Hasselblad
+    from: 1940
+    to: 1976
+  relations:
+  - to: kodak
+    year: 1948
+    kind: Partner
+    label: Kodak-Ektar-Objektive für die 1600F
+  - to: fujifilm
+    year: 2002
+    kind: Partner
+    label: H-System mit Fujifilm (HC-Objektive von Fujinon)
+  sources:
+  - https://en.wikipedia.org/wiki/Hasselblad
+  - https://camera-wiki.org/wiki/Hasselblad
+  doubt: false
+  note: Lange Zeit lieferte Carl Zeiss (Oberkochen) die meisten Objektive; Oberkochen hat in den Listen keine eigene id, daher keine Relation. Fujifilm-Partnerschaft (2002) nicht im Web geprüft.
+  nonoptical_start: true
+  nonoptical_note: 1841 als Handelshaus gegründet; Photographie erst als Händlerzweig, Kamerabau ab 1940.
+  lens_from: 2002
+  lens_to: ongoing
+  camera_from: 1941
+  camera_to: ongoing
+  lens_note: Eigene Objektivlinien (HC, ab 2016 XCD) unter eigenem Namen; Fertigung bei Zulieferern, früher Zeiss/Kodak. https://en.wikipedia.org/wiki/Hasselblad
+  camera_note: 'HK-7 und SKa4 1941–1945 (Entwicklung ab April 1940), 1600F 1948, V-System 1957–2013, H-System ab 2002, X-System ab 2016 (Wikipedia; camera-wiki.org). Hinweis: camera_from steht bisher auf
+    1940 (Entwicklungsbeginn); Lieferungen ab 1941.'
+  photo_doubt: true
+- id: kodak
+  name: Kodak
+  country: US
+  place: Rochester, New York
+  segments:
+  - from: 1881
+    to: 1892
+    name: Eastman Dry Plate Company (später Eastman Company)
+  - from: 1892
+    to: 2013
+    name: Eastman Kodak Company
+  - from: 2013
+    to: null
+    name: 'Eastman Kodak (nach Insolvenz; Film/Konsum: Kodak Alaris)'
+  events:
+  - year: 1888
+    label: Box-Kamera „Kodak“
+    type: camera
+    important: true
+  - year: 1891
+    label: Daylight Kodak (Tageslichtladung)
+    type: camera
+  - year: 1900
+    label: Brownie
+    type: camera
+    important: true
+  - year: 1912
+    label: Vest Pocket Kodak
+    type: camera
+    important: true
+  - year: 1914
+    label: Kodak Anastigmat (Dialyt)
+    type: lens
+  - year: 1914
+    label: Autographic-Rückwand
+    type: event
+  - year: 1934
+    label: Retina
+    type: camera
+  - year: 1935
+    label: Kodachrome
+    type: event
+  - year: 1935
+    label: Bantam (Format 828)
+    type: camera
+  - year: 1936
+    label: Ektar an der Bantam Special
+    type: lens
+  - year: 1938
+    label: Kodak 35, erste Kodak-Kleinbildkamera
+    type: camera
+  - year: 1941
+    label: Ektra, Wechselobjektiv-Messsucher
+    type: camera
+  - year: 1959
+    label: Automatic 35
+    type: camera
+  - year: 1963
+    label: Instamatic mit 126-Kassette
+    type: camera
+    important: true
+  - year: 1972
+    label: Pocket Instamatic (110er-Kassette)
+    type: camera
+  - year: 1976
+    label: Kodak Instant (EK4/EK6
+    Sofortbild): null
+    type: camera
+  - year: 1982
+    label: Disc-Kamera (Disc 4000/6000/8000)
+    type: camera
+  - year: 1991
+    label: DCS 100 – erste handelsübliche digitale Spiegelreflexkamera (Nikon-F3-Basis)
+    type: camera
+    important: true
+  - year: 1996
+    label: Advantix (APS)
+    type: camera
+  - year: 2012
+    label: Insolvenz, Ende des Kamerageschäfts
+    type: event
+  people:
+  - name: George Eastman
+    from: 1881
+    to: 1932
+  relations:
+  - to: bausch-lomb
+    year: 1914
+    kind: Partner
+    label: Kodak verkauft B&L-Tessare
+  - to: graflex
+    year: 1905
+    kind: Übernahme
+    label: Kodak übernimmt Folmer & Schwing
+  sources:
+  - https://en.wikipedia.org/wiki/Kodak
+  - https://camera-wiki.org/wiki/Kodak_lenses
+  - https://web.archive.org/web/20120415011516/https://www.kodak.com/global/en/consumer/products/techInfo/aa13/aa13.shtml
+  - https://camera-wiki.org/wiki/Category:Kodak
+  - https://camera-wiki.org/wiki/Kodak_Super_Six-20
+  - https://camera-wiki.org/wiki/Instamatic
+  - https://en.wikipedia.org/wiki/Kodak_DCS
+  - https://en.wikipedia.org/wiki/Kodak_DC_Series
+  doubt: false
+  note: 'Übernahmejahr Folmer & Schwing: Wikipedia nennt 1905 (Text) und 1909 (Infobox). Teilpaket 1930-1964: 105 Modelle (Rochester, dazu Kodak-Ltd.-Modelle aus Harrow); Retina siehe kodak-ag, Pathe siehe
+    kodak-pathe. camera_to bleibt 2012; danach nur Markenlizenzen (Kodak Pixpro/JK Imaging).'
+  lens_from: 1914
+  lens_to: 1988
+  camera_from: 1888
+  camera_to: 2012
+  lens_note: Eigene Kodak Anastigmate ab 1914, Ektar ab etwa 1935; letzte eigene Aufnahmeobjektive in Disc-Kameras bis 1988 (Katalog). https://camera-wiki.org/wiki/Kodak_lenses
+  camera_note: Kodak 1888 bis Ausstieg 2012; danach nur Markenlizenzen. https://en.wikipedia.org/wiki/Kodak
+  photo_doubt: true
+- id: agfa
+  name: Agfa
+  country: DE
+  place: Berlin-Rummelsburg/Wolfen, Kamerawerk München; ab 1964 Mortsel/Leverkusen
+  segments:
+  - from: 1867
+    to: 1925
+    name: AG für Anilinfabrikation (Agfa)
+  - from: 1925
+    to: 1952
+    name: Agfa in der I.G. Farben
+  - from: 1952
+    to: 1964
+    name: Agfa AG (Bayer)
+  - from: 1964
+    to: null
+    name: Agfa-Gevaert
+  events:
+  - year: 1888
+    label: Entwickler Rodinal
+    type: event
+  - year: 1925
+    label: Rietzschel-Kamerawerk München
+    type: event
+  - year: 1926
+    label: erste Agfa-Kamera „Standard“
+    type: camera
+  - year: 1928
+    label: Agfa-Ansco (USA)
+    type: event
+  - year: 1933
+    label: Box 44 (Preisbox für 4 Mark)
+    type: camera
+  - year: 1936
+    label: Agfacolor Neu
+    type: event
+  - year: 1953
+    label: Silette
+    type: camera
+  - year: 1959
+    label: Optima (Vollautomatik)
+    type: camera
+  - year: 1968
+    label: Optima 200 Sensor (roter Sensor-Auslöser)
+    type: camera
+  - year: 1972
+    label: Agfamatic Pocket (110)
+    type: camera
+  - year: 1980
+    label: Selectronic-SLR (von Chinon gebaut)
+    type: camera
+  - year: 1983
+    label: Ende der Kamerafertigung
+    type: event
+  - year: 1995
+    label: ActionCam / ePhoto (Digital)
+    type: camera
+  - year: 2004
+    label: Ausgliederung AgfaPhoto
+    type: event
+  people:
+  - name: Momme Andresen
+    from: 1887
+    to: 1909
+  relations:
+  - to: rietzschel
+    year: 1925
+    kind: Übernahme
+    label: Agfa erhält Rietzschels Münchner Kamerawerk
+  - to: anthony
+    year: 1928
+    kind: Fusion
+    label: Agfa-Ansco (Ansco = Nachfolger von Anthony & Scovill)
+  - to: franka
+    year: 1965
+    kind: Lohnfertigung
+    label: Franka fertigt Teile der Agfa-Modelle Silette
+    Rapid und Isoflash Rapid: null
+  - to: chinon
+    year: 1980
+    kind: Auftragsfertigung
+    label: Chinon baut die Selectronic-Spiegelreflexkameras 1
+    2 und 3: null
+  sources:
+  - https://en.wikipedia.org/wiki/Agfa-Gevaert
+  - https://camera-wiki.org/wiki/Agfa
+  - https://camera-wiki.org/wiki/Ansco
+  - https://camera-wiki.org/wiki/Optima
+  - https://camera-wiki.org/wiki/Agfa_Selectronic
+  doubt: true
+  note: 'Ansco hat keine eigene id: 1902 Anthony & Scovill → Ansco, 1928 Agfa-Ansco, ab 1939 General Aniline & Film (GAF). Andresens Tätigkeitsende geschätzt.'
+  nonoptical_start: true
+  nonoptical_note: 1867 als Anilinfarben-Hersteller gegründet; Photochemie ab 1887.
+  lens_from: 1925
+  lens_to: 1983
+  camera_from: 1925
+  camera_to: 1983
+  lens_note: Eigene Objektive (Solinar, Apotar u. a.) aus dem Münchner Werk; Beginn/Ende nicht belegt, gleichgesetzt mit Kamerafertigung. https://camera-wiki.org/wiki/Agfa
+  camera_note: Kamerawerk München 1925 (Standard 1926), Kameras unter Agfa-Namen bis 1983; Selectronic-SLR 1980 von Chinon; digitale ePhoto-Kameras 1995–2001. Ansco-Modelle (Memo, PB 20, Clipper) stehen
+    nicht im Katalog; Rietzschel-Modelle bis 1925 im Katalog rietzschel.
+  photo_doubt: true
+- id: linhof
+  name: Linhof
+  country: DE
+  place: München
+  segments:
+  - from: 1887
+    to: 1933
+    name: Valentin Linhof, München
+  - from: 1933
+    to: 1998
+    name: Linhof (Nikolaus Karpf)
+  - from: 1998
+    to: null
+    name: Linhof Präzisions-Systemtechnik GmbH
+  events:
+  - year: 1887
+    label: Präzisionsverschlüsse
+    type: event
+  - year: 1889
+    label: erste Kamera 9×12 aus Aluminium
+    type: camera
+  - year: 1934
+    label: Ur-Technika
+    type: camera
+    important: true
+  - year: 1946
+    label: Technika III
+    type: camera
+  - year: 1956
+    label: Kardan (optische Bank)
+    type: camera
+  - year: 1976
+    label: Technorama 617
+    type: camera
+  - year: 1995
+    label: Master Technika 2000 (EMS)
+    type: camera
+  - year: 2006
+    label: Technika 3000
+    type: camera
+  people:
+  - name: Valentin Linhof
+    from: 1887
+    to: 1929
+  - name: Nikolaus Karpf
+    from: 1933
+    to: 1980
+  relations: []
+  sources:
+  - https://de.wikipedia.org/wiki/Linhof_Präzisions-Systemtechnik
+  - https://en.wikipedia.org/wiki/Linhof
+  - https://camera-wiki.org/wiki/Linhof
+  - https://collectiblend.com/Cameras/Linhof/
+  doubt: false
+  note: 'Karpf-Ära bis 1998 nicht im Einzelnen geprüft (Karpf †1980). camera-wiki: Clara Linhof (Tochter) führte die Firma nach 1929, Karpf kam 1933 und übernahm binnen eines Jahres; de.wikipedia: Karpf
+    übernahm 1933. camera-wiki nennt die erste Linhof-Kamera erst 1905/06 (de.wikipedia: 1889, 9×12 aus Aluminium) – Widerspruch.'
+  lens_from: null
+  lens_to: null
+  camera_from: 1889
+  camera_to: ongoing
+  lens_note: Keine eigene Objektivfertigung belegt; Technika-Objektive von Fremdherstellern. https://de.wikipedia.org/wiki/Linhof_Präzisions-Systemtechnik
+  camera_note: 'Erste Kamera 1889 (de.wikipedia; camera-wiki: Ankündigung 1905, Verkauf 1906), ältester noch produzierender Kamerahersteller. Technika seit 1934, Kardan seit den 1950ern, Technorama seit
+    1976.'
+  photo_doubt: false
+- id: sinar
+  name: Sinar
+  country: CH
+  place: Schaffhausen, ab 1968 Feuerthalen, ab 2009 Zürich, ab 2018 Nidau
+  segments:
+  - from: 1948
+    to: 2005
+    name: Sinar AG (Familie Koch)
+  - from: 2005
+    to: 2009
+    name: Sinar AG (Jenoptik-Mehrheit
+    ab 2007 Alleinbesitz): null
+  - from: 2009
+    to: 2013
+    name: Sinar Photography AG
+  - from: 2013
+    to: null
+    name: Sinar (Leica Camera AG)
+  events:
+  - year: 1947
+    label: Patent, Sinar Standard („Norma“)
+    type: camera
+    important: true
+  - year: 1948
+    label: Sinar Norma (Patente 1947)
+    type: camera
+    important: true
+  - year: 1970
+    label: Sinar p
+    type: camera
+  - year: 2005
+    label: Jenoptik übernimmt 51 %
+    type: event
+  - year: 2013
+    label: Übernahme durch Leica
+    type: event
+  - year: 2018
+    label: Zusammenlegung mit Leica Camera AG Schweiz
+    type: event
+  people:
+  - name: Carl Hans Koch
+    from: 1947
+    to: 1990
+  relations:
+  - to: carl-zeiss-jena
+    year: 2005
+    kind: Übernahme
+    label: Jenoptik übernimmt 51 % von Sinar
+  - to: leitz
+    year: 2013
+    kind: Übernahme
+    label: Leica Camera AG übernimmt Sinar
+  sources:
+  - https://en.wikipedia.org/wiki/Sinar_AG
+  doubt: true
+  note: Kochs Tätigkeitsende (1990) geschätzt. Der Gründer heißt in den Quellen Carl Hans Koch (1916–2005), der Vater Hans Carl (1885–1934) – gantt-extra führt „Carl Hans Koch“ (Auftrag nannte „Hans Carl“).
+    Jenoptik ist Segment von carl-zeiss-jena.
+  lens_from: null
+  lens_to: null
+  camera_from: 1947
+  camera_to: ongoing
+  lens_note: Sinaron-Objektive unter eigenem Namen, eigene Fertigung nicht belegt. https://en.wikipedia.org/wiki/Sinar_AG
+  camera_note: 'Norma 1947/48, p 1970, Digitalrückteile und Digitalkameras bis heute (Katalog: 14 Modelle, nur mit belegtem Jahr).'
+  photo_doubt: true
+- id: graflex
+  name: Graflex
+  country: US
+  place: New York, ab 1897 Rochester
+  segments:
+  - from: 1887
+    to: 1905
+    name: Folmer & Schwing Mfg. Co. (New York; ab 1897 Rochester)
+  - from: 1905
+    to: 1926
+    name: Folmer & Schwing Division of Eastman Kodak (Rochester)
+  - from: 1926
+    to: 1945
+    name: Folmer Graflex Corporation
+  - from: 1945
+    to: 1956
+    name: Graflex Inc.
+  - from: 1956
+    to: 1968
+    name: Graflex Inc., Division General Precision Equipment
+  - from: 1968
+    to: 1973
+    name: Graflex, Division Singer Corporation
+  events:
+  - year: 1898
+    label: Graflex-Spiegelreflex
+    type: camera
+  - year: 1905
+    label: Eastman Kodak übernimmt Folmer & Schwing
+    type: event
+  - year: 1908
+    label: Cirkut-Panoramakamera (F&S Division)
+    type: camera
+  - year: 1912
+    label: Speed Graphic
+    type: camera
+    important: true
+  - year: 1926
+    label: Kodak muss die Abteilung abgeben (Folmer Graflex Corp.)
+    type: event
+  - year: 1947
+    label: Pacemaker Speed/Crown Graphic
+    type: camera
+  - year: 1951
+    label: Übernahme von Ciro Cameras (Ciro 35, Ciro-flex)
+    type: event
+  - year: 1965
+    label: Graflex XL
+    type: camera
+  - year: 1973
+    label: Ende, Werkzeuge an Toyo
+    type: event
+  people: []
+  relations:
+  - to: kodak
+    year: 1926
+    kind: Ausgründung
+    label: Kodak muss Folmer Graflex abgeben
+  - to: wollensak
+    year: 1940
+    kind: Partner
+    label: Wollensak liefert Optar-Objektive und Rapax-Verschlüsse
+  - to: century
+    year: 1905
+    kind: Übernahme
+    label: Century (Kodak) und Cirkut kommen zur Folmer-&-Schwing-Abteilung (Century-Kameras ab 1907/08)
+  - to: fairchild
+    year: 1941
+    kind: Partner
+    label: Folmer Graflex baut die Fairchild-Luftbildkameras K-20/K-25
+  sources:
+  - https://en.wikipedia.org/wiki/Graflex
+  - https://en.wikipedia.org/wiki/Speed_Graphic
+  - https://camera-wiki.org/wiki/Graflex
+  - https://camera-wiki.org/wiki/Folmer_%26_Schwing
+  - https://camera-wiki.org/wiki/Cirkut
+  - https://collectiblend.com/Cameras/Graflex/
+  doubt: true
+  note: 'Wikipedia widersprüchlich: Kodak-Übernahme 1905 (Text)/1909 (Infobox); Spin-off 1926 bzw. Folmer Graflex Corp. ab 1928; Graflex Inc. 1945/1946; General Precision 1956 (Wikipedia, NYT) vs. 1958
+    (camera-wiki); Cambo übernimmt XL-Werkzeug 1976, Toyo die 4×5-Graphic-Werkzeuge. camera-wiki: erste Kameras im Katalog 1896, erste Graflex 1898.'
+  nonoptical_start: true
+  nonoptical_note: Folmer & Schwing stellten anfangs Gaslampen und Fahrräder her (nicht im Web geprüft).
+  lens_from: null
+  lens_to: null
+  camera_from: 1898
+  camera_to: 1973
+  lens_note: Optar/Graftar unter eigenem Namen, gefertigt von Fremdfirmen (u. a. Wollensak). https://en.wikipedia.org/wiki/Graflex
+  camera_note: Erste Graflex-SLR 1898 (F&S-Katalog 1896 nennt schon Kameras) bis Auflösung 1973 unter Singer; Kamerakatalog 60 Modelle (Militär- und Spezialkameras nach 1940 teilweise ohne Zweckangabe).
+    https://en.wikipedia.org/wiki/Graflex
+  photo_doubt: true
+- id: polaroid
+  name: Polaroid
+  country: US
+  place: Cambridge (Massachusetts); heute Amsterdam/Enschede
+  segments:
+  - from: 1937
+    to: 2001
+    name: Polaroid Corporation
+  - from: 2001
+    to: 2008
+    name: Polaroid (neue Eigentümer nach Insolvenz)
+  - from: 2008
+    to: 2017
+    name: Polaroid-Marke / Impossible Project
+  - from: 2017
+    to: 2020
+    name: Polaroid Originals
+  - from: 2020
+    to: null
+    name: Polaroid
+  events:
+  - year: 1937
+    label: Polarisationsfilter
+    type: event
+  - year: 1948
+    label: Land Camera Model 95
+    type: camera
+    important: true
+  - year: 1963
+    label: Model 100 (Packfilm)
+    type: camera
+  - year: 1972
+    label: SX-70
+    type: camera
+    important: true
+  - year: 1986
+    label: Spectra
+    type: camera
+  - year: 1999
+    label: i-Zone
+    type: camera
+  - year: 2008
+    label: Filmende, Impossible Project
+    type: event
+  - year: 2017
+    label: Polaroid Originals
+    type: event
+  - year: 2023
+    label: I-2
+    type: camera
+  people:
+  - name: Edwin Land
+    from: 1937
+    to: 1982
+  relations:
+  - to: fujifilm
+    year: 2001
+    kind: Partner
+    label: Mio-Kamera mit lizenzierter Fuji-Technik (Instax-Mini-kompatibel)
+  sources:
+  - https://en.wikipedia.org/wiki/Polaroid_Corporation
+  - https://en.wikipedia.org/wiki/List_of_Polaroid_instant_cameras
+  - https://camera-wiki.org/wiki/Polaroid
+  doubt: false
+  note: Lands Ausscheiden 1982 nicht im Web geprüft.
+  lens_from: null
+  lens_to: null
+  camera_from: 1948
+  camera_to: ongoing
+  lens_note: Eigene Objektivfertigung nicht geprüft. https://en.wikipedia.org/wiki/Polaroid_Corporation
+  camera_note: Land Camera Model 95 (26.11.1948) bis Now/I-2/Go/Flip; Kamerakatalog 97 Einträge (Sammeleinträge mit Varianten). https://en.wikipedia.org/wiki/List_of_Polaroid_instant_cameras
+  photo_doubt: true
+- id: plaubel
+  name: Plaubel
+  country: DE
+  place: Frankfurt am Main
+  segments:
+  - from: 1902
+    to: 1975
+    name: Plaubel & Co., Frankfurt
+  - from: 1975
+    to: 2017
+    name: Plaubel (Doi, Japan)
+  events:
+  - year: 1910
+    label: erste Kameras
+    type: event
+  - year: 1912
+    label: Baby Makina
+    type: camera
+  - year: 1936
+    label: Makina IIS (Schnellwechsel)
+    type: camera
+  - year: 1959
+    label: Veriwide 100
+    type: camera
+  - year: 1967
+    label: Peco Profia
+    type: camera
+  - year: 1975
+    label: Übernahme durch Doi-Gruppe
+    type: event
+  - year: 1978
+    label: Makina 67
+    type: camera
+  - year: 1981
+    label: Makina W67
+    type: camera
+  - year: 1986
+    label: Ende der Makina 67
+    type: event
+  people:
+  - name: Hugo Schrader
+    from: 1902
+    to: 1930
+  - name: Kimio Doi
+    from: 1975
+    to: 2000
+  relations:
+  - to: konica
+    year: 1978
+    kind: Partner
+    label: Makina 67 mit Konica entwickelt
+  - to: mamiya
+    year: 1980
+    kind: Partner
+    label: Makina 67 später mit Mamiya
+  sources:
+  - https://camera-wiki.org/wiki/Plaubel
+  - https://camera-wiki.org/wiki/Makina_67
+  - https://camera-wiki.org/wiki/Plaubel_Makina
+  - https://camera-wiki.org/wiki/Roll-Op
+  - https://collectiblend.com/Cameras/Plaubel/
+  - https://99camerasmuseum.com/plaubel-history
+  doubt: true
+  note: Makina 1911/1912, Makina-67-Jahr 1978 und Mamiya-Jahr nicht belegt; Personenzeiträume geschätzt.
+  lens_from: 1902
+  lens_to: 1960
+  camera_from: 1910
+  camera_to: 2017
+  lens_note: Händler und Objektivbauer ab 1902 (Peconar, Orthar, Anticomar); Ende nicht belegt. https://camera-wiki.org/wiki/Plaubel
+  camera_note: 'Kameras ab 1910 (camera-wiki, collectiblend: erste Kamera 1910); Peco-Plattenkameras mit Spannen ab 1902/1903 nur bei collectiblend (doubt). Makina-Reihe 1912–um 1960, Makina 67 (Verkauf
+    ab 3/1979, Lieferungen bis 1/1986, Verkauf bis 1987), Großformat und PL69D bis 31.5.2017.'
+  photo_doubt: true
+  events_change:
+  - year: 1978
+    label: Makina 67 (Photokina 1978; Verkauf ab 3/1979)
+    note: Jahr der Auslieferung 1979, Vorstellung 1978
+  - year: 1986
+    label: Ende der Makina 67 / 670 (letzte Lieferung 1/1986, Verkauf bis 1987)
+  relations_note: 'Roll-Op/Fix Focus = umbenannte Balda-Kameras (relation to balda, Partner/Lieferant, 1933–1940, McKeown); Makina 67: Nikkor von Nikon, Gehäuse bei Copal, ab 6/1981 Mamiya; Veriwide mit
+    Burleigh Brooks (USA).'
+- id: deardorff
+  name: Deardorff
+  country: US
+  place: Chicago
+  segments:
+  - from: 1923
+    to: 1988
+    name: L. F. Deardorff & Sons
+  events:
+  - year: 1923
+    label: erste 8×10-Kamera (V8)
+    type: camera
+  - year: 1936
+    label: Triamapro (Handkamera mit Schwenks)
+    type: camera
+  - year: 1988
+    label: Produktionsende
+    type: event
+  - year: 1988
+    label: Produktionsende (Chicago)
+    type: event
+  people:
+  - name: Laban F. Deardorff
+    from: 1923
+    to: 1952
+  relations: []
+  sources:
+  - https://en.wikipedia.org/wiki/Deardorff
+  - https://camera-wiki.org/wiki/Deardorff
+  - https://www.afterness.com/deardorff/deardorff_camera_history.html
+  - https://deardurff.com/the-deardorff-camera/
+  doubt: true
+  note: Firmengründung = erste Kamera 1923 (vorher Reparaturbetrieb). Kleinserien nach Originalplänen werden laut Wikipedia heute wieder gebaut. Deardorffs Tätigkeitsende geschätzt.
+  lens_from: null
+  lens_to: null
+  camera_from: 1923
+  camera_to: 1988
+  lens_note: Keine Objektive.
+  camera_note: 'Holz-Großformatkameras 1923–1988 (camera-wiki/CollectiBlend: bis 1989); Nachbauten in Kleinserie ab 1992 (Tennessee) bis um 1996 nach Hough. Gründung der Aktiengesellschaft 1945.'
+  photo_doubt: false
+- id: minox
+  name: Minox
+  country: DE
+  place: Riga, ab 1945 Wetzlar/Heuchelheim, ab 2020 Isny
+  segments:
+  - from: 1938
+    to: 1945
+    name: VEF Riga (Minox Riga 1938–1943)
+  events:
+  - year: 1936
+    label: Ur-Minox
+    type: camera
+  - year: 1938
+    label: Minox Riga
+    type: camera
+    important: true
+  - year: 2014
+    label: letzte TLX
+    type: camera
+  people:
+  - name: Walter Zapp
+    from: 1936
+    to: 1950
+  relations:
+  - to: leitz
+    year: 1996
+    kind: Übernahme
+    label: Leica übernimmt Minox
+  sources:
+  - https://en.wikipedia.org/wiki/Minox
+  doubt: true
+  note: Riga-Beginn 1937 oder 1938 (en.wikipedia 1937, de.wikipedia 1938).
+  lens_from: 1938
+  lens_to: 2014
+  camera_from: 1938
+  camera_to: 2014
+  lens_note: Complan (A. Seibert), später Minox-Planobjektive, nur in eigenen Kameras. https://en.wikipedia.org/wiki/Minox
+  camera_note: Riga 1938, Minox 35 1974–2004, Digitalkompakte ab 2001; TLX 8×11 bis 2014 (Sonderanfertigung)
+  photo_doubt: true
+  add_events:
+  - year: 1974
+    label: Minox 35 EL (erste Kleinbild-Minox)
+    type: camera
+  - year: 1976
+    label: Minox 110S
+    type: camera
+  - year: 2001
+    label: DC 1311 (erste Digitalkompakte)
+    type: camera
+- id: alpa
+  name: Alpa
+  country: CH
+  place: Ballaigues (Pignons SA), ab 1996 Zürich
+  segments:
+  - from: 1918
+    to: 1942
+    name: Pignons SA (Uhrentriebe)
+  - from: 1942
+    to: 1990
+    name: Pignons SA – Alpa
+  - from: 1990
+    to: 1996
+    name: Marke ruht
+  - from: 1996
+    to: 2007
+    name: Alpa bei Capaul & Weber
+  - from: 2007
+    to: null
+    name: ALPA Capaul & Weber AG
+  events:
+  - year: 1942
+    label: Rechte an Bogopolskys Bolca-Reflex
+    type: event
+  - year: 1944
+    label: Alpa Reflex
+    type: camera
+  - year: 1949
+    label: Alpa Prisma Reflex
+    type: camera
+  - year: 1964
+    label: Alpa 9d (TTL-Messung)
+    type: camera
+  - year: 1990
+    label: Alpa 11, Ende bei Pignons
+    type: camera
+  - year: 1998
+    label: Alpa 12 WA/SWA (Photokina)
+    type: camera
+  people: []
+  relations:
+  - to: kern
+    year: 1944
+    kind: Partner
+    label: Kern liefert Switar-Objektive
+  sources:
+  - https://camera-wiki.org/wiki/Alpa
+  - https://en.wikipedia.org/wiki/Alpa
+  - https://de.wikipedia.org/wiki/Alpa
+  - https://www.pacificrimcamera.com/pp/alpacams.htm
+  - https://web.archive.org/web/2016/http://www.alpareflex.com/Cameras/index.html
+  - https://www.alpa.swiss/alpa-cameras
+  doubt: false
+  note: Alpa Reflex vorgestellt Frühjahr 1944 (Mustermesse Basel, alpareflex.com) – Jahr damit belegt; Gründung Pignons SA 1. Februar 1918 (de.wikipedia). camera-wiki datiert die Reflex II 1945–52 (Modell
+    II 1946–52 nach Pacific Rim Camera). Rechte an Bogopolskys Entwurf nach camera-wiki 1942, Kontakt seit 1933.
+  nonoptical_start: true
+  nonoptical_note: Pignons SA stellte Triebe (Ritzel) für die Uhrenindustrie her.
+  lens_from: null
+  lens_to: null
+  camera_from: 1944
+  camera_to: ongoing
+  lens_note: Objektive von Kern, Angénieux u. a., heute Rodenstock/Schneider/Zeiss. https://en.wikipedia.org/wiki/Alpa
+  camera_note: 'Pignons SA bis 1990 (Konkurs), Marke ruht bis 1996, Capaul & Weber ab 1996, Alpa 12 ab 1998 (Prototyp 1996). Kameras: Pacific Rim Camera, alpareflex.com, de.wikipedia, alpa.swiss.'
+  photo_doubt: true
+  events_remove_note: vorhandenes Ereignis „Alpa 11, Ende bei Pignons“ (1990) bleibt; „Alpa 12“ 1998 durch „Alpa 12 WA/SWA“ ersetzen
+- id: kmz
+  name: KMZ (Zenit)
+  country: RU
+  place: Krasnogorsk bei Moskau
+  segments:
+  - from: 1942
+    to: 1993
+    name: Krasnogorsky Mekhanichesky Zavod (KMZ, Красногорский механический завод)
+  - from: 1993
+    to: null
+    name: AG Krasnogorsky Zavod im. S. A. Zvereva (Красногорский завод им. С. А. Зверева)
+  events:
+  - year: 1948
+    label: Zorki
+    type: camera
+  - year: 1952
+    label: erste Zenit
+    type: camera
+  - year: 2018
+    label: Zenit M (mit Leica)
+    type: camera
+  people: []
+  relations:
+  - to: fed
+    year: 1948
+    kind: Lizenz
+    label: Zorki aus der FED-Konstruktion
+  - to: leitz
+    year: 2018
+    kind: Partner
+    label: Zenit M mit Leica
+  sources:
+  - makers/kmz/index.md
+  - https://en.wikipedia.org/wiki/Krasnogorsky_Zavod
+  - https://zenit-kmz.ru/eng/about-history
+  doubt: true
+  note: camera_from 1946 statt 1948 (Moskva-1, ru.wikipedia). Zenit 1952 (ru.wikipedia Infobox; en.wikipedia 1953). Zenit-E 1965 (ru) vs. 1967 (en). Bisheriges camera_to 2020 beibehalten oder 2018 (Zenit
+    M), nicht geprüft.
+  lens_from: 1948
+  lens_to: ongoing
+  camera_from: 1946
+  camera_to: 2018
+  lens_note: Industar/Jupiter ab Zorki 1948, Helios, Zenitar; Objektive bis heute. https://en.wikipedia.org/wiki/Krasnogorsky_Zavod
+  camera_note: Moskva-1 1946 (Ikonta-Kopie), Zorki ab 1948, Zenit ab 1952, letzte SLR Zenit-KM bis 2005, Horizont-Panoramakameras weiter; Zenit M (Digital, mit Leica) 2018.
+  photo_doubt: true
+  add_events:
+  - year: 1946
+    label: Moskva-1 (erste Kamera)
+    type: camera
+  - year: 1964
+    label: Zenit-5 (erste Serien-SLR mit Motor)
+    type: camera
+  - year: 1965
+    label: Zenit-E (meistgebaute SLR der Welt)
+    type: camera
+- id: fed
+  name: FED
+  country: UA
+  place: Charkiw
+  segments:
+  - from: 1927
+    to: 1934
+    name: Werkstätten der Kommune F. E. Dserschinski
+  - from: 1934
+    to: 1997
+    name: FED-Werk Charkiw
+  events:
+  - year: 1934
+    label: FED 1 (nach Leica II)
+    type: camera
+  - year: 1949
+    label: ВТСВС (VTSVS, Contax-Bajonett, Grenzfall)
+    type: camera
+  - year: 1955
+    label: FED 2
+    type: camera
+  - year: 1961
+    label: FED 3
+    type: camera
+  - year: 1968
+    label: FED-Mikron (Halbformat)
+    type: camera
+  - year: 1977
+    label: FED 5
+    type: camera
+  people:
+  - name: Anton Makarenko
+    from: 1927
+    to: 1935
+  relations:
+  - to: leitz
+    year: 1934
+    kind: Partner
+    label: FED 1 kopiert die Leica II (keine Lizenz)
+  - to: kmz
+    year: 1948
+    kind: Partner
+    label: Zorki (KMZ) setzt die Fertigung des FED 1 fort
+  sources:
+  - https://en.wikipedia.org/wiki/FED_(camera)
+  - https://ru.wikipedia.org/wiki/%D0%A4%D0%AD%D0%94_(%D1%84%D0%BE%D1%82%D0%BE%D0%B0%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0)
+  doubt: true
+  note: Ende der Messsucherfertigung Mitte 1990er (1994 laut Seriennummer, 1997 laut FED). Werk besteht weiter (Maschinenbau), nicht geprüft. Jahre FED 2/3/5 und Makarenkos Zeitraum nicht im Web geprüft.
+    Relation zu Leitz ist reine Kopie, kein Vertrag.
+  nonoptical_start: true
+  nonoptical_note: Kommune-Werkstätten bauten zunächst einfache Elektromaschinen (Bohrmaschinen).
+  lens_from: 1934
+  lens_to: 1997
+  camera_from: 1934
+  camera_to: 1995
+  lens_note: FED-Objektive (FED 50/3,5, Industar-26/61) mit den Kameras. https://en.wikipedia.org/wiki/FED_(camera)
+  camera_note: Kameras 1934 (FED, Leica-II-Kopie) bis Mitte der 1990er; letzte Messsucherkamera FED-5C (bis 1995 laut ru.wikipedia, Seriennummer vom 28.2.1994); FED-50 und FED-Stereo ohne belegtes Bauende.
+  photo_doubt: true
+- id: lomo
+  name: LOMO
+  country: RU
+  place: Petrograd/Leningrad/Sankt Petersburg
+  segments:
+  - from: 1914
+    to: 1921
+    name: Russisch-französische Optik-AG
+  - from: 1921
+    to: 1962
+    name: GOZ, später GOMZ
+  - from: 1962
+    to: 1993
+    name: LOMO (Vereinigung)
+  - from: 1993
+    to: null
+    name: LOMO PLC
+  events:
+  - year: 1925
+    label: Wiederaufnahme der Kamerafertigung
+    type: event
+  - year: 1930
+    label: Fotokor Nr. 1
+    type: camera
+  - year: 1935
+    label: Sport (erste sowjetische SLR)
+    type: camera
+  - year: 1946
+    label: Komsomolets (zweiäugig)
+    type: camera
+  - year: 1949
+    label: Lubitel
+    type: camera
+  - year: 1953
+    label: Smena (Nachkrieg)
+    type: camera
+  - year: 1956
+    label: Leningrad (Messsucher M39)
+    type: camera
+  - year: 1970
+    label: Smena 8M (21 Mio. Stück)
+    type: camera
+  - year: 1984
+    label: LC-A
+    type: camera
+  people:
+  - name: Michail Panfilow
+    from: 1962
+    to: 1985
+  relations: []
+  sources:
+  - https://en.wikipedia.org/wiki/LOMO
+  - https://camera-wiki.org/wiki/LOMO
+  - https://ru.wikipedia.org/wiki/Фотоаппаратура_ЛОМО
+  - https://ru.wikipedia.org/wiki/Смена_(фотоаппаратура)
+  doubt: true
+  note: 'Ergänzung KR-lomo: Jahre Sport 1935, Lubitel 1950 (ru.wikipedia; Gantt bisher 1949), LC-A 1984 (en.wikipedia; ru 1983) nun belegt; ru.wikipedia: GOMZ bis 1962 (Fußnote), camera-wiki: bis 1966.
+    Eintrag bleibt doubt wegen Namen/Ende LC-A.'
+  lens_from: 1925
+  lens_to: 2005
+  camera_from: 1925
+  camera_to: 2005
+  lens_note: Objektive (u. a. T-43, Industar) für eigene Kameras; heute nur noch Wissenschafts-/Militär-/Kinooptik; Ende geschätzt. https://en.wikipedia.org/wiki/LOMO
+  camera_note: 'Kameras ab 1925 (Wiederaufnahme), GOMZ-Plattenkameras Fotokor ab 1930, Smena/Lubitel/LC-A bis Anfang der 1990er; LC-A-Ende 2005 geschätzt. Namen: GOMZ bis 1962/1966. https://ru.wikipedia.org/wiki/Фотоаппаратура_ЛОМО'
+  photo_doubt: true
+- id: wollensak
+  name: Wollensak
+  country: US
+  place: Rochester, New York
+  segments:
+  - from: 1899
+    to: 1958
+    name: Wollensak Optical Co.
+  - from: 1958
+    to: 1960
+    name: Wollensak (Revere)
+  - from: 1960
+    to: 1972
+    name: Revere-Wollensak (3M)
+  events:
+  - year: 1906
+    label: Kauf der Rochester Lens Co. (Royal Anastigmat)
+    type: event
+  - year: 1899
+    label: Objektive und Verschlüsse
+    type: event
+  - year: 1912
+    label: Betax-Verschluss (Patent)
+    type: event
+  - year: 1960
+    label: 3M übernimmt Revere
+    type: event
+  - year: 1972
+    label: Schließung
+    type: event
+  people:
+  - name: Andrew Wollensak
+    from: 1899
+    to: 1920
+  relations:
+  - to: graflex
+    year: 1940
+    kind: Partner
+    label: Rapax-Verschlüsse/Optar für Graflex
+  sources:
+  - https://camera-wiki.org/wiki/Wollensak
+  - https://en.wikipedia.org/wiki/Wollensak
+  doubt: true
+  note: Revere-Übernahme nur „1950er“ belegt (1958 geschätzt). 1974 Anson Instruments, 2001 geschlossen (nicht mehr photographisch). Personenzeitraum geschätzt.
+  lens_from: 1899
+  lens_to: 1972
+  camera_from: null
+  camera_to: null
+  lens_note: 'Objektive ab 1899 (Wikipedia: 1902) bis 1972. https://camera-wiki.org/wiki/Wollensak'
+  camera_note: Keine Fotokameras (nur Kinokameras via Revere, ausgeklammert).
+  photo_doubt: true
+- id: kern
+  name: Kern
+  country: CH
+  place: Aarau
+  segments:
+  - from: 1819
+    to: 1988
+    name: Kern & Co., Aarau
+  - from: 1988
+    to: 1990
+    name: Kern (Wild Leitz)
+  - from: 1990
+    to: 1991
+    name: Leica Aarau
+  events:
+  - year: 1924
+    label: erste photographische Produkte
+    type: event
+  - year: 1944
+    label: Switar für Alpa
+    type: lens
+  - year: 1991
+    label: Schließung
+    type: event
+  people:
+  - name: Jakob Kern
+    from: 1819
+    to: 1867
+  relations:
+  - to: leitz
+    year: 1988
+    kind: Übernahme
+    label: Wild Leitz übernimmt Kern
+  sources:
+  - https://en.wikipedia.org/wiki/Kern_%26_Co.
+  - https://camera-wiki.org/wiki/Kern
+  doubt: true
+  note: Jahr der Alpa-Switar (1944) geschätzt; Jakob Kerns Zeitraum geschätzt.
+  nonoptical_start: true
+  nonoptical_note: 1819 als Werkstatt für Reißzeuge und Präzisionsinstrumente gegründet.
+  lens_from: 1924
+  lens_to: 1975
+  camera_from: 1920
+  camera_to: 1933
+  lens_note: Photographisch ab 1924, Objektive für Paillard-Bolex und Alpa bis in die 1970er (Ende geschätzt). https://camera-wiki.org/wiki/Kern
+  camera_note: '11 Kameras im Kamera-Register (Rollfilm-/Plattenkameras „Bijou“, „Rollka“, „Simplit“, „Sport“, „Precision“, Stereo), 1920–1933; camera-wiki: photographische Produkte 1924–1936. Jahre je
+    Modell nur aus dem Register.'
+  photo_doubt: true
+- id: tamron
+  name: Tamron
+  country: JP
+  place: Saitama
+  segments:
+  - from: 1950
+    to: 1970
+    name: Taisei Kōgaku (Taisei Optical)
+  - from: 1970
+    to: null
+    name: Tamron Co., Ltd.
+  events:
+  - year: 1950
+    label: Gründung (Kamera- und Fernglaslinsen)
+    type: event
+  - year: 1995
+    label: 75 % an Bronica
+    type: event
+  - year: 1998
+    label: Bronica eingegliedert
+    type: event
+  - year: 2026
+    label: Sony-Übernahmeangebot
+    type: event
+  people: []
+  relations:
+  - to: zenza-bronica
+    year: 1998
+    kind: Übernahme
+    label: Tamron gliedert Bronica ein
+  - to: sony
+    year: 2026
+    kind: Übernahme
+    label: Sony bietet Übernahme an (Juli 2026)
+  sources:
+  - https://en.wikipedia.org/wiki/Tamron
+  doubt: false
+  note: Ausgang des Sony-Angebots nicht geprüft.
+  lens_from: 1950
+  lens_to: ongoing
+  camera_from: 1998
+  camera_to: 2005
+  lens_note: Objektive seit 1950. https://en.wikipedia.org/wiki/Tamron
+  camera_note: Nur Bronica-Mittelformat (1995/98 bis zum Bronica-Ende 2005). https://en.wikipedia.org/wiki/Tamron
+  photo_doubt: true
+  mount_lines: true
+  third_party: true
+- id: kowa
+  name: Kowa
+  country: JP
+  place: Nagoya
+  segments:
+  - from: 1894
+    to: null
+    name: Hattori-Textilhandel, später Kowa Co.
+  events:
+  - year: 1948
+    label: Marke Prominar (Projektionsobjektive)
+    type: lens
+  - year: 1954
+    label: Kalloflex
+    type: camera
+  - year: 1955
+    label: Kallowide (erste 35-mm-Kamera)
+    type: camera
+  - year: 1960
+    label: erste Kleinbild-SLR
+    type: camera
+  - year: 1963
+    label: Kowa H (Programmautomatik-SLR)
+    type: camera
+  - year: 1968
+    label: Kowa Six
+    type: camera
+  - year: 1974
+    label: Kowa Super 66
+    type: camera
+  - year: 1978
+    label: Ende der Kamerafertigung
+    type: event
+  people: []
+  relations: []
+  sources:
+  - https://en.wikipedia.org/wiki/Kowa_(company)
+  - https://camera-wiki.org/wiki/Kowa
+  - https://ja.wikipedia.org/wiki/興和のカメラ製品一覧
+  doubt: true
+  note: Namensentwicklung der Firma nicht geprüft, daher ein Segment.
+  nonoptical_start: true
+  nonoptical_note: 1894 als Faser-/Textilgroßhändler gegründet; heute auch Pharma und Chemie.
+  lens_from: 1954
+  lens_to: 1978
+  camera_from: 1954
+  camera_to: 1978
+  lens_note: Prominar-Objektive mit den Kameras; spätere MFT-Objektive nicht geprüft. https://camera-wiki.org/wiki/Kowa
+  camera_note: Kameras 1954 (Kalloflex) bis 1978 (Rückzug aus dem Kamerabau); Kowa Six 1968–1974+ (ja.wikipedia, camera-wiki). Spektiv-Digitalkamera TD-1 2005 Grenzfall.
+  photo_doubt: true
+- id: isco
+  name: Isco Göttingen
+  country: DE
+  place: Göttingen
+  segments:
+  - from: 1936
+    to: 1945
+    name: Isco (Jos. Schneider Optik), Göttingen
+  - from: 1945
+    to: 1953
+    name: Optische Werke Göttingen
+  - from: 1953
+    to: 2009
+    name: Isco-Optic
+  - from: 2009
+    to: null
+    name: Schneider-Kreuznach Isco Division
+  events:
+  - year: 1936
+    label: Gründung, Xenon für Luftbildkameras
+    type: event
+  - year: 1953
+    label: Name Isco wieder geführt
+    type: event
+  - year: 1955
+    label: Objektive für Balda, Franka, Wirgin
+    type: event
+  people: []
+  relations:
+  - to: schneider-kreuznach
+    year: 1936
+    kind: Ausgründung
+    label: Schneider gründet Isco
+  - to: schneider-kreuznach
+    year: 2009
+    kind: Fusion
+    label: Isco wird Schneider-Kreuznach Isco Division
+  sources:
+  - https://camera-wiki.org/wiki/Isco
+  doubt: true
+  note: 'Segmentgrenze 1945 geschätzt (camera-wiki: Name Isco bis 1953 nicht nutzbar).'
+  lens_from: 1936
+  lens_to: 1975
+  camera_from: null
+  camera_to: null
+  lens_note: Aufnahmeobjektive ab 1936, Kameraobjektive in den 1950ern; danach v. a. Projektion. Ende geschätzt. https://camera-wiki.org/wiki/Isco
+  camera_note: Keine Kameras.
+  photo_doubt: true
+  mount_lines: true
+  third_party: true
+- id: boyer
+  name: Boyer
+  country: FR
+  place: Paris
+  segments:
+  - from: 1895
+    to: 1972
+    name: Établissements Boyer (A. Boyer)
+  - from: 1972
+    to: 1982
+    name: Boyer nach Konkurs und Übernahme
+  events:
+  - year: 1895
+    label: Gründung durch Antoine Boyer
+    type: event
+  - year: 1972
+    label: Konkurs, Übernahme
+    type: event
+  - year: 1982
+    label: endgültige Schließung
+    type: event
+  people:
+  - name: Antoine Boyer
+    from: 1895
+    to: 1930
+  relations: []
+  sources:
+  - https://camera-wiki.org/wiki/Boyer
+  doubt: true
+  note: Konkurs „Anfang der 1970er“ (1972 geschätzt). Objektivnamen (Saphir, Beryl, Topaz …) ohne belegte Jahre. Personenzeitraum geschätzt.
+  lens_from: 1895
+  lens_to: 1982
+  camera_from: null
+  camera_to: null
+  lens_note: Objektive (Saphir u. a.) 1895–1982. https://camera-wiki.org/wiki/Boyer
+  camera_note: Keine Kameras belegt.
+  photo_doubt: true
+- id: carl-zeiss-oberkochen
+  name: Carl Zeiss (Oberkochen)
+  country: DE
+  place: Oberkochen
+  mount_lines: true   # je Bajonett eine Zeile + „unsicher“ (Nutzer 06.12.2026)
+  segments:
+  - from: 1946
+    to: 1947
+    name: Opton Optische Werke Oberkochen
+  - from: 1947
+    to: 1953
+    name: Zeiss-Opton Optische Werke Oberkochen
+  - from: 1953
+    to: 2004
+    name: Carl Zeiss (Oberkochen)
+  - from: 2004
+    to: null
+    name: Carl Zeiss AG
+  events:
+  - year: 1946
+    label: Neugründung in Oberkochen durch aus Jena mitgenommene Mitarbeiter (US-Besatzung)
+    type: event
+    important: true
+  - year: 1991
+    label: Aufspaltung VEB Carl Zeiss Jena; Carl Zeiss Jena GmbH zu Oberkochen (1995 ganz), Photo-Objektive nur noch aus Oberkochen
+    type: event
+  - year: 1958
+    label: Objektive für Contarex
+    type: lens
+  - year: 1957
+    label: Planar/Sonnar/Distagon für Hasselblad 500C
+    type: lens
+    important: true
+  - year: 1975
+    label: Objektive für Contax/Yashica (Fertigung teils bei Yashica/Kyocera)
+    type: lens
+  - year: 2004
+    label: ZM-Objektive (Leica M, Fertigung Cosina)
+    type: lens
+  - year: 2013
+    label: Otus 55 mm f/1.4
+    type: lens
+    important: true
+  - year: 2015
+    label: Batis und Loxia (Sony E)
+    type: lens
+  relations:
+  - to: carl-zeiss-jena
+    year: 1991
+    kind: Fusion
+    label: Wiedervereinigung der beiden Zeiss-Firmen
+  lens_from: 1950
+  lens_to: ongoing
+  lens_note: Photographische Objektive ab etwa 1950 (Contax-S/Contarex-, Hasselblad-, Rollei-Objektive), ab 2004 ZM/ZF/ZE, Otus, Batis, Loxia.
+  notes: 'Web-geprüft 30.11.2026 (de.wikipedia Carl Zeiss AG): Opton ab 1.8.1946, Zeiss-Opton 1947, AG 2004. Übergang Zeiss-Opton → Carl Zeiss 1953 ⚠ (Jahr nur aus der Ereignisliste).'
+  doubt: true

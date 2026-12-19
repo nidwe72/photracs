@@ -1,0 +1,35 @@
+tanaka-tanar-50mm-f1.9-1959:
+  thelensdb:
+    date: '2026-12-06'
+    name: Tanaka Kogaku TANAR 50mm F/1.9 LSM
+    url: https://thelensdb.com/lenses/tanaka-kogaku-tanar-50mm-f19-lsm-1959
+    used_usd: $278
+    variant: false
+tanaka-tanar-50mm-f2-hc-1956:
+  thelensdb:
+    date: '2026-12-06'
+    name: Tanaka Kogaku TANAR 50mm F/2 H.C. LSM
+    url: https://thelensdb.com/lenses/tanaka-kogaku-tanar-50mm-f2-hc-lsm-1956
+    used_usd: $80–$375
+    variant: false
+tanaka-tanar-50mm-f2.8-1954:
+  thelensdb:
+    date: '2026-12-06'
+    name: Tanaka Kogaku TANAR 50mm F/2.8 LSM
+    url: https://thelensdb.com/lenses/tanaka-kogaku-tanar-50mm-f28-lsm-1954
+    used_usd: $69–$180
+    variant: false
+tanaka-tanar-50mm-f3.5-1952:
+  thelensdb:
+    date: '2026-12-06'
+    name: Tanaka Kogaku TANAR 50mm F/3.5 LSM
+    url: https://thelensdb.com/lenses/tanaka-kogaku-tanar-50mm-f35-lsm-1952
+    used_usd: $69
+    variant: false
+tanaka-tele-tanar-135mm-f3.5-1956:
+  thelensdb:
+    date: '2026-12-06'
+    name: Tanaka Kogaku Tele-Tanar 135mm F/3.5 C
+    url: https://thelensdb.com/lenses/tanaka-kogaku-tele-tanar-135mm-f35-c-lsm-1956
+    used_usd: $39–$100
+    variant: false

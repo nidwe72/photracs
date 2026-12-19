@@ -1,0 +1,952 @@
+fix-f-zuiko-35mm-f2.8-1979:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus Zuiko 35mm F/2.8
+    url: https://thelensdb.com/lenses/olympus-zuiko-35mm-f-2-8
+    used_usd: $80–$140
+    variant: false
+fix-zuiko-35mm-f2.8-1997:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus 35mm F/2.8 (mju II)
+    url: https://thelensdb.com/lenses/olympus-35mm-f-2-8-mju-ii
+    used_usd: $299–$459
+    variant: false
+fix-zuiko-35mm-f3.5-1991:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus 35mm F/3.5
+    url: https://thelensdb.com/lenses/olympus-35mm-f-3-5
+    used_usd: $158
+    variant: false
+fix-zuiko-40mm-f3.5-1948:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus ZUIKO C. 40mm F/3.5 for Exakta
+    url: https://thelensdb.com/lenses/olympus-zuiko-c-40mm-f35-for-exakta-sn-62xxx
+    used_usd: $100
+    variant: false
+ftl-f-zuiko-auto-s-50mm-f1.8-1971:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus F.Zuiko Auto-S 50mm F/1.8 for FTL
+    url: https://thelensdb.com/lenses/olympus-fzuiko-auto-s-50mm-f18-for-ftl-1970
+    used_usd: $25–$89
+    variant: false
+ltm-zuiko-c-40mm-f2.8-1950:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus ZUIKO C. 40mm F/2.8 LSM
+    url: https://thelensdb.com/lenses/olympus-zuiko-c-40mm-f28-lsm-1950
+    used_usd: $613
+    variant: false
+mzd-100-400mm-f5-6.3-is-2020:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko Digital ED 100-400mm F5.0-6.3 IS
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-digital-ed-100-400mm-f5-0-6-3-is
+    used_usd: $674–$845
+    variant: false
+mzd-12-100mm-f4-is-pro-2016:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko Digital ED 12-100mm F4.0 IS Pro
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-digital-ed-12-100mm-f4-0-is-pro
+    used_usd: $700–$917
+    variant: false
+mzd-12-200mm-f3.5-6.3-2019:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko Digital ED 12-200mm F3.5-6.3
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-digital-ed-12-200mm-f3-5-6-3
+    used_usd: $499–$664
+    variant: false
+mzd-12-40mm-f2.8-pro-2013:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko Digital ED 12-40mm F2.8 Pro
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-digital-ed-12-40mm-f2-8-pro
+    used_usd: $380–$469
+    variant: false
+mzd-12-45mm-f4-pro-2020:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko Digital ED 12-45mm F4 Pro
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-digital-ed-12-45mm-f4-pro
+    used_usd: $310–$419
+    variant: false
+mzd-12-50mm-f3.5-6.3-ez-2011:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko Digital ED 12-50mm 1:3.5-6.3 EZ
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-digital-ed-12-50mm-1-3-5-6-3-ez
+    used_usd: $120–$160
+    variant: false
+mzd-12mm-f2-2011:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko Digital ED 12mm 1:2
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-digital-ed-12mm-1-2
+    used_usd: $221–$300
+    variant: false
+mzd-14-150mm-f4-5.6-2010:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko Digital ED 14-150mm F4-5.6 II
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-digital-ed-14-150mm-f4-5-6-ii
+    used_usd: $190–$320
+    variant: true
+mzd-14-42mm-f3.5-5.6-2009:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko Digital ED 14-42mm 1:3.5-5.6
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-digital-ed-14-42mm-1-3-5-5-6
+    used_usd: $11–$75
+    variant: false
+mzd-14-42mm-f3.5-5.6-ez-2014:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko Digital ED 14-42mm F3.5-5.6 EZ
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-digital-ed-14-42mm-f3-5-5-6-ez
+    used_usd: $103–$151
+    variant: false
+mzd-14-42mm-f3.5-5.6-ii-2010:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko Digital 14-42mm 1:3.5-5.6 II R
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-digital-14-42mm-1-3-5-5-6-ii-r
+    used_usd: $69–$100
+    variant: false
+mzd-150-400mm-f4.5-tc-is-pro-2020:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko Digital ED 150-400mm F4.5 TC 1.25x IS PRO
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-digital-ed-150-400mm-f4-5-tc-1-25x-is-pro
+    used_usd: $4,989–$5,935
+    variant: false
+mzd-17mm-f1.2-pro-2017:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko Digital ED 17mm F1.2 Pro
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-digital-ed-17mm-f1-2-pro
+    used_usd: $600–$896
+    variant: false
+mzd-17mm-f1.8-2012:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko Digital 17mm F1.8
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-digital-17mm-f1-8
+    used_usd: $230–$337
+    variant: false
+mzd-17mm-f2.8-2009:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko Digital 17mm 1:2.8 Pancake
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-digital-17mm-1-2-8-pancake
+    used_usd: $117–$144
+    variant: false
+mzd-25mm-f1.2-pro-2016:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko Digital ED 25mm F1.2 Pro
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-digital-ed-25mm-f1-2-pro
+    used_usd: $550–$745
+    variant: false
+mzd-25mm-f1.8-2014:
+  thelensdb:
+    date: '2026-12-05'
+    name: OM System M.Zuiko Digital 25mm F1.8 II
+    url: https://thelensdb.com/lenses/om-system-m-zuiko-digital-25mm-f1-8-ii
+    used_usd: $269–$380
+    variant: true
+mzd-300mm-f4-is-pro-2016:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko Digital 300mm F4 IS Pro
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-digital-300mm-f4-is-pro
+    used_usd: $1,500–$1,950
+    variant: false
+mzd-30mm-f3.5-macro-2016:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko Digital ED 30mm F3.5 Macro
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-digital-ed-30mm-f3-5-macro
+    used_usd: $158–$200
+    variant: false
+mzd-40-150mm-f2.8-pro-2014:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko Digital ED 40-150mm F2.8 Pro
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-digital-ed-40-150mm-f2-8-pro
+    used_usd: $744–$900
+    variant: false
+mzd-40-150mm-f4-5.6-2010:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko Digital ED 40-150mm 1:4-5.6
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-digital-ed-40-150mm-1-4-5-6
+    used_usd: $56–$100
+    variant: false
+mzd-45mm-f1.2-pro-2017:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko Digital ED 45mm F1.2 Pro
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-digital-ed-45mm-f1-2-pro
+    used_usd: $617–$800
+    variant: false
+mzd-45mm-f1.8-2011:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko Digital 45mm F1.8
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-digital-45mm-f1-8
+    used_usd: $149–$230
+    variant: false
+mzd-60mm-f2.8-macro-2012:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko Digital ED 60mm F2.8 Macro
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-digital-ed-60mm-f2-8-macro
+    used_usd: $275–$398
+    variant: false
+mzd-7-14mm-f2.8-pro-2015:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko Digital ED 7-14mm F2.8 PRO
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-digital-ed-7-14mm-f2-8-pro
+    used_usd: $350–$600
+    variant: false
+mzd-75-300mm-f4.8-6.7-2010:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko ED 75-300mm 1:4.8-6.7 II
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-ed-75-300mm-1-4-8-6-7-ii
+    used_usd: $280–$340
+    variant: false
+mzd-75mm-f1.8-2012:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko Digital ED 75mm F1.8
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-digital-ed-75mm-f1-8
+    used_usd: $417–$536
+    variant: false
+mzd-8mm-f1.8-fisheye-pro-2015:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko Digital ED 8mm F1.8 Fisheye PRO
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-digital-ed-8mm-f1-8-fisheye-pro
+    used_usd: $475–$675
+    variant: false
+mzd-9-18mm-f4-5.6-2010:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus M.Zuiko Digital ED 9-18mm F4.0-5.6
+    url: https://thelensdb.com/lenses/olympus-m-zuiko-digital-ed-9-18mm-f4-0-5-6
+    used_usd: $176–$270
+    variant: false
+mzd-bcl-15mm-f8-2012:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus Body Cap Lens 15mm F8.0
+    url: https://thelensdb.com/lenses/olympus-body-cap-lens-15mm-f8-0
+    used_usd: $65–$95
+    variant: false
+mzd-bcl-9mm-f8-fisheye-2014:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus 9mm F8 Fish-Eye Body Cap Lens
+    url: https://thelensdb.com/lenses/olympus-9mm-f8-fish-eye-body-cap-lens
+    used_usd: $69–$94
+    variant: false
+om-s-zuiko-auto-zoom-35-70mm-f3.5-4.8-1997:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM S ZUIKO Auto-Zoom 35-70mm F/3.5-4.8
+    url: https://thelensdb.com/lenses/olympus-om-s-zuiko-auto-zoom-35-70mm-f35-48-1997
+    used_usd: $40–$87
+    variant: false
+om-zuiko-af-macro-50mm-f2.8-1987:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus AF 50mm F/2.8 Macro
+    url: https://thelensdb.com/lenses/olympus-af-50mm-f28-macro-1987
+    used_usd: $15–$200
+    variant: false
+om-zuiko-af-zoom-28-85mm-f3.5-4.5-1987:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus AF 28-85mm F/3.5-4.5 Close Focus
+    url: https://thelensdb.com/lenses/olympus-af-28-85mm-f35-45-close-focus-1987
+    used_usd: $20–$35
+    variant: false
+om-zuiko-af-zoom-35-105mm-f3.5-4.5-1987:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus AF 35-105mm F/3.5-4.5 Close Focus
+    url: https://thelensdb.com/lenses/olympus-af-35-105mm-f35-45-close-focus-1987
+    used_usd: $40–$100
+    variant: false
+om-zuiko-af-zoom-70-210mm-f3.5-4.5-1986:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus AF 70-210mm F/3.5-4.5 Close Focus
+    url: https://thelensdb.com/lenses/olympus-af-70-210mm-f35-45-close-focus-1986
+    used_usd: $20–$30
+    variant: false
+om-zuiko-auto-fisheye-16mm-f3.5-1975:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM Zuiko Auto-Fisheye 16mm F/3.5
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-auto-fisheye-16mm-f35-1972
+    used_usd: $250–$470
+    variant: false
+om-zuiko-auto-fisheye-8mm-f2.8-1977:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM Zuiko Auto-Fisheye 8mm F/2.8
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-auto-fisheye-8mm-f28-1972
+    used_usd: $1,200
+    variant: false
+om-zuiko-auto-macro-135mm-f4.5-1980:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM ZUIKO [MC] Auto-Macro 135mm F/4.5
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-mc-auto-macro-135mm-f45-1980
+    used_usd: $75–$190
+    variant: false
+om-zuiko-auto-macro-20mm-f2-1985:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM ZUIKO Auto-Macro 20mm F/2
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-auto-macro-20mm-f2-1983
+    used_usd: $197–$508
+    variant: false
+om-zuiko-auto-macro-38mm-f2.8-1985:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM ZUIKO Auto-Macro 38mm F/2.8
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-auto-macro-38mm-f28-1983
+    used_usd: $150–$275
+    variant: false
+om-zuiko-auto-macro-50mm-f2-1985:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM Zuiko Auto-Macro 50mm F/2
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-auto-macro-50mm-f2-1985
+    used_usd: $200–$440
+    variant: false
+om-zuiko-auto-macro-50mm-f3.5-1972:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM Zuiko [MC] Auto-Macro 50mm F/3.5
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-mc-auto-macro-50mm-f35-1972
+    used_usd: $38–$111
+    variant: false
+om-zuiko-auto-macro-90mm-f2-1986:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM Zuiko Auto-Macro 90mm F/2
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-auto-macro-90mm-f2-1986
+    used_usd: $429–$588
+    variant: false
+om-zuiko-auto-s-40mm-f2-1984:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM Zuiko Auto-S 40mm F/2
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-auto-s-40mm-f2-1983
+    used_usd: $416–$880
+    variant: false
+om-zuiko-auto-s-50mm-f1.2-1978:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM Zuiko Auto-S 50mm F/1.2
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-auto-s-50mm-f12-1982
+    used_usd: $350–$505
+    variant: false
+om-zuiko-auto-s-50mm-f1.4-1972:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus G.Zuiko Auto-S 50mm F/1.4 for FTL
+    url: https://thelensdb.com/lenses/olympus-gzuiko-auto-s-50mm-f14-for-ftl-1970
+    used_usd: $70–$162
+    variant: false
+om-zuiko-auto-s-50mm-f1.8-1972:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM F.Zuiko Auto-S 50mm F/1.8
+    url: https://thelensdb.com/lenses/olympus-om-fzuiko-auto-s-50mm-f18-1972
+    used_usd: $30–$110
+    variant: false
+om-zuiko-auto-s-55mm-f1.2-1972:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM G.Zuiko Auto-S 55mm F/1.2
+    url: https://thelensdb.com/lenses/olympus-om-gzuiko-auto-s-55mm-f12-1974
+    used_usd: $200–$330
+    variant: false
+om-zuiko-auto-t-1000mm-f11-1973:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM E.Zuiko [MC] Auto-T 1000mm F/11
+    url: https://thelensdb.com/lenses/olympus-om-ezuiko-mc-auto-t-1000mm-f11-1972
+    used_usd: $600–$713
+    variant: false
+om-zuiko-auto-t-100mm-f2-1982:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM Zuiko Auto-T 100mm F/2
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-auto-t-100mm-f2-1980
+    used_usd: $395–$1,100
+    variant: false
+om-zuiko-auto-t-100mm-f2.8-1972:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM E.Zuiko [MC] Auto-T 100mm F/2.8
+    url: https://thelensdb.com/lenses/olympus-om-ezuiko-mc-auto-t-100mm-f28-1972
+    used_usd: $80–$200
+    variant: false
+om-zuiko-auto-t-135mm-f2.8-1972:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM E.Zuiko (MC) Auto-T 135mm F/2.8
+    url: https://thelensdb.com/lenses/olympus-om-ezuiko-auto-t-135mm-f28
+    used_usd: $75–$180
+    variant: false
+om-zuiko-auto-t-135mm-f3.5-1972:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM E.Zuiko [MC] Auto-T 135mm F/3.5
+    url: https://thelensdb.com/lenses/olympus-om-ezuiko-mc-auto-t-135mm-f35-1972
+    used_usd: $35–$85
+    variant: false
+om-zuiko-auto-t-180mm-f2-1988:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM Zuiko Auto-T 180mm F/2
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-auto-t-180mm-f2
+    used_usd: $3,450–$3,900
+    variant: false
+om-zuiko-auto-t-180mm-f2.8-1981:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM Zuiko Auto-T 180mm F/2.8 [MC]
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-auto-t-180mm-f28-mc-1978
+    used_usd: $130–$312
+    variant: false
+om-zuiko-auto-t-200mm-f4-1972:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM E.Zuiko (MC) Auto-T 200mm F/4
+    url: https://thelensdb.com/lenses/olympus-om-ezuiko-auto-t-200mm-f4
+    used_usd: $39–$80
+    variant: false
+om-zuiko-auto-t-200mm-f5-1975:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM F.Zuiko [MC] Auto-T 200mm F/5
+    url: https://thelensdb.com/lenses/olympus-om-fzuiko-mc-auto-t-200mm-f5-1972
+    used_usd: $45–$100
+    variant: false
+om-zuiko-auto-t-250mm-f2-1983:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM Zuiko Auto-T 250mm F/2
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-auto-t-250mm-f2-1983
+    used_usd: $7,500
+    variant: false
+om-zuiko-auto-t-300mm-f4.5-1972:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM F.Zuiko Auto-T 300mm F/4.5 [MC]
+    url: https://thelensdb.com/lenses/olympus-om-fzuiko-auto-t-300mm-f45-mc-1972
+    used_usd: $100–$170
+    variant: false
+om-zuiko-auto-t-350mm-f2.8-1983:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM Zuiko Auto-T 350mm F/2.8
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-auto-t-350mm-f28-1983
+    used_usd: $1,500–$2,940
+    variant: false
+om-zuiko-auto-t-400mm-f6.3-1973:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM Zuiko (MC) Auto-T 400mm F/6.3
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-auto-t-400mm-f63-1971
+    used_usd: $225–$510
+    variant: false
+om-zuiko-auto-t-600mm-f6.5-1973:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM F.Zuiko (MC) Auto-T 600mm F/6.5
+    url: https://thelensdb.com/lenses/olympus-om-fzuiko-auto-t-600mm-f65
+    used_usd: $345–$500
+    variant: false
+om-zuiko-auto-t-85mm-f2-1972:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM F.Zuiko Auto-T 85mm F/2
+    url: https://thelensdb.com/lenses/olympus-om-fzuiko-auto-t-85mm-f2
+    used_usd: $180–$430
+    variant: false
+om-zuiko-auto-t-85mm-f2-1979:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM Zuiko [MC] Auto-T 85mm F/2
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-mc-auto-t-85mm-f2-1979
+    used_usd: $238–$450
+    variant: false
+om-zuiko-auto-w-18mm-f3.5-1978:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM Zuiko (MC) 18mm F/3.5
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-18mm-f35-1972
+    used_usd: $233–$1,200
+    variant: false
+om-zuiko-auto-w-21mm-f2-1978:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM Zuiko (MC) Auto-W 21mm F/2
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-auto-w-21mm-f2-1977
+    used_usd: $1,426–$2,500
+    variant: false
+om-zuiko-auto-w-21mm-f3.5-1972:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM G.Zuiko [MC] Auto-W 21mm F/3.5
+    url: https://thelensdb.com/lenses/olympus-om-gzuiko-mc-auto-w-21mm-f35-1972
+    used_usd: $220–$330
+    variant: false
+om-zuiko-auto-w-24mm-f2-1974:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM Zuiko [MC] Auto-W 24mm F/2
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-mc-auto-w-24mm-f2-1972
+    used_usd: $250–$900
+    variant: false
+om-zuiko-auto-w-24mm-f2.8-1972:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM H.Zuiko [MC] Auto-W 24mm F/2.8
+    url: https://thelensdb.com/lenses/olympus-om-hzuiko-mc-auto-w-24mm-f28-1972
+    used_usd: $50–$160
+    variant: false
+om-zuiko-auto-w-28mm-f2-1977:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM Zuiko (MC) Auto-W 28mm F/2
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-auto-w-28mm-f2-1972
+    used_usd: $200–$430
+    variant: false
+om-zuiko-auto-w-28mm-f2.8-1977:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus AF 28mm F/2.8
+    url: https://thelensdb.com/lenses/olympus-af-28mm-f28-1986
+    used_usd: $11–$59
+    variant: true
+om-zuiko-auto-w-28mm-f3.5-1972:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus G.Zuiko Auto-W 28mm F/3.5 for FTL
+    url: https://thelensdb.com/lenses/olympus-gzuiko-auto-w-28mm-f35-for-ftl-1970
+    used_usd: $55–$81
+    variant: false
+om-zuiko-auto-w-35mm-f2-1976:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM Zuiko [MC] Auto-W 35mm F/2
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-mc-auto-w-35mm-f2-1972
+    used_usd: $90–$295
+    variant: false
+om-zuiko-auto-w-35mm-f2.8-1972:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM G.Zuiko (MC) Auto-W 35mm F/2.8
+    url: https://thelensdb.com/lenses/olympus-om-gzuiko-auto-w-35mm-f28
+    used_usd: $95–$140
+    variant: false
+om-zuiko-auto-zoom-100-200mm-f5-1977:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM S ZUIKO Auto-Zoom 100-200mm F/5
+    url: https://thelensdb.com/lenses/olympus-om-s-zuiko-auto-zoom-100-200mm-f5-1983
+    used_usd: $20–$65
+    variant: false
+om-zuiko-auto-zoom-28-48mm-f4-1983:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM S ZUIKO Auto-Zoom 28-48mm F/4
+    url: https://thelensdb.com/lenses/olympus-om-s-zuiko-auto-zoom-28-48mm-f4-1983
+    used_usd: $75–$117
+    variant: false
+om-zuiko-auto-zoom-35-105mm-f3.5-4.5-1983:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM Zuiko Auto 35-105mm F/3.5-4.5
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-auto-35-105mm-f35-45-1982
+    used_usd: $40–$100
+    variant: false
+om-zuiko-auto-zoom-35-70mm-f3.5-4.5-1986:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus PF 35-70mm F/3.5-4.5 Close Focus
+    url: https://thelensdb.com/lenses/olympus-pf-35-70mm-f35-45-close-focus-1988
+    used_usd: $30–$94
+    variant: false
+om-zuiko-auto-zoom-35-70mm-f3.6-1977:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM ZUIKO MC Auto-Zoom 35-70mm F/3.6
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-mc-auto-zoom-35-70mm-f36-1975
+    used_usd: $70–$170
+    variant: false
+om-zuiko-auto-zoom-35-70mm-f4-1983:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM S Zuiko Auto-Zoom 35-70mm F/4
+    url: https://thelensdb.com/lenses/olympus-om-s-zuiko-auto-zoom-35-70mm-f4
+    used_usd: $40–$105
+    variant: false
+om-zuiko-auto-zoom-35-80mm-f2.8-1988:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM ZUIKO Auto-Zoom 35-80mm F/2.8
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-auto-zoom-35-80mm-f28
+    used_usd: $645–$850
+    variant: false
+om-zuiko-auto-zoom-50-250mm-f5-1983:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM Zuiko Auto 50-250mm F/5
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-auto-50-250mm-f5-1985
+    used_usd: $37
+    variant: false
+om-zuiko-auto-zoom-65-200mm-f4-1983:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM ZUIKO Auto-Zoom 65-200mm F/4
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-auto-zoom-65-200mm-f4-1983
+    used_usd: $21–$69
+    variant: false
+om-zuiko-auto-zoom-70-210mm-f4.5-5.6-1986:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM S ZUIKO Auto-Zoom 70-210mm F/4.5-5.6
+    url: https://thelensdb.com/lenses/olympus-om-s-zuiko-auto-zoom-70-210mm-f45-56-1997
+    used_usd: $18–$99
+    variant: false
+om-zuiko-auto-zoom-75-150mm-f4-1975:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM ZUIKO Auto-Zoom 75-150mm F/4
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-auto-zoom-75-150mm-f4-1972
+    used_usd: $22–$95
+    variant: false
+om-zuiko-auto-zoom-85-250mm-f5-1975:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM Zuiko MC Auto 85-250mm F/5
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-mc-auto-85-250mm-f5-1979
+    used_usd: $37–$185
+    variant: false
+om-zuiko-macro-80mm-f4-1972:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM Zuiko [MC] Auto-Macro 80mm F/4
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-mc-auto-macro-80mm-f4-1980
+    used_usd: $94–$170
+    variant: false
+om-zuiko-pf-50mm-f2-1988:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus PF 50mm F/2
+    url: https://thelensdb.com/lenses/olympus-pf-50mm-f2-1988
+    used_usd: $7–$30
+    variant: false
+om-zuiko-reflex-500mm-f8-1980:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus Zuiko Reflex 500mm F/8
+    url: https://thelensdb.com/lenses/olympus-zuiko-reflex-500mm-f8-1983
+    used_usd: $150–$230
+    variant: false
+om-zuiko-shift-24mm-f3.5-1977:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus OM Zuiko Shift 24mm F/3.5
+    url: https://thelensdb.com/lenses/olympus-om-zuiko-shift-24mm-f35-1983
+    used_usd: $399–$980
+    variant: false
+penf-d-zuiko-auto-s-38mm-f2.8-1965:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus D.Zuiko Auto-S 38mm F/2.8
+    url: https://thelensdb.com/lenses/olympus-dzuiko-auto-s-38mm-f28
+    used_usd: $100–$499
+    variant: false
+penf-e-zuiko-auto-macro-38mm-f3.5-1969:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus E.Zuiko Auto-Macro 38mm F/3.5
+    url: https://thelensdb.com/lenses/olympus-ezuiko-auto-macro-38mm-f35-1969
+    used_usd: $275–$370
+    variant: false
+penf-e-zuiko-auto-s-38mm-f2.8-1969:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus E.Zuiko Auto-S 38mm F/2.8
+    url: https://thelensdb.com/lenses/olympus-ezuiko-auto-s-38mm-f28-1969
+    used_usd: $430–$578
+    variant: false
+penf-e-zuiko-auto-t-100mm-f3.5-1963:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus E.Zuiko Auto-T 100mm F/3.5
+    url: https://thelensdb.com/lenses/olympus-ezuiko-auto-t-100mm-f35-1963
+    used_usd: $44–$130
+    variant: false
+penf-e-zuiko-auto-t-150mm-f4-1965:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus E.Zuiko Auto-T 150mm F/4
+    url: https://thelensdb.com/lenses/olympus-ezuiko-auto-t-150mm-f4-1964
+    used_usd: $44–$90
+    variant: false
+penf-e-zuiko-auto-w-25mm-f4-1963:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus E.Zuiko Auto-W 25mm F/4
+    url: https://thelensdb.com/lenses/olympus-ezuiko-auto-w-25mm-f4-1963
+    used_usd: $120–$182
+    variant: false
+penf-e-zuiko-t-250mm-f5-1966:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus E.Zuiko Auto-T 250mm F/5
+    url: https://thelensdb.com/lenses/olympus-ezuiko-t-250mm-f5
+    used_usd: $50–$180
+    variant: false
+penf-e-zuiko-t-400mm-f6.3-1966:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus E.Zuiko-T 400mm F/6.3
+    url: https://thelensdb.com/lenses/olympus-ezuiko-t-400mm-f63
+    used_usd: $225–$550
+    variant: false
+penf-f-zuiko-auto-s-38mm-f1.8-1963:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus F.Zuiko Auto-S 38mm F/1.8
+    url: https://thelensdb.com/lenses/olympus-fzuiko-auto-s-38mm-f18-1963
+    used_usd: $59–$130
+    variant: false
+penf-f-zuiko-auto-t-70mm-f2-1964:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus F.Zuiko Auto-T 70mm F/2
+    url: https://thelensdb.com/lenses/olympus-fzuiko-auto-t-70mm-f2-1963
+    used_usd: $470–$1,500
+    variant: false
+penf-g-zuiko-auto-s-40mm-f1.4-1965:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus G.ZUIKO Auto-S 40mm F/1.4
+    url: https://thelensdb.com/lenses/olympus-gzuiko-auto-s-40mm-f14-1963
+    used_usd: $100–$170
+    variant: false
+penf-g-zuiko-auto-t-60mm-f1.5-1964:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus G.Zuiko Auto-T 60mm F/1.5
+    url: https://thelensdb.com/lenses/olympus-gzuiko-auto-t-60mm-f15-1963
+    used_usd: $450–$1,200
+    variant: false
+penf-g-zuiko-auto-w-20mm-f3.5-1966:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus G.Zuiko Auto-W 20mm F/3.5
+    url: https://thelensdb.com/lenses/olympus-gzuiko-auto-w-20mm-f35
+    used_usd: $169–$320
+    variant: false
+penf-g-zuiko-auto-w-25mm-f2.8-1966:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus G.Zuiko Auto-W 25mm F/2.8
+    url: https://thelensdb.com/lenses/olympus-gzuiko-auto-w-25mm-f28
+    used_usd: $228–$350
+    variant: false
+penf-h-zuiko-auto-s-42mm-f1.2-1967:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus H.Zuiko Auto-S 42mm F/1.2
+    url: https://thelensdb.com/lenses/olympus-hzuiko-auto-s-42mm-f12-1967
+    used_usd: $280–$400
+    variant: false
+penf-zuiko-auto-zoom-50-90mm-f3.5-1963:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus Zuiko Auto-Zoom 50-90mm F/3.5
+    url: https://thelensdb.com/lenses/olympus-zuiko-auto-zoom-50-90mm-f35-1963
+    used_usd: $55–$100
+    variant: false
+penf-zuiko-zoom-100-200mm-f5-1966:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus Zuiko Zoom 100-200mm F/5
+    url: https://thelensdb.com/lenses/olympus-zuiko-zoom-100-200mm-f5
+    used_usd: $28–$149
+    variant: false
+zd-11-22mm-f2.8-3.5-2003:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus Zuiko Digital 11-22mm 1:2.8-3.5
+    url: https://thelensdb.com/lenses/olympus-zuiko-digital-11-22mm-1-2-8-3-5
+    used_usd: $117–$180
+    variant: false
+zd-12-60mm-f2.8-4-swd-2007:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus Zuiko Digital ED 12-60mm 1:2.8-4.0 SWD
+    url: https://thelensdb.com/lenses/olympus-zuiko-digital-ed-12-60mm-1-2-8-4-0-swd
+    used_usd: $185–$239
+    variant: false
+zd-14-35mm-f2-swd-2008:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus Zuiko Digital ED 14-35mm 1:2.0 SWD
+    url: https://thelensdb.com/lenses/olympus-zuiko-digital-ed-14-35mm-1-2-0-swd
+    used_usd: $800–$1,000
+    variant: false
+zd-14-42mm-f3.5-5.6-2006:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus Zuiko Digital ED 14-42mm 1:3.5-5.6
+    url: https://thelensdb.com/lenses/olympus-zuiko-digital-ed-14-42mm-1-3-5-5-6
+    used_usd: $40–$65
+    variant: false
+zd-14-45mm-f3.5-5.6-2004:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus Zuiko Digital 14-45mm F3.5-5.6
+    url: https://thelensdb.com/lenses/olympus-zuiko-digital-14-45mm-f3-5-5-6
+    used_usd: $25–$75
+    variant: false
+zd-14-54mm-f2.8-3.5-2003:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus Zuiko Digital 14-54mm 1:2.8-3.5 II
+    url: https://thelensdb.com/lenses/olympus-zuiko-digital-14-54mm-1-2-8-3-5-ii
+    used_usd: $125–$202
+    variant: true
+zd-150mm-f2-2004:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus Zuiko Digital ED 150mm 1:2.0
+    url: https://thelensdb.com/lenses/olympus-zuiko-digital-ed-150mm-1-2-0
+    used_usd: $925–$1,147
+    variant: false
+zd-17.5-45mm-f3.5-5.6-2005:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus Zuiko Digital 17.5-45mm 1:3.5-5.6
+    url: https://thelensdb.com/lenses/olympus-zuiko-digital-17-5-45mm-1-3-5-5-6
+    used_usd: $30–$49
+    variant: false
+zd-18-180mm-f3.5-6.3-2005:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus Zuiko Digital ED 18-180mm 1:3.5-6.3
+    url: https://thelensdb.com/lenses/olympus-zuiko-digital-ed-18-180mm-1-3-5-6-3
+    used_usd: $95–$177
+    variant: false
+zd-25mm-f2.8-2008:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus Zuiko Digital 25mm 1:2.8 Pancake
+    url: https://thelensdb.com/lenses/olympus-zuiko-digital-25mm-1-2-8-pancake
+    used_usd: $175–$230
+    variant: false
+zd-300mm-f2.8-2003:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus Zuiko Digital 300mm 1:2.8
+    url: https://thelensdb.com/lenses/olympus-zuiko-digital-300mm-1-2-8
+    used_usd: $1,387–$1,480
+    variant: false
+zd-35-100mm-f2-2005:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus Zuiko Digital ED 35-100mm 1:2.0
+    url: https://thelensdb.com/lenses/olympus-zuiko-digital-ed-35-100mm-1-2-0
+    used_usd: $618–$727
+    variant: false
+zd-35mm-f3.5-macro-2005:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus Zuiko Digital 35mm 1:3.5 Macro
+    url: https://thelensdb.com/lenses/olympus-zuiko-digital-35mm-1-3-5-macro
+    used_usd: $95–$122
+    variant: false
+zd-40-150mm-f3.5-4.5-2004:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus Zuiko Digital 40-150mm F3.5-4.5
+    url: https://thelensdb.com/lenses/olympus-zuiko-digital-40-150mm-f3-5-4-5
+    used_usd: $28–$65
+    variant: false
+zd-40-150mm-f4-5.6-2006:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus Zuiko Digital ED 40-150mm 1:4.0-5.6
+    url: https://thelensdb.com/lenses/olympus-zuiko-digital-ed-40-150mm-1-4-0-5-6
+    used_usd: $40–$125
+    variant: false
+zd-50-200mm-f2.8-3.5-2003:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus Zuiko Digital ED 50-200mm 1:2.8-3.5 SWD
+    url: https://thelensdb.com/lenses/olympus-zuiko-digital-ed-50-200mm-1-2-8-3-5-swd
+    used_usd: $250–$380
+    variant: false
+zd-50mm-f2-macro-2003:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus Zuiko Digital ED 50mm 1:2.0 Macro
+    url: https://thelensdb.com/lenses/olympus-zuiko-digital-ed-50mm-1-2-0-macro
+    used_usd: $70–$251
+    variant: false
+zd-7-14mm-f4-2004:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus Zuiko Digital ED 7-14mm 1:4.0
+    url: https://thelensdb.com/lenses/olympus-zuiko-digital-ed-7-14mm-1-4-0
+    used_usd: $309–$370
+    variant: false
+zd-70-300mm-f4-5.6-2007:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus Zuiko Digital ED 70-300mm 1:4.0-5.6
+    url: https://thelensdb.com/lenses/olympus-zuiko-digital-ed-70-300mm-1-4-0-5-6
+    used_usd: $120–$159
+    variant: false
+zd-8mm-f3.5-fisheye-2005:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus Zuiko Digital ED 8mm 1:3.5 Fisheye
+    url: https://thelensdb.com/lenses/olympus-zuiko-digital-ed-8mm-1-3-5-fisheye
+    used_usd: $145–$237
+    variant: false
+zd-9-18mm-f4-5.6-2008:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus Zuiko Digital ED 9-18mm 1:4.0-5.6
+    url: https://thelensdb.com/lenses/olympus-zuiko-digital-ed-9-18mm-1-4-0-5-6
+    used_usd: $175–$260
+    variant: false
+zd-90-250mm-f2.8-2005:
+  thelensdb:
+    date: '2026-12-05'
+    name: Olympus Zuiko Digital ED 90-250mm 1:2.8
+    url: https://thelensdb.com/lenses/olympus-zuiko-digital-ed-90-250mm-1-2-8
+    used_usd: $638
+    variant: false

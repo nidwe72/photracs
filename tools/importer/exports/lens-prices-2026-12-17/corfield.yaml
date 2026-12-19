@@ -1,0 +1,21 @@
+corfield-corfield-lumax-45mm-f1.9-1957:
+  thelensdb:
+    date: '2026-12-06'
+    name: Corfield England LUMAX 45mm F/1.9 LSM
+    url: https://thelensdb.com/lenses/corfield-england-lumax-45mm-f19-lsm-1957
+    used_usd: $296
+    variant: false
+corfield-corfield-lumax-45mm-f2.8-1957:
+  thelensdb:
+    date: '2026-12-06'
+    name: Corfield England LUMAX 45mm F/2.8 LSM
+    url: https://thelensdb.com/lenses/corfield-england-lumax-45mm-f28-lsm-1957
+    used_usd: $225
+    variant: false
+corfield-corfield-lumax-50mm-f1.9-1959:
+  thelensdb:
+    date: '2026-12-06'
+    name: Corfield LUMAX 50mm F/1.9 LSM
+    url: https://thelensdb.com/lenses/corfield-lumax-50mm-f19-lsm-1959
+    used_usd: $231
+    variant: false

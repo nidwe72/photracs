@@ -1,0 +1,147 @@
+isco-isco-gottingen-edixa-westanar-1-2-8-50-mm-m42-1949u:
+  thelensdb:
+    date: '2026-12-07'
+    name: Isco-Gottingen Edixa-WESTANAR 50mm F/2.8 Type 2
+    url: https://thelensdb.com/lenses/isco-gottingen-edixa-westanar-50mm-f28-type-2
+    used_usd: $45–$167
+    variant: false
+isco-isco-gottingen-isconar-1-4-100-mm-m42-1949u:
+  thelensdb:
+    date: '2026-12-07'
+    name: Isco-Gottingen ISCONAR 100mm F/4 Type 2
+    url: https://thelensdb.com/lenses/isco-gottingen-isconar-100mm-f4-type-2-1964
+    used_usd: $10–$60
+    variant: false
+isco-isco-gottingen-isconar-1-4-135-mm-m42-1949u:
+  thelensdb:
+    date: '2026-12-07'
+    name: Isco-Gottingen ISCONAR 135mm F/4 Type 3
+    url: https://thelensdb.com/lenses/isco-gottingen-isconar-135mm-f4-type-3-1964
+    used_usd: $35
+    variant: false
+isco-isco-gottingen-isconar-1-4-5-100-mm-m42-1949u:
+  thelensdb:
+    date: '2026-12-07'
+    name: Isco-Gottingen ISCONAR 100mm F/4.5
+    url: https://thelensdb.com/lenses/isco-gottingen-isconar-100mm-f45-1956
+    used_usd: $50–$79
+    variant: false
+isco-isco-gottingen-westagon-1-1-9-50-mm-m42-1949u:
+  thelensdb:
+    date: '2026-12-07'
+    name: Isco-Gottingen WESTAGON 50mm F/1.9 Type 2
+    url: https://thelensdb.com/lenses/isco-gottingen-westagon-50mm-f19-type-2
+    used_usd: $80
+    variant: false
+isco-isco-gottingen-westar-1-4-5-100-mm-m42-1949u:
+  thelensdb:
+    date: '2026-12-07'
+    name: Isco-Gottingen WESTAR 100mm F/4.5 [C]
+    url: https://thelensdb.com/lenses/isco-gottingen-westar-100mm-f45-c-1954
+    used_usd: $18–$65
+    variant: false
+isco-isco-gottingen-westromat-1-2-8-35-mm-m42-1949u:
+  thelensdb:
+    date: '2026-12-07'
+    name: Isco-Gottingen WESTROMAT 35mm F/2.8 Type 2
+    url: https://thelensdb.com/lenses/isco-gottingen-westromat-35mm-f28-type-2-1965
+    used_usd: $43–$299
+    variant: false
+isco-isco-gottingen-westron-1-2-8-35-mm-m42-1949u:
+  thelensdb:
+    date: '2026-12-07'
+    name: Isco-Gottingen WESTRON 35mm F/2.8 Type 2
+    url: https://thelensdb.com/lenses/isco-gottingen-westron-35mm-f28-type-2
+    used_usd: $80–$299
+    variant: false
+isco-isco-gottingen-westron-1-3-5-35-mm-m42-1949u:
+  thelensdb:
+    date: '2026-12-07'
+    name: Isco-Gottingen WESTRON 35mm F/3.5 Type 3
+    url: https://thelensdb.com/lenses/isco-gottingen-westron-35mm-f35-type-3-1964
+    used_usd: $10–$135
+    variant: false
+isco-isco-mat-lm-135mm-f3.5-1961:
+  thelensdb:
+    date: '2026-12-07'
+    name: Isco-Gottingen Tele-Westanar 135mm F/3.5 [II]
+    url: https://thelensdb.com/lenses/isco-gottingen-tele-westanar-135mm-f35-type-2-1961
+    used_usd: $5–$95
+    variant: false
+isco-isconar-50mm-f2.8-1955u:
+  thelensdb:
+    date: '2026-12-07'
+    name: Isco-Gottingen ISCONAR 50mm F/2.8
+    url: https://thelensdb.com/lenses/isco-gottingen-isconar-50mm-f28-1955
+    used_usd: $100
+    variant: false
+isco-iscotar-50mm-f2.8-1958:
+  thelensdb:
+    date: '2026-12-07'
+    name: Isco-Gottingen ISCOTAR 50mm F/2.8 Type 1
+    url: https://thelensdb.com/lenses/isco-gottingen-iscotar-50mm-f28-type-1
+    used_usd: $20–$55
+    variant: false
+isco-tele-iscaron-135mm-f2.8-1957:
+  thelensdb:
+    date: '2026-12-07'
+    name: Isco-Gottingen Tele-Iscaron 135mm F/2.8 Type 2
+    url: https://thelensdb.com/lenses/isco-gottingen-tele-iscaron-135mm-f28-type-2-1959
+    used_usd: $65–$85
+    variant: true
+isco-tele-westanar-135mm-f3.5-1958:
+  thelensdb:
+    date: '2026-12-07'
+    name: Isco-Gottingen Tele-Westanar 135mm F/3.5 [Type 3]
+    url: https://thelensdb.com/lenses/isco-gottingen-tele-westanar-135mm-f35-type-3-1964
+    used_usd: $5–$95
+    variant: false
+isco-tele-westanar-180mm-f4-1959:
+  thelensdb:
+    date: '2026-12-07'
+    name: Isco-Gottingen Tele-Westanar 180mm F/4
+    url: https://thelensdb.com/lenses/isco-gottingen-tele-westanar-180mm-f4
+    used_usd: $167
+    variant: false
+isco-westagon-50mm-f2-1960:
+  thelensdb:
+    date: '2026-12-07'
+    name: Isco-Gottingen WESTAGON 50mm F/2 for Contax/Pentacon
+    url: https://thelensdb.com/lenses/isco-gottingen-westagon-50mm-f2-for-contax-pentacon-1956
+    used_usd: $52–$350
+    variant: false
+isco-westanar-135mm-f3.5-1954u:
+  thelensdb:
+    date: '2026-12-07'
+    name: Isco-Göttingen Westanar 135mm F/3.5
+    url: https://thelensdb.com/lenses/isco-gottingen-westanar-135mm-f35-1954
+    used_usd: $5–$55
+    variant: false
+isco-westanar-50mm-f2.8-1955:
+  thelensdb:
+    date: '2026-12-07'
+    name: Isco-Gottingen WESTANAR 50mm F/2.8 Type 2 for Praktica
+    url: https://thelensdb.com/lenses/isco-gottingen-westanar-50mm-f28-type-2-for-praktica
+    used_usd: $40–$60
+    variant: false
+isco-westar-50mm-f2.8-1952:
+  thelensdb:
+    date: '2026-12-07'
+    name: Isco-Gottingen WESTAR 50mm F/2.8 C
+    url: https://thelensdb.com/lenses/isco-gottingen-westar-50mm-f28-c-1952
+    used_usd: $45–$167
+    variant: false
+isco-westrogon-24mm-f4-1962:
+  thelensdb:
+    date: '2026-12-07'
+    name: Isco-Gottingen WESTROGON 24mm F/4 for Edixa-Mat
+    url: https://thelensdb.com/lenses/isco-gottingen-westrogon-24mm-f4-for-edixa-mat
+    used_usd: $200–$285
+    variant: false
+isco-westromat-50mm-f1.9-1958:
+  thelensdb:
+    date: '2026-12-07'
+    name: Isco-Gottingen WESTROMAT 50mm F/1.9 Type 2
+    url: https://thelensdb.com/lenses/isco-gottingen-westromat-50mm-f19-type-2-1961
+    used_usd: $50–$249
+    variant: false

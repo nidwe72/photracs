@@ -1,0 +1,536 @@
+export: image_formats.yaml
+format_version: 1
+generated: '2026-12-17'
+makers:
+- 7artisans
+- a-schacht
+- accura
+- adlenar
+- aetna-optics
+- agfa
+- agilux
+- albinar
+- aldis
+- angenieux
+- arax
+- arco
+- arsenal
+- artizlab
+- artra-lab
+- astragon
+- astrhori
+- astro-berlin
+- astronar
+- atlas-lens-co
+- auzoux
+- avenon
+- balbreck
+- bausch-lomb
+- beck
+- beijing-camera-factory
+- belomo
+- berner
+- beroflex
+- berthiot
+- bezu-hausser
+- bolco
+- boyer
+- braun
+- brightin-star
+- burr
+- c-friedrich
+- cambron
+- canon
+- carena
+- carl-zeiss-jena
+- carl-zeiss-oberkochen
+- cauchoix
+- celestron
+- century-precision-optics
+- chadwick
+- chevalier
+- chinon
+- cima-kogaku
+- clement-gilmer
+- coastal-optics
+- colas
+- color-dennor
+- computar
+- cooke
+- corfield
+- cosina
+- crown
+- dallmeyer
+- dancer
+- darlot
+- dda-optics
+- degen
+- derogy
+- dietzler
+- digital-king
+- dj-optical
+- dk-optic
+- dr-weth
+- druopta
+- duboscq
+- dulens
+- duplouich
+- elgeet
+- elionar
+- emil-busch
+- enna
+- ernemann
+- farrand
+- fed
+- feinmess-dresden
+- filotecnica-salmoiraghi
+- fos
+- foto-quelle
+- francais
+- fritsch
+- fujifilm
+- funleader
+- gasc-charconnet
+- geekster
+- goerz
+- graf
+- gray
+- grubb
+- gundlach
+- hanimex
+- hanovia
+- harrison-schnitzer
+- hartblei
+- hartnack
+- hasselblad
+- hensoldt
+- hermagis
+- hexatar
+- holmes-booth-haydens
+- horne-thornthwaite
+- hoya
+- ib-e-optics
+- ica
+- ichizuka
+- ihagee
+- ilex
+- irix
+- isco
+- itorex
+- jarret
+- jintu
+- kalimar
+- kamlan
+- kase
+- kawakami
+- kenko
+- kenlock
+- kerlee
+- kern
+- kilfitt
+- kinoptik
+- kinoshita
+- kipon
+- kiron
+- kiyohara-kogaku
+- kmz
+- kobori
+- koch-paris
+- kodak
+- kol
+- komura
+- konica
+- korea-optical
+- koristka
+- kowa
+- kranz
+- krauss
+- kristall
+- kruess
+- kuhnert
+- kurt-kuehn
+- kw-praktica
+- kyocera
+- laack
+- lailens
+- lancaster
+- laowa
+- lee-works
+- leitmeyr
+- leitz
+- lemardeley
+- lena
+- lensbaby
+- leotax
+- lerebours-secretan
+- light-lens-lab
+- lomo
+- lomography
+- ludwig-lausa
+- lzos
+- makina
+- mamiya
+- mandler
+- maugey
+- meike
+- meyer-optik
+- miida
+- millet
+- minolta
+- minox
+- miranda
+- mitake
+- mono-werk
+- monolens
+- morrison
+- mr-ding-studio
+- ms-optics
+- mueller-wetzig
+- neewer
+- nehring
+- nicca
+- nikon
+- ninet
+- nisi
+- nittoh
+- norita
+- novoflex
+- officine-galileo
+- ofunar
+- ohnar
+- oip
+- old-delft
+- olympus
+- om-digital
+- omfa
+- opl
+- opteka
+- optis
+- optomax
+- ozunon
+- panagor
+- panasonic
+- peace-lens-atelier
+- pentax
+- pergear
+- perken-son-rayment
+- perkin-elmer
+- perseo
+- petri
+- phase-one
+- phenix
+- piesker
+- pinkham-smith
+- plagniol
+- plaubel
+- ploessl
+- polar-solaron
+- porst
+- prinzflex
+- promaster
+- questar
+- radiguet-massiot
+- reichert
+- rexatar
+- ricoh
+- rietzschel
+- risespray
+- ritz
+- roach
+- rockstar
+- rodenstock
+- roeschlein
+- rokunar
+- rollei
+- ross
+- roussel
+- ruo-optik
+- sagem
+- sainsonic
+- salmoiraghi
+- samigon
+- samsung
+- samyang
+- san-giorgio
+- schneider-kreuznach
+- schulze-bartels
+- schulze-billerbeck
+- scientific-lens
+- scovill
+- seagull
+- sears
+- sg-image
+- shepherd
+- shew
+- sigma
+- sima
+- sirui
+- slater
+- slr-magic
+- soligor
+- solinon
+- songraw
+- sony
+- spectros
+- spencer
+- spiratone
+- squire
+- staeble
+- steinheil
+- sugaya
+- sun-optical
+- sunex
+- super-cine-retro
+- suter
+- swift
+- taika
+- tamron
+- tanaka
+- tewe
+- thypoch
+- tokina
+- tomioka
+- topcon
+- trixar
+- ttartisan
+- uca
+- ulanzi
+- valdai
+- vallantin
+- varexon
+- vemar
+- viltrox
+- vivitar
+- voigtlaender
+- waechter
+- waldstein
+- waterworth
+- watson
+- wilhelm-will
+- wirgin
+- wollensak
+- wray
+- yamasaki
+- yashica
+- yasuhara
+- yongnuo
+- yus
+- zeiss-ikon
+- zentmayer
+- zenza-bronica
+- zhongyi
+- zion
+- zodel
+- zomz
+- zoomar
+- zuiho
+- zunow
+records:
+- key: format:24x36
+  name: 35 mm full frame (24×36)
+  width_mm: 36
+  height_mm: 24
+  certainty: PROBABLE
+  sources: []
+- key: format:18x24
+  name: 35 mm half frame (18×24)
+  width_mm: 24
+  height_mm: 18
+  certainty: PROBABLE
+  sources: []
+- key: format:aps-c
+  name: APS-C (about 23.6×15.6)
+  width_mm: 23.6
+  height_mm: 15.6
+  certainty: PROBABLE
+  sources: []
+  note: Nominal; varies by maker (Canon about 22.3×14.9).
+- key: format:aps-h
+  name: APS-H (about 28.7×19)
+  width_mm: 28.7
+  height_mm: 19.0
+  certainty: PROBABLE
+  sources: []
+- key: format:aps-ix240
+  name: APS film IX240 (H format 30.2×16.7)
+  width_mm: 30.2
+  height_mm: 16.7
+  certainty: PROBABLE
+  sources: []
+- key: format:four-thirds
+  name: Four Thirds / Micro Four Thirds (17.3×13)
+  width_mm: 17.3
+  height_mm: 13.0
+  certainty: PROBABLE
+  sources: []
+- key: format:1-inch
+  name: 1-inch sensor (13.2×8.8; Nikon CX)
+  width_mm: 13.2
+  height_mm: 8.8
+  certainty: PROBABLE
+  sources: []
+- key: format:2-3-inch
+  name: 2/3-inch sensor (8.8×6.6)
+  width_mm: 8.8
+  height_mm: 6.6
+  certainty: PROBABLE
+  sources: []
+- key: format:1-1.8-inch
+  name: 1/1.8-inch sensor (7.2×5.3)
+  width_mm: 7.2
+  height_mm: 5.3
+  certainty: PROBABLE
+  sources: []
+- key: format:1-2.3-inch
+  name: 1/2.3-inch sensor (6.2×4.6)
+  width_mm: 6.17
+  height_mm: 4.55
+  certainty: PROBABLE
+  sources: []
+- key: format:1-2.5-inch
+  name: 1/2.5-inch sensor (5.8×4.3)
+  width_mm: 5.76
+  height_mm: 4.29
+  certainty: PROBABLE
+  sources: []
+- key: format:126
+  name: 126 Instamatic (28×28)
+  width_mm: 28
+  height_mm: 28
+  certainty: PROBABLE
+  sources: []
+- key: format:110
+  name: 110 Pocket (13×17)
+  width_mm: 17
+  height_mm: 13
+  certainty: PROBABLE
+  sources: []
+- key: format:disc
+  name: Disc film (8×10.5)
+  width_mm: 10.5
+  height_mm: 8
+  certainty: PROBABLE
+  sources: []
+- key: format:minox-8x11
+  name: Minox (8×11)
+  width_mm: 11
+  height_mm: 8
+  certainty: PROBABLE
+  sources: []
+- key: format:127-4x4
+  name: 127 film 4×4 (40×40)
+  width_mm: 40
+  height_mm: 40
+  certainty: PROBABLE
+  sources: []
+- key: format:645
+  name: 6×4.5 on 120 (56×41.5)
+  width_mm: 56
+  height_mm: 41.5
+  certainty: PROBABLE
+  sources: []
+- key: format:6x6
+  name: 6×6 on 120 (56×56)
+  width_mm: 56
+  height_mm: 56
+  certainty: PROBABLE
+  sources: []
+- key: format:6x7
+  name: 6×7 on 120 (56×70)
+  width_mm: 70
+  height_mm: 56
+  certainty: PROBABLE
+  sources: []
+- key: format:6x9
+  name: 6×9 on 120 (56×84)
+  width_mm: 84
+  height_mm: 56
+  certainty: PROBABLE
+  sources: []
+- key: format:xpan
+  name: Panorama 24×65 (XPan)
+  width_mm: 65
+  height_mm: 24
+  certainty: PROBABLE
+  sources: []
+- key: format:digital-33x44
+  name: Medium-format sensor 33×44
+  width_mm: 44
+  height_mm: 33
+  certainty: PROBABLE
+  sources: []
+- key: format:leica-s-30x45
+  name: Leica S sensor (30×45)
+  width_mm: 45
+  height_mm: 30
+  certainty: PROBABLE
+  sources: []
+- key: format:plate-6.5x9
+  name: Plate/sheet 6.5×9 cm
+  width_mm: 90
+  height_mm: 65
+  certainty: PROBABLE
+  sources: []
+- key: format:plate-9x12
+  name: Plate/sheet 9×12 cm
+  width_mm: 120
+  height_mm: 90
+  certainty: PROBABLE
+  sources: []
+- key: format:plate-10x15
+  name: Plate/sheet 10×15 cm
+  width_mm: 150
+  height_mm: 100
+  certainty: PROBABLE
+  sources: []
+- key: format:plate-13x18
+  name: Plate/sheet 13×18 cm
+  width_mm: 180
+  height_mm: 130
+  certainty: PROBABLE
+  sources: []
+- key: format:plate-18x24
+  name: Plate/sheet 18×24 cm
+  width_mm: 240
+  height_mm: 180
+  certainty: PROBABLE
+  sources: []
+- key: format:4x5in
+  name: 4×5 inch sheet film
+  width_mm: 127
+  height_mm: 101.6
+  certainty: PROBABLE
+  sources: []
+  note: Nominal sheet size; the image area is a little smaller.
+- key: format:5x7in
+  name: 5×7 inch sheet film
+  width_mm: 177.8
+  height_mm: 127
+  certainty: PROBABLE
+  sources: []
+  note: Nominal sheet size.
+- key: format:8x10in
+  name: 8×10 inch sheet film
+  width_mm: 254
+  height_mm: 203.2
+  certainty: PROBABLE
+  sources: []
+  note: Nominal sheet size.
+- key: format:polaroid-100
+  name: Polaroid pack film type 100 (image 73×95)
+  width_mm: 95
+  height_mm: 73
+  certainty: PROBABLE
+  sources: []
+- key: format:sx-70
+  name: Polaroid SX-70/600 (image 79×79)
+  width_mm: 79
+  height_mm: 79
+  certainty: PROBABLE
+  sources: []
+- key: format:instax-mini
+  name: Instax Mini (image 46×62)
+  width_mm: 46
+  height_mm: 62
+  certainty: PROBABLE
+  sources: []

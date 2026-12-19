@@ -1,0 +1,107 @@
+export: shutters.yaml
+format_version: 1
+generated: '2026-12-17'
+makers:
+- leitz
+- nikon
+- voigtlaender
+- goerz
+- agfa
+records:
+- key: shutter:acme
+  name: Ilex Acme
+  producer: maker:ilex
+  certainty: GUESSED
+  note: years, producer and sizes from general knowledge
+- key: shutter:compound
+  name: Compound
+  producer: maker:deckel
+  from: 1902
+  sizes:
+  - key: shutter:compound:0
+    size: '0'
+  - key: shutter:compound:I
+    size: I
+  - key: shutter:compound:II
+    size: II
+  - key: shutter:compound:III
+    size: III
+  - key: shutter:compound:IV
+    size: IV
+  - key: shutter:compound:V
+    size: V
+  certainty: PROBABLE
+  note: years, producer and sizes from general knowledge
+- key: shutter:compur
+  name: Compur
+  producer: maker:deckel
+  from: 1912
+  sizes:
+  - key: shutter:compur:00
+    size: '00'
+  - key: shutter:compur:0
+    size: '0'
+  - key: shutter:compur:1
+    size: '1'
+  - key: shutter:compur:2
+    size: '2'
+  - key: shutter:compur:3
+    size: '3'
+  certainty: PROBABLE
+  note: years, producer and sizes from general knowledge
+- key: shutter:compur-electronic
+  name: Compur electronic
+  producer: maker:deckel
+  from: 1966
+  sizes:
+  - key: shutter:compur-electronic:0
+    size: '0'
+  - key: shutter:compur-electronic:1
+    size: '1'
+  - key: shutter:compur-electronic:3
+    size: '3'
+  certainty: PROBABLE
+  note: years, producer and sizes from general knowledge
+- key: shutter:copal
+  name: Copal
+  producer: maker:copal
+  sizes:
+  - key: shutter:copal:0
+    size: '0'
+    cell_thread: M32.5×0.5
+  - key: shutter:copal:1
+    size: '1'
+    cell_thread: M39×0.75
+  - key: shutter:copal:3
+    size: '3'
+    cell_thread: M62×0.75
+  certainty: PROBABLE
+  note: years, producer and sizes from general knowledge
+- key: shutter:prontor-s
+  name: Prontor-S
+  producer: maker:gauthier
+  from: 1951
+  certainty: PROBABLE
+  note: years, producer and sizes from general knowledge
+- key: shutter:synchro-compur
+  name: Synchro-Compur
+  producer: maker:deckel
+  from: 1951
+  sizes:
+  - key: shutter:synchro-compur:00
+    size: '00'
+  - key: shutter:synchro-compur:0
+    size: '0'
+  - key: shutter:synchro-compur:1
+    size: '1'
+  - key: shutter:synchro-compur:2
+    size: '2'
+  - key: shutter:synchro-compur:3
+    size: '3'
+  certainty: PROBABLE
+  note: years, producer and sizes from general knowledge
+- key: shutter:universal
+  name: Ilex Universal
+  producer: maker:ilex
+  certainty: GUESSED
+  note: years, producer and sizes from general knowledge

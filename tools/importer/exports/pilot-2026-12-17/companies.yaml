@@ -1,0 +1,712 @@
+export: companies.yaml
+format_version: 1
+generated: '2026-12-17'
+makers:
+- leitz
+- nikon
+- voigtlaender
+- goerz
+- agfa
+records:
+- key: maker:agfa
+  sources:
+  - url:https://en.wikipedia.org/wiki/Agfa-Gevaert
+  - url:https://camera-wiki.org/wiki/Agfa
+  - url:https://camera-wiki.org/wiki/Ansco
+  relations:
+  - to: maker:rietzschel
+    kind: TAKEOVER
+    from: 1925
+    certainty: PROBABLE
+    note: Agfa receives Rietzschel's Munich camera works
+  - to: maker:anthony
+    kind: MERGER
+    from: 1928
+    certainty: PROBABLE
+    note: Agfa-Ansco (Ansco = successor of Anthony & Scovill)
+  - to: maker:franka
+    kind: CONTRACT
+    from: 1965
+    certainty: PROBABLE
+    note: Franka makes parts of the Agfa Silette, Rapid and Isoflash Rapid
+  - to: maker:chinon
+    kind: CONTRACT
+    from: 1980
+    certainty: PROBABLE
+    note: Chinon builds the Selectronic SLRs 1, 2 and 3
+  certainty: PROBABLE
+- key: maker:aires
+  name: Aires (Yallu Kōgaku / Aires Shashinki Seisakusho)
+  names:
+  - name: Yallu Kōgaku (Yallu Optical Co., Ltd.)
+    from: 1949
+    to: 1950
+  - name: Aires Shashinki Seisakusho K.K. (Aires Camera Ind. Co.)
+    from: 1950
+    to: 1960
+  from: 1949
+  to: 1960
+  new: true
+  sources:
+  - url:https://camera-wiki.org/wiki/Aires
+  - url:https://ja.wikipedia.org/wiki/アイレス写真機製作所
+  relations:
+  - to: maker:nikon
+    kind: CONTRACT
+    from: 1951
+    certainty: PROBABLE
+    note: Nikkor-Q lenses for the Airesflex Z and Automat
+  certainty: PROBABLE
+- key: maker:ansco
+  name: Ansco
+  names:
+  - name: Anthony & Scovill Co.
+    from: 1902
+    to: 1907
+  - name: Ansco Company
+    from: 1907
+    to: 1928
+  - name: Agfa-Ansco (ab 1939 General Aniline & Film, ab 1941 US-Verwaltung)
+    from: 1928
+    to: 1943
+  - name: Ansco (General Aniline & Film)
+    from: 1943
+    to: 1967
+  - name: GAF
+    from: 1967
+    to: 1978
+  - name: Ansco (Markenrechte bei Haking, Hongkong)
+    from: 1978
+  from: 1902
+  new: true
+  sources:
+  - url:https://camera-wiki.org/wiki/Ansco
+  - url:https://en.wikipedia.org/wiki/Ansco
+  relations:
+  - to: maker:agfa
+    kind: MERGER
+    from: 1928
+    certainty: PROBABLE
+    note: Agfa-Ansco
+  certainty: PROBABLE
+- key: maker:anthony
+  name: E. & H. T. Anthony
+  names:
+  - name: E. Anthony (ab 1852 mit H. T. Anthony)
+    from: 1842
+    to: 1862
+  - name: E. & H. T. Anthony & Co.
+    from: 1862
+    to: 1877
+  - name: E. & H. T. Anthony & Co. (Aktiengesellschaft)
+    from: 1877
+    to: 1902
+  from: 1842
+  to: 1902
+  new: true
+  certainty: PROBABLE
+- key: maker:atoms
+  name: ATOMS (Association de Techniciens en Optique et Mécanique Scientifique) / La Spirotechnique
+  names:
+  - name: ATOMS, Nizza
+    from: 1946
+    to: 1960
+  - name: La Spirotechnique (Kameravertrieb)
+    from: 1960
+    to: 1980
+  from: 1946
+  to: 1980
+  new: true
+  notes:
+  - kind: sale of a design
+    to: maker:nikon
+    text: Calypso design sold to Nippon Kōgaku, from 1963 as Calypso/Nikkor and Nikonos
+    year: 1963
+  certainty: PROBABLE
+- key: maker:bazin-leroy
+  name: Bazin & Leroy
+  names:
+  - name: Bazin & Leroy
+    from: 1898
+    to: 1907
+  from: 1898
+  to: 1907
+  new: true
+  sources:
+  - url:https://kamera-register.club-daguerre.de/en/hersteller/bazin-leroy/
+  - url:https://camera-wiki.org/wiki/Bazin_%26_Leroy
+  - url:https://collectiblend.com/Cameras/Bazin-&-Leroy/
+  relations:
+  - to: maker:goerz
+    kind: CONTRACT
+    from: 1898
+    certainty: PROBABLE
+    note: Goerz lenses in the Stereocycle cameras
+  certainty: PROBABLE
+- key: maker:bilora
+  name: Bilora (Kürbi & Niggeloh)
+  names:
+  - name: Kürbi & Niggeloh (Stative)
+    from: 1909
+    to: 1919
+  - name: Bilora (Stative, Kameras 1935–1975)
+    from: 1919
+    to: 1975
+  - name: Bilora (Stative, Zubehör, Kunststofftechnik)
+    from: 1975
+  from: 1909
+  new: true
+  sources:
+  - url:https://camera-wiki.org/wiki/Bilora
+  - url:https://de.wikipedia.org/wiki/Bilora
+  - url:https://www.kameraschaetze.de/Bilora/
+  relations:
+  - to: maker:voigtlaender
+    kind: CONTRACT
+    from: 1935
+    certainty: PROBABLE
+    note: Voigtländer Box (6×9) made by Bilora
+  certainty: PROBABLE
+- key: maker:burke-james
+  name: Burke & James
+  names:
+  - name: Burke & James (Burke und James)
+    from: 1897
+    to: 1922
+  - name: Burke & James Inc. (George Drucker)
+    from: 1922
+    to: 1970
+  - name: Burke & James (Ilex / Burleigh Brooks)
+    from: 1970
+    to: 1981
+  from: 1897
+  to: 1981
+  new: true
+  sources:
+  - url:https://historiccamera.com/cgi-bin/librarium2/pm.cgi?action=app_display&app=datasheet&app_id=1185
+  - url:https://jolommencam.com/American/Burke/page2.html
+  - url:https://www.madeinchicagomuseum.com/single-post/burke-and-james/
+  relations:
+  - to: maker:goerz
+    kind: TAKEOVER
+    from: 1927
+    certainty: GUESSED
+    note: acquisition of Goerz Optical with tools and manufacturing rights around 1927 (Lynn Jones, Historic Camera; unchecked)
+  certainty: PROBABLE
+- key: maker:carl-zeiss-jena
+  notes:
+  - kind: design licence
+    to: maker:voigtlaender
+    text: Anastigmat licence (given up by 1899)
+    year: 1892
+  certainty: PROBABLE
+- key: maker:chinon
+  sources:
+  - url:https://camera-wiki.org/wiki/Chinon
+  - url:https://en.wikipedia.org/wiki/Chinon_Industries
+  - url:https://collectiblend.com/Cameras/Chinon/
+  relations:
+  - to: maker:agfa
+    kind: CONTRACT
+    from: 1980
+    certainty: PROBABLE
+    note: Agfa Selectronic 1–3 = Chinon CM-4/CA-4/CE-4
+  certainty: PROBABLE
+- key: maker:condor
+  name: Motodori / Condor Camera
+  names:
+  - name: Motodori Shashin Kikai Kōgyō-sho (ab 1941 Motodori Kōgaku)
+    from: 1937
+    to: 1943
+  - name: Tōkyō Seiki K.K.
+    from: 1951
+    to: 1955
+  - name: Doris Camera K.K.
+    from: 1955
+    to: 1957
+  - name: Condor Camera K.K. (zuletzt Sanyo Kōgaku-Kikai)
+    from: 1957
+    to: 1959
+  from: 1937
+  to: 1959
+  new: true
+  notes:
+  - kind: model for a copy
+    to: maker:nikon
+    text: Condor as an outward copy of the Nikon S2
+    year: 1957
+  certainty: PROBABLE
+- key: maker:copal
+  name: Copal
+  names:
+  - name: Privatbetrieb (Verschlussentwicklung)
+    from: 1946
+    to: 1949
+  - name: Copal Kōki Seisakusho
+    from: 1949
+    to: 1962
+  - name: Copal Co.
+    from: 1962
+    to: 1998
+  - name: Nidec Copal / Nidec Precision
+    from: 1998
+  from: 1946
+  new: true
+  certainty: PROBABLE
+- key: maker:cosina
+  certainty: PROBABLE
+- key: maker:deckel
+  name: Friedrich Deckel
+  from: 1903
+  note: Munich maker of the Compur and Compound shutters
+  certainty: PROBABLE
+  new: true
+- key: maker:fed
+  sources:
+  - url:https://en.wikipedia.org/wiki/FED_(camera)
+  - url:https://ru.wikipedia.org/wiki/%D0%A4%D0%AD%D0%94_(%D1%84%D0%BE%D1%82%D0%BE%D0%B0%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0)
+  relations:
+  - to: maker:leitz
+    kind: PARTNER
+    from: 1934
+    certainty: PROBABLE
+    note: the FED 1 copies the Leica II (no licence)
+  certainty: PROBABLE
+- key: maker:franka
+  name: Franka-Kamerawerk
+  names:
+  - name: Vysko-Fabrik Franz Vyskocil
+    from: 1909
+    to: 1910
+  - name: Weigand & Vyskocil
+    from: 1910
+    to: 1912
+  - name: Frankonia-Kamerawerk
+    from: 1912
+    to: 1914
+  - name: Franka-Kamerawerk (Hirschmann)
+    from: 1914
+    to: 1962
+  - name: Franka-Kamerawerk (Wirgin)
+    from: 1962
+    to: 1967
+  from: 1909
+  to: 1967
+  new: true
+  sources:
+  - url:https://camera-wiki.org/wiki/Franka
+  - url:https://de.wikipedia.org/wiki/Franka_Kamerawerk
+  relations:
+  - to: maker:agfa
+    kind: CONTRACT
+    from: 1965
+    certainty: PROBABLE
+    note: Franka makes parts of the Agfa Silette, Rapid and Isoflash Rapid
+  certainty: PROBABLE
+- key: maker:fritsch
+  notes:
+  - kind: design licence
+    to: maker:goerz
+    text: 'licence received: Goerz Double Anastigmat for Austria'
+    year: 1897
+  certainty: PROBABLE
+- key: maker:fujifilm
+  sources:
+  - url:https://en.wikipedia.org/wiki/Fujifilm
+  - url:https://holdings.fujifilm.com/en/about/history
+  - url:https://camera-wiki.org/wiki/Fuji
+  relations:
+  - to: maker:nikon
+    kind: PARTNER
+    from: 1995
+    certainty: PROBABLE
+    note: Fuji builds digital SLRs on Nikon bodies (DS-505, S1 to S5 Pro)
+  - to: maker:voigtlaender
+    kind: PARTNER
+    from: 2008
+    certainty: PROBABLE
+    note: the GF670 corresponds to the Voigtländer Bessa III (Cosina)
+  certainty: PROBABLE
+- key: maker:gauthier
+  name: Alfred Gauthier
+  from: 1902
+  note: Calmbach maker of the Prontor shutters
+  certainty: PROBABLE
+  new: true
+- key: maker:gevaert
+  name: Gevaert
+  names:
+  - name: L. Gevaert & Cie / Gevaert Photo-Producten N.V.
+    from: 1894
+    to: 1964
+  - name: Agfa-Gevaert (Fusion)
+    from: 1964
+  from: 1894
+  new: true
+  sources:
+  - url:https://camera-wiki.org/wiki/Gevaert
+  - url:https://historiccamera.com/cgi-bin/librarium2/pm.cgi?action=app_display&app=datasheet&app_id=3301
+  - url:https://kamera-register.club-daguerre.de/en/hersteller/gevaert/
+  relations:
+  - to: maker:agfa
+    kind: MERGER
+    from: 1964
+    certainty: PROBABLE
+    note: merger with Agfa AG and Bayer into Agfa-Gevaert
+  certainty: PROBABLE
+- key: maker:goerz
+  notes:
+  - kind: design licence
+    to: maker:ross
+    text: Ross-Goerz Double Anastigmat
+    year: 1894
+  sources:
+  - url:https://camera-wiki.org/wiki/Goerz
+  - url:https://camera-wiki.org/wiki/Minicord
+  - url:https://en.wikipedia.org/wiki/Goerz_(company)
+  relations:
+  - to: maker:zeiss-ikon
+    kind: MERGER
+    from: 1926
+    certainty: PROBABLE
+    note: Goerz merges into Zeiss Ikon
+  certainty: PROBABLE
+- key: maker:gundlach
+  notes:
+  - kind: training
+    to: maker:leitz
+    text: Gundlach trained at the Optical Institute in Wetzlar
+  certainty: PROBABLE
+- key: maker:ilex
+  certainty: PROBABLE
+- key: maker:iloca
+  name: Iloca Camera-Werk (Wilhelm Witt)
+  names:
+  - name: Illing (Ilca)
+    from: 1947
+    to: 1950
+  - name: Iloca Camera-Werk Wilhelm Witt
+    from: 1950
+    to: 1960
+  - name: Insolvenz April 1960, Reste an Agfa
+    from: 1960
+    to: 1962
+  from: 1947
+  to: 1962
+  new: true
+  sources:
+  - url:https://camera-wiki.org/wiki/Iloca
+  - url:https://de.wikipedia.org/wiki/Iloca
+  - url:https://iloca.weebly.com/the-iloca-company.html
+  relations:
+  - to: maker:agfa
+    kind: TAKEOVER
+    from: 1962
+    certainty: PROBABLE
+    note: remaining stock and the Auto-Electric to Agfa (Selecta m, 1962)
+  certainty: PROBABLE
+- key: maker:insta360
+  name: Arashi Vision (Insta360)
+  names:
+  - name: Arashi Vision / Insta360 (Yǐngshí Chuàngxīn Kējì, vorher Lánfēng Chuàngshì)
+    from: 2015
+  from: 2015
+  new: true
+  sources:
+  - url:https://zh.wikipedia.org/wiki/Insta360
+  - url:https://en.wikipedia.org/wiki/Insta360
+  - url:https://digitaltechreviewsandtips.com/insta360-product-timeline/
+  relations:
+  - to: maker:leitz
+    kind: PARTNER
+    from: 2020
+    certainty: PROBABLE
+    note: 'Leica Camera AG and Insta360: ONE R 1-Inch Edition, ONE RS 1-Inch 360, Ace Pro (jointly developed)'
+  certainty: PROBABLE
+- key: maker:kern
+  sources:
+  - url:https://en.wikipedia.org/wiki/Kern_%26_Co.
+  - url:https://camera-wiki.org/wiki/Kern
+  relations:
+  - to: maker:leitz
+    kind: TAKEOVER
+    from: 1988
+    certainty: PROBABLE
+    note: Wild Leitz takes over Kern
+  certainty: PROBABLE
+- key: maker:kmz
+  sources:
+  - url:https://en.wikipedia.org/wiki/Krasnogorsky_Zavod
+  - url:https://zenit-kmz.ru/eng/about-history
+  relations:
+  - to: maker:leitz
+    kind: PARTNER
+    from: 2018
+    certainty: PROBABLE
+    note: Zenit M with Leica
+  certainty: PROBABLE
+- key: maker:kranz
+  notes:
+  - kind: training
+    to: maker:voigtlaender
+    text: previously an employee of Voigtländer in Braunschweig
+    year: 1856
+  certainty: PROBABLE
+- key: maker:leitz
+  certainty: PROBABLE
+- key: maker:leonar
+  name: Leonar-Werke (Dr. Lüttke & Arndt)
+  names:
+  - name: Dr. Lüttke & Arndt
+    from: 1902
+    to: 1907
+  - name: Leonar-Werke Arndt & Löwengard
+    from: 1907
+    to: 1964
+  from: 1902
+  to: 1964
+  new: true
+  sources:
+  - url:https://kamera-register.club-daguerre.de/en/hersteller/leonar/
+  - url:https://camera-wiki.org/wiki/Dr._L%C3%BCttke_%26_Arndt
+  relations:
+  - to: maker:agfa
+    kind: TAKEOVER
+    from: 1964
+    certainty: PROBABLE
+    note: integrated into Agfa AG
+  certainty: PROBABLE
+- key: maker:minolta
+  sources:
+  - url:https://en.wikipedia.org/wiki/Minolta
+  - url:https://petapixel.com/minolta-history/
+  - url:https://ja.wikipedia.org/wiki/ミノルタのカメラ製品一覧
+  relations:
+  - to: maker:leitz
+    kind: PARTNER
+    from: 1973
+    certainty: PROBABLE
+    note: Leitz Minolta CL; XE body as the basis of the Leica R3
+  certainty: PROBABLE
+- key: maker:minox
+  sources:
+  - url:https://en.wikipedia.org/wiki/Minox
+  relations:
+  - to: maker:leitz
+    kind: TAKEOVER
+    from: 1996
+    certainty: PROBABLE
+    note: Leica takes over Minox
+  certainty: PROBABLE
+- key: maker:nicca
+  sources:
+  - url:https://camera-wiki.org/wiki/Nicca
+  - url:https://leica-copies-japan.com/Nicca.html
+  - url:https://ja.wikipedia.org/wiki/ニッカカメラ
+  relations:
+  - to: maker:nikon
+    kind: PARTNER
+    from: 1948
+    certainty: PROBABLE
+    note: Nikkor lenses as standard equipment of Nicca cameras
+  certainty: PROBABLE
+- key: maker:nikon
+  certainty: PROBABLE
+- key: maker:panasonic
+  sources:
+  - url:https://holdings.panasonic/global/corporate/about/history.html
+  - url:https://panasonic.com/global/consumer/lumix/20th/history/2001.html
+  - url:https://www.digicamdb.com/cameras/panasonic/
+  relations:
+  - to: maker:leitz
+    kind: CONTRACT
+    from: 2001
+    certainty: PROBABLE
+    note: Leica optical design for Lumix; Panasonic develops and builds compact cameras sold as Leica D-Lux/C-Lux/V-Lux/Digilux
+  certainty: PROBABLE
+- key: maker:reichert
+  notes:
+  - kind: family tie
+    to: maker:leitz
+    text: Carl Reichert was Ernst Leitz's son-in-law
+  certainty: PROBABLE
+- key: maker:rietzschel
+  certainty: PROBABLE
+- key: maker:rollei
+  sources:
+  - url:https://en.wikipedia.org/wiki/Rollei
+  - url:https://www.catawiki.com/stories/4233-how-rollei-cameras-became-a-success-story
+  - url:https://camera-wiki.org/wiki/Rollei
+  relations:
+  - to: maker:voigtlaender
+    kind: TAKEOVER
+    from: 1972
+    certainty: PROBABLE
+    note: Rollei takes over Voigtländer
+  certainty: PROBABLE
+- key: maker:ross
+  certainty: PROBABLE
+- key: maker:sinar
+  name: Sinar
+  names:
+  - name: Sinar AG (Familie Koch)
+    from: 1948
+    to: 2005
+  - name: Sinar AG (Jenoptik-Mehrheit, ab 2007 Alleinbesitz)
+    from: 2005
+    to: 2009
+  - name: Sinar Photography AG
+    from: 2009
+    to: 2013
+  - name: Sinar (Leica Camera AG)
+    from: 2013
+  from: 1948
+  new: true
+  sources:
+  - url:https://en.wikipedia.org/wiki/Sinar_AG
+  relations:
+  - to: maker:leitz
+    kind: TAKEOVER
+    from: 2013
+    certainty: PROBABLE
+    note: Leica Camera AG takes over Sinar
+  certainty: PROBABLE
+- key: maker:staeble
+  sources:
+  - url:https://camera-wiki.org/wiki/Staeble
+  - url:https://de.wikipedia.org/wiki/Franz_Staeble
+  - url:https://archive.org/details/photographische-mitteilungen-48
+  relations:
+  - to: maker:agfa
+    kind: TAKEOVER
+    from: 1969
+    certainty: PROBABLE
+    note: Agfa buys the Staeble works
+  certainty: PROBABLE
+- key: maker:steinheil
+  notes:
+  - kind: design licence
+    to: maker:voigtlaender
+    text: joint manufacturing right for the Orthostigmat I / Collinear
+    year: 1895
+  certainty: PROBABLE
+- key: maker:t-cooke-sons
+  name: T. Cooke & Sons
+  names:
+  - name: Thomas Cooke, York
+    from: 1837
+    to: 1868
+  - name: T. Cooke & Sons
+    from: 1868
+    to: 1922
+  - name: Cooke, Troughton & Simms (ab 1924 Vickers)
+    from: 1922
+    to: 1988
+  from: 1837
+  to: 1988
+  new: true
+  notes:
+  - kind: design licence
+    to: maker:voigtlaender
+    text: Triple Anastigmat
+    year: 1897
+  certainty: PROBABLE
+- key: maker:uca
+  sources:
+  - url:https://camera-wiki.org/wiki/ELOP
+  - url:https://kamera-register.club-daguerre.de/en/hersteller/elop/
+  relations:
+  - to: maker:agfa
+    kind: TAKEOVER
+    from: 1952
+    certainty: PROBABLE
+    note: UCA bought by Agfa
+  certainty: PROBABLE
+- key: maker:van-neck
+  name: Van Neck (Peeling & Van Neck)
+  names:
+  - name: Van Neck & Company
+    from: 1897
+    to: 1919
+  - name: Peeling & Van Neck
+    from: 1919
+    to: 1949
+  from: 1897
+  to: 1949
+  new: true
+  sources:
+  - url:https://camera-wiki.org/wiki/Van_Neck
+  - url:https://kamera-register.club-daguerre.de/de/hersteller/van-neck/
+  relations:
+  - to: maker:goerz
+    kind: TAKEOVER
+    from: 1919
+    certainty: PROBABLE
+    note: takeover of the London Goerz works
+  certainty: PROBABLE
+- key: maker:voigtlaender
+  sources:
+  - url:https://de.wikipedia.org/wiki/Voigtl%C3%A4nder
+  relations:
+  - to: maker:zeiss-ikon
+    kind: MERGER
+    from: 1965
+    certainty: PROBABLE
+    note: combined with Zeiss Ikon
+  - to: maker:rollei
+    kind: TAKEOVER
+    from: 1972
+    certainty: PROBABLE
+    note: Rollei takes over Voigtländer
+  certainty: PROBABLE
+- key: maker:wild-heerbrugg
+  name: Wild Heerbrugg
+  names:
+  - name: Wild Heerbrugg AG
+    from: 1921
+    to: 1987
+  - name: Wild Leitz (ab 1989 Wild Leitz AG)
+    from: 1987
+    to: 1990
+  from: 1921
+  to: 1990
+  new: true
+  sources:
+  - url:https://camera-wiki.org/wiki/Wild
+  - url:https://kamera-register.club-daguerre.de/en/hersteller/wild-heerbrugg/
+  relations:
+  - to: maker:leitz
+    kind: MERGER
+    from: 1987
+    certainty: PROBABLE
+    note: merger of Wild Heerbrugg and Ernst Leitz
+  certainty: PROBABLE
+- key: maker:wollensak
+  certainty: PROBABLE
+- key: maker:zeiss-ikon
+  sources:
+  - url:https://en.wikipedia.org/wiki/Zeiss_Ikon
+  - url:https://de.wikipedia.org/wiki/Zeiss_Ikon
+  - url:https://camera-wiki.org/wiki/Zeiss_Ikon
+  relations:
+  - to: maker:goerz
+    kind: MERGER
+    from: 1926
+    certainty: PROBABLE
+    note: Goerz camera making merges into Zeiss Ikon
+  certainty: PROBABLE
+- key: maker:zenza-bronica
+  sources:
+  - url:https://en.wikipedia.org/wiki/Bronica
+  - url:https://petapixel.com/bronica-history/
+  - url:https://camera-wiki.org/wiki/Bronica
+  relations:
+  - to: maker:nikon
+    kind: PARTNER
+    from: 1959
+    certainty: PROBABLE
+    note: Nikkor lenses for early Bronicas
+  certainty: PROBABLE
+skipped:
+- source: cosina -> voigtlaender (Lizenz 1999)
+  reason: 'brand licence: in brands.yaml'

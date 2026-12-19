@@ -1,0 +1,292 @@
+export: collection.yaml
+format_version: 1
+generated: '2026-12-17'
+makers:
+- leitz
+- nikon
+- voigtlaender
+- goerz
+- agfa
+records:
+- key: item:lenses/voigtlaender/index.md
+  status: OWNED
+  model: lens:euryskop-iv-f5.6-1878
+  serial: '25049'
+  built:
+    earliest: 1881
+    latest: 1881
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  note: 'brass lens No. 25049. Markings: Engraving: ''3.'' (size/series number) above ''No 25049'' in oval flourish; below
+    the Waterhouse slot ''Voigtländer & Sohn, Wien, Braunschweig''. Polished brass, front thread for cap/hood.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/nikon-nikkor-s-35mm-f2.8/index.md
+  status: OWNED
+  lens: lens:nikkor-s-auto-35mm-f2.8-1959/v1@nikon-f#pre-ai
+  note: 'Markings: Front ring ''Nikon  NIKKOR-S Auto 1:…'' — focal-length/serial part hidden by the filter rim; colour-coded
+    aperture scale and depth-of-field marks; distance scale ft (∞ 15 7 5 4 3 2.5 2) and m (∞ 5 2 1.5 1 0.8 0.7 0.6); focal
+    length (f=3.5cm / 35mm) not legible in photo.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/nikon-nikkor-28-45mm-f4.5/index.md
+  status: OWNED
+  model: lens:zoom-nikkor-28-45mm-f4.5-1975
+  note: 'AI version (according to eBay). Markings: Distance scale ft (yellow) ∞-30-15-10-7-5-4-3-2.5 / m ∞-10-5-3-2-1.5-1.2-1-0.8.
+    Two-touch zoom with separate zoom ring. Nikon front cap ''Nikon''.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/nikon-nikkor-50mm-f1.8-ai-s/index.md
+  status: OWNED
+  model: lens:nikkor-ai-50mm-f1.8-1978
+  built:
+    earliest: 1980
+    latest: 1980
+  built_certainty: PROBABLE
+  note: No. 1798539, 1980/81 by serial number.
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:lenses/nikon-af-zoom-nikkor-24-50mm-f3.3-4.5/index.md
+  status: OWNED
+  model: lens:af-zoom-nikkor-24-50mm-f3.3-4.5-1987
+  note: 'Markings: Aperture ring 3.3(3.9)-5.6-8-11-16-22 with orange min aperture 22; M/A focus window with m/ft scale (0.6
+    m close focus); zoom marks 24/35; front ring ''24-50mm 1:3.3-4.5''; mounted on Nikon F-301 (same photo as cameras/nikon-f-301).'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/nikon-af-s-18-35mm-f3.5-4.5g-ed/index.md
+  status: OWNED
+  lens: lens:af-s-18-35mm-f3.5-4.5g-ed-2013/v1@nikon-f#af-d
+  note: 'possibly the older AF 18–35 mm D (with aperture ring). Markings: M/A–M switch; distance window ft/m; zoom scale 18
+    24 28 35; hood ''Nikon HB-66 MADE IN CHINA''; confirms the AF-S G ED version (not the older AF-D); no serial visible.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/nikon-nikkor-35-70mm-f3.5-4.8/index.md
+  status: OWNED
+  lens: lens:zoom-nikkor-ai-s-35-70mm-f3.5-4.8-1995/v1@nikon-f#ai-s
+  note: 'FM10 kit lens, made by Cosina. Markings: Front ring: ''Zoom-NIKKOR 35~70mm 1:3.…''; zoom scale 35 50 70; distance
+    scale ∞ 5 2 1 0.7 m / ft 10 5 3 2; no serial visible. Note: min. focus 0.7 m and AI-S style ring may indicate the 1980s
+    AI-S Zoom-Nikkor 35-70 f/3.5-4.8 rather than the Cosina-built FM10 kit lens (not verifiable from this single photo).'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/voigtlaender-roll-film-camera-1929/index.md
+  status: OWNED
+  camera: camera:voigtlaender-rollfilm-1927
+  serial: '503273'
+  built:
+    earliest: 1929
+    latest: 1929
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  shutter: shutter:compur
+  note: 'Markings: Focusing scale lever on bed in ''Meter''; wire-frame finder plus brilliant finder; handwritten collector
+    label on stand.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/voigtlaender-brillant/index.md
+  status: OWNED
+  camera: camera:voigtlaender-brillant-1932
+  fitted_with: lens:skopar-f4.5-1926
+  shutter: shutter:compur
+  note: 'Markings: Lens ''Anastigmat Skopar 1:4,5 F=7,5cm Voigtländer Braunschweig''; lens serial not visible; Bakelite body,
+    folding hood with V logo.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/voigtlaender-bessa/index.md
+  status: OWNED
+  camera: camera:voigtlaender-bessa-1929
+  fitted_with: lens:voigtar-f4.5-1935
+  serial: '989261'
+  built:
+    earliest: 1934
+    latest: 1934
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  shutter: shutter:compur
+  note: 'Markings: Lens ring: ''Anastigmat Voigtar 1:4,5 F=11 cm Voigtländer-Braunschweig Nr. 989261''; aperture scale 4.5
+    5.6 … ; focus scale ∞ 15? 10 8 … (front-cell focusing); shutter rim number partly visible ''…4857''; brown leather case.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/voigtlaender-vito-ii/index.md#1
+  status: OWNED
+  camera: camera:voigtlaender-vito-ii-1949
+  fitted_with: lens:color-skopar-50mm-f3.5-1949
+  shutter: shutter:prontor-s
+  note: 'sub-model of the 1940s version. Markings: Lens ring: ''VOIGTLÄNDER COLOR-SKOPAR 1:3,5/50''. Depth-of-field scale
+    on focusing ring: 16-11-8-5,6-3,5 ▼ 3,5-5,6-8-11-16. Accessory shoe on top plate, optical viewfinder, folding body with
+    self-erecting struts.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/voigtlaender-vito-ii/index.md#2
+  status: OWNED
+  camera: camera:voigtlaender-vito-ii-1949
+  fitted_with: lens:color-skopar-50mm-f3.5-1949
+  shutter: shutter:prontor-s
+  note: 'sub-model of the 1940s version. Markings: Lens ring: ''VOIGTLÄNDER COLOR-SKOPAR 1:3,5/50''. Depth-of-field scale
+    on focusing ring: 16-11-8-5,6-3,5 ▼ 3,5-5,6-8-11-16. Accessory shoe on top plate, optical viewfinder, folding body with
+    self-erecting struts.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/nikon-nikomat-ftn/index.md
+  status: OWNED
+  camera: camera:nikomat-ftn-1967
+  shutter: shutter:copal
+  note: 'No. 3635548. Markings: Prism front engraved ''Nikomat'' (domestic/European name; US ''Nikkormat''). Accessory shoe
+    clipped on prism, self-timer lever, depth-of-field preview button, chrome body.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/nikon-fe/index.md
+  status: OWNED
+  camera: camera:nikon-fe-1978
+  serial: '1798539'
+  note: 'silver, with Nikkor 50 mm f/1.8 AI-S No. 1798539 (wrongly listed as a Nikon FM on eBay). Markings: Serial is the
+    LENS number: ''NIKKOR 50mm 1:1.8 1798539 Nikon'' (compact AI/AI-S-type 50/1.8 with ''Nikon'' on front ring). Body model
+    designation (FM vs. FE) not visible in this photo; silver chrome body. Accessory: ''Kenko? 52mm SL-1A'' filter (brand
+    low confidence).'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/nikon-f-301/index.md
+  status: OWNED
+  camera: camera:nikon-f-301-1985
+  note: 'Markings: Fitted with AF Nikkor 24-50mm 1:3.3-4.5; Nikon SB-22 flash and its manual (Autofokus-Blitzgerät) in photo;
+    Nikon lens cap and pouch.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/nikon-f4/index.md
+  status: OWNED
+  camera: camera:nikon-f4-1988
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:cameras/nikon-f90/index.md#1
+  status: OWNED
+  camera: camera:nikon-f90-1992
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:cameras/nikon-f90/index.md#2
+  status: OWNED
+  camera: camera:nikon-f90-1992
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:cameras/nikon-f100/index.md
+  status: OWNED
+  camera: camera:nikon-f100-1998
+  note: 'with MB-15 battery grip. Markings: Body with Nikon body cap (''Nikon Japan'' type cap); focus-mode selector M/S/C;
+    PC sync terminal. Separate vertical battery grip shown next to body (model designation not legible; consistent with MB-15).'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/nikon-f75/index.md
+  status: OWNED
+  camera: camera:nikon-f75-2003
+  note: 'Markings: Black body without lens; red grip accent; built-in pop-up flash housing; no other text legible.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/nikon-f55/index.md
+  status: OWNED
+  camera: camera:nikon-f55-2002
+  certainty: PROBABLE
+  sources:
+  - source:own-collection
+- key: item:cameras/nikon-fm10/index.md
+  status: OWNED
+  camera: camera:nikon-fm10-1995
+  note: 'Markings: Champagne/silver-gold top cover finish; dealer watermark ''F1 Camera''.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:cameras/nikon-d750/index.md
+  status: OWNED
+  camera: camera:nikon-d750-2014
+  note: 'No. 6181401. Markings: Body only with body cap; FX badge; serial not visible in this image (known Nr. 6181401 cannot
+    be verified from photo).'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/goerz-doppel-anastigmat-serie-iii-no0-120mm-sn59722/index.md
+  status: OWNED
+  lens: lens:doppel-anastigmat-serie-iii-f7.7-1893/v1@barrel#unknown
+  built:
+    earliest: 1898
+    latest: 1898
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  note: 'aperture f/6 according to the listing; date estimated. Markings: Aperture scale engraved on flange next to index:
+    ''8'' then further marks (10? 12? 16?, partly upside-down, low); front-ring inscription mostly worn/out of focus — fragments
+    ''…00 …'' / ''…No …'' only (low); serial 59722 not legible in this photo; brass + black barrel.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/goerz-doppel-anastigmat-serie-iii-no00-90mm-sn40683/index.md
+  status: OWNED
+  lens: lens:doppel-anastigmat-serie-iii-f7.7-1893/v1@barrel#unknown
+  serial: '40683'
+  engraving: Doppel-Anastigmat D.R.P. Serie III/00. F. 90 m/m No. 40683. C. P. Goerz Berlin
+  built:
+    earliest: 1897
+    latest: 1897
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  note: removed from the Pipon Frères Self Worker; dated by serial number.
+  certainty: SURE
+  sources:
+  - source:own-collection
+- key: item:lenses/goerz-dagor-120mm-f6.8-sn183185/index.md
+  status: OWNED
+  model: lens:dagor-f6.8-1900
+  serial: '183185'
+  built:
+    earliest: 1907
+    latest: 1907
+    circa: true
+  built_certainty: GUESSED
+  built_sources:
+  - source:serial-number
+  note: 'adapted to M42; date estimated. Markings: Front ring: ''DOPP.-ANASTIGMAT Serie III. DAGOR F=120mm 1:6,8 PAT. C.P.
+    GOERZ BERLIN No. 183185''; aperture ring with exposure-ratio scale 3(?) 6 12 24 48 96 192 (Goerz relative exposure numbers);
+    loose black tube/ring alongside.'
+  certainty: SURE
+  sources:
+  - source:own-collection
+serial_tables:
+- company: maker:goerz
+  method: LINEAR
+  points:
+  - serial: 30000
+    year: 1896
+    source: url:https://espensusort.no/vintage-lens-year-calculator
+  - serial: 100000
+    year: 1900
+    source: url:https://espensusort.no/vintage-lens-year-calculator
+skipped:
+- source: accessories/nikon-dw-20-waist-level-finder/index.md
+  reason: 'accessory: not part of this export'
+- source: accessories/nikon-speedlight-sb-22/index.md
+  reason: 'accessory: not part of this export'

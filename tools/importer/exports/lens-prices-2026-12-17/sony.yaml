@@ -1,0 +1,812 @@
+a-20mm-f2.8-2006:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony 20mm F/2.8 (SAL20F28)
+    url: https://thelensdb.com/lenses/sony-20mm-f28-2006
+    used_usd: $146–$280
+    variant: false
+a-24-105mm-f3.5-4.5-2006:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony 24-105mm F/3.5-4.5 (SAL24105)
+    url: https://thelensdb.com/lenses/sony-24-105mm-f35-45-2006
+    used_usd: $59–$122
+    variant: false
+a-28-75mm-f2.8-sam-2009:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony 28-75mm F/2.8 SAM (SAL2875)
+    url: https://thelensdb.com/lenses/sony-28-75mm-f28-sam-2009
+    used_usd: $185–$351
+    variant: false
+a-28mm-f2.8-2006:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony 28mm F/2.8 (SAL28F28)
+    url: https://thelensdb.com/lenses/sony-28mm-f28-2006
+    used_usd: $46–$118
+    variant: false
+a-300mm-f2.8-g-2006:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony 300mm F/2.8 G SSM II (SAL300F28G2)
+    url: https://thelensdb.com/lenses/sony-300mm-f28-g-ssm-ii-2012
+    used_usd: $1,677–$2,977
+    variant: true
+a-35mm-f1.4-g-2006:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony 35mm F/1.4 G [SAL35F14G]
+    url: https://thelensdb.com/lenses/sony-35mm-f14-g-sal35f14g-2006
+    used_usd: $279–$493
+    variant: false
+a-500mm-f4-g-ssm-2012:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony 500mm F/4 G SSM (SAL500F40G)
+    url: https://thelensdb.com/lenses/sony-500mm-f4-g-ssm-2012
+    used_usd: $4,199–$5,341
+    variant: false
+a-50mm-f1.4-2006:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony 50mm F/1.4 (SAL50F14)
+    url: https://thelensdb.com/lenses/sony-50mm-f14-2006
+    used_usd: $86–$150
+    variant: false
+a-70-200mm-f2.8-g-2006:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sony 70-200mm F/2.8 G SSM II (SAL70200G2)
+    url: https://thelensdb.com/lenses/sony-70-200mm-f28-g-ssm-ii-2013
+    used_usd: $950–$1,290
+    variant: true
+a-70-300mm-f4.5-5.6-g-ssm-2008:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sony 70-300mm F/4.5-5.6 G SSM II (SAL70300G2)
+    url: https://thelensdb.com/lenses/sony-70-300mm-f45-56-g-ssm-ii-2014
+    used_usd: $238–$590
+    variant: true
+a-70-400mm-f4-5.6-g-ssm-2008:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sony 70-400mm F/4-5.6 G SSM II (SAL70400G2)
+    url: https://thelensdb.com/lenses/sony-70-400mm-f4-56-g-ssm-ii-2013
+    used_usd: $680–$900
+    variant: true
+a-75-300mm-f4.5-5.6-2006:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony 75-300mm F/4.5-5.6 (SAL75300)
+    url: https://thelensdb.com/lenses/sony-75-300mm-f45-56-2006
+    used_usd: $55–$89
+    variant: false
+a-85mm-f2.8-sam-2010:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony 85mm F/2.8 SAM (SAL85F28)
+    url: https://thelensdb.com/lenses/sony-85mm-f28-sam-2010
+    used_usd: $60–$160
+    variant: false
+a-distagon-24mm-f2-za-ssm-2010:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony Carl Zeiss Distagon T* 24mm F/2 ZA SSM (SAL24F20Z)
+    url: https://thelensdb.com/lenses/sony-carl-zeiss-distagon-t-24mm-f2-za-ssm-2010
+    used_usd: $300–$390
+    variant: false
+a-dt-11-18mm-f4.5-5.6-2006:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony DT 11-18mm F/4.5-5.6 (SAL1118)
+    url: https://thelensdb.com/lenses/sony-dt-11-18mm-f45-56-2006
+    used_usd: $65–$180
+    variant: false
+a-dt-16-105mm-f3.5-5.6-2007:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony DT 16-105mm F/3.5-5.6 (SAL16105)
+    url: https://thelensdb.com/lenses/sony-dt-16-105mm-f35-56-2007
+    used_usd: $43–$202
+    variant: false
+a-dt-16-50mm-f2.8-ssm-2011:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony DT 16-50mm F/2.8 SSM (SAL1650)
+    url: https://thelensdb.com/lenses/sony-dt-16-50mm-f28-ssm-2011
+    used_usd: $115–$200
+    variant: false
+a-dt-18-135mm-f3.5-5.6-sam-2012:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony DT 18-135mm F/3.5-5.6 SAM (SAL18135)
+    url: https://thelensdb.com/lenses/sony-dt-18-135mm-f35-56-sam-2012
+    used_usd: $90–$155
+    variant: false
+a-dt-18-200mm-f3.5-6.3-2006:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sony DT 18-200mm F/3.5-6.3 (SAL18200)
+    url: https://thelensdb.com/lenses/sony-dt-18-200mm-f35-63-2006
+    used_usd: $60–$104
+    variant: false
+a-dt-18-250mm-f3.5-6.3-2007:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony DT 18-250mm F/3.5-6.3 (SAL18250)
+    url: https://thelensdb.com/lenses/sony-dt-18-250mm-f35-63-2007
+    used_usd: $73–$225
+    variant: false
+a-dt-18-55mm-f3.5-5.6-sam-2009:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sony DT 18-55mm F/3.5-5.6 SAM [SAL1855]
+    url: https://thelensdb.com/lenses/sony-dt-18-55mm-f35-56-sam-sal1855-2009
+    used_usd: $19–$80
+    variant: false
+a-dt-18-70mm-f3.5-5.6-2006:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony DT 18-70mm F/3.5-5.6 (SAL1870)
+    url: https://thelensdb.com/lenses/sony-dt-18-70mm-f35-56-2006
+    used_usd: $19–$56
+    variant: false
+a-dt-35mm-f1.8-sam-2010:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony DT 35mm F/1.8 SAM (SAL35F18)
+    url: https://thelensdb.com/lenses/sony-dt-35mm-f18-sam-2010
+    used_usd: $80–$130
+    variant: false
+a-dt-50mm-f1.8-sam-2009:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony DT 50mm F/1.8 SAM (SAL50F18)
+    url: https://thelensdb.com/lenses/sony-dt-50mm-f18-sam-2009
+    used_usd: $48–$120
+    variant: false
+a-dt-55-200mm-f4-5.6-2007:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sony DT 55-200mm F/4-5.6 SAM [SAL55200-2]
+    url: https://thelensdb.com/lenses/sony-dt-55-200mm-f4-56-sam-sal55200-2-2009
+    used_usd: $28–$60
+    variant: true
+a-dt-55-300mm-f4.5-5.6-sam-2012:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony DT 55-300mm F/4.5-5.6 SAM (SAL55300)
+    url: https://thelensdb.com/lenses/sony-dt-55-300mm-f45-56-sam-2012
+    used_usd: $71–$159
+    variant: false
+a-dt-macro-30mm-f2.8-sam-2009:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony DT 30mm F/2.8 Macro SAM [SAL30M28]
+    url: https://thelensdb.com/lenses/sony-dt-30mm-f28-macro-sam-sal30m28-2009
+    used_usd: $60–$81
+    variant: false
+a-dt-vario-sonnar-16-80mm-f3.5-4.5-za-2007:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony DT Carl Zeiss Vario-Sonnar T* 16-80mm F/3.5-4.5 ZA (SAL1680Z)
+    url: https://thelensdb.com/lenses/sony-dt-carl-zeiss-vario-sonnar-t-16-80mm-f35-45-za-2006
+    used_usd: $132–$200
+    variant: false
+a-fisheye-16mm-f2.8-2006:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony 16mm F/2.8 Fisheye (SAL16F28)
+    url: https://thelensdb.com/lenses/sony-16mm-f28-fisheye-2006
+    used_usd: $70–$250
+    variant: false
+a-macro-100mm-f2.8-2006:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony 100mm F/2.8 Macro (SAL100M28)
+    url: https://thelensdb.com/lenses/sony-100mm-f28-macro-2006
+    used_usd: $138–$211
+    variant: false
+a-macro-50mm-f2.8-2006:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony 50mm F/2.8 Macro (SAL50M28)
+    url: https://thelensdb.com/lenses/sony-50mm-f28-macro-2006
+    used_usd: $80–$295
+    variant: false
+a-planar-50mm-f1.4-za-ssm-2013:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sony Carl Zeiss Planar T* 50mm F1.4 ZA SSM
+    url: https://thelensdb.com/lenses/sony-carl-zeiss-planar-t-50mm-f1-4-za-ssm
+    used_usd: $500–$725
+    variant: false
+a-planar-85mm-f1.4-za-2006:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony Carl Zeiss Planar T* 85mm F/1.4 ZA [SAL85F14Z]
+    url: https://thelensdb.com/lenses/sony-carl-zeiss-planar-t-85mm-f14-za-sal85f14z-2006
+    used_usd: $350–$500
+    variant: false
+a-reflex-500mm-f8-2006:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony 500mm F/8 Reflex [SAL500F80]
+    url: https://thelensdb.com/lenses/sony-500mm-f8-reflex-sal500f80-2006
+    used_usd: $189–$350
+    variant: false
+a-sonnar-135mm-f1.8-za-2006:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sony 135mm F1.8 ZA Carl Zeiss Sonnar T*
+    url: https://thelensdb.com/lenses/sony-135mm-f1-8-za-carl-zeiss-sonnar-t
+    used_usd: $478–$650
+    variant: false
+a-stf-135mm-f2.8-2006:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony 135mm F/2.8 [T4.5] STF [SAL135F28]
+    url: https://thelensdb.com/lenses/sony-135mm-f28-t45-stf-sal135f28-2006
+    used_usd: $395–$474
+    variant: false
+a-vario-sonnar-16-35mm-f2.8-za-ssm-2008:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sony ZEISS Vario-Sonnar T* 16-35mm F/2.8 ZA SSM II (SAL1635Z2)
+    url: https://thelensdb.com/lenses/sony-zeiss-vario-sonnar-t-16-35mm-f28-za-ssm-ii-2015
+    used_usd: $350–$600
+    variant: true
+a-vario-sonnar-24-70mm-f2.8-za-ssm-2008:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony Carl Zeiss Vario-Sonnar T* 24-70mm F/2.8 ZA SSM (SAL2470Z)
+    url: https://thelensdb.com/lenses/sony-carl-zeiss-vario-sonnar-t-24-70mm-f28-za-ssm-2008
+    used_usd: $295–$470
+    variant: true
+a-vario-sonnar-24-70mm-f2.8-za-ssm-ii-2015:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sony Vario-Sonnar T* 24-70mm F2.8 ZA SSM II
+    url: https://thelensdb.com/lenses/sony-vario-sonnar-t-24-70mm-f2-8-za-ssm-ii
+    used_usd: $450–$999
+    variant: false
+e-10-18mm-f4-oss-2012:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony E 10-18mm F/4 OSS [SEL1018]
+    url: https://thelensdb.com/lenses/sony-e-10-18mm-f4-oss-sel1018-2012
+    used_usd: $199–$400
+    variant: false
+e-11mm-f1.8-2022:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sony E 11mm F1.8
+    url: https://thelensdb.com/lenses/sony-e-11mm-f1-8
+    used_usd: $350–$461
+    variant: false
+e-15mm-f1.4-g-2022:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sony E 15mm F1.4 G
+    url: https://thelensdb.com/lenses/sony-e-15mm-f1-4-g
+    used_usd: $410–$500
+    variant: false
+e-16-55mm-f2.8-g-2019:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony E 16-55mm F/2.8 G (SEL1655G)
+    url: https://thelensdb.com/lenses/sony-e-16-55mm-f28-g-2019
+    used_usd: $630–$938
+    variant: false
+e-16mm-f2.8-2010:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony E 16mm F/2.8 (SEL16F28)
+    url: https://thelensdb.com/lenses/sony-e-16mm-f28-2010
+    used_usd: $70–$90
+    variant: false
+e-18-135mm-f3.5-5.6-oss-2018:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony E 18-135mm F/3.5-5.6 OSS (SEL18135)
+    url: https://thelensdb.com/lenses/sony-e-18-135mm-f35-56-oss-2018
+    used_usd: $269–$360
+    variant: false
+e-18-200mm-f3.5-6.3-oss-2010:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sony E 18-200mm F/3.5-6.3 OSS [SEL18200]
+    url: https://thelensdb.com/lenses/sony-e-18-200mm-f35-63-oss-sel18200-2010
+    used_usd: $205–$280
+    variant: true
+e-18-200mm-f3.5-6.3-oss-le-2012:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sony E 18-200mm F/3.5-6.3 OSS LE (SEL18200LE)
+    url: https://thelensdb.com/lenses/sony-e-18-200mm-f35-63-oss-le-2012
+    used_usd: $242–$290
+    variant: false
+e-18-55mm-f3.5-5.6-oss-2010:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sony E 18-55mm F/3.5-5.6 OSS [SEL1855]
+    url: https://thelensdb.com/lenses/sony-e-18-55mm-f35-56-oss-sel1855-2010
+    used_usd: $60–$90
+    variant: false
+e-20mm-f2.8-2013:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony E 20mm F/2.8 (SEL20F28)
+    url: https://thelensdb.com/lenses/sony-e-20mm-f28-2013
+    used_usd: $190–$248
+    variant: false
+e-35mm-f1.8-oss-2012:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony E 35mm F/1.8 OSS (SEL35F18)
+    url: https://thelensdb.com/lenses/sony-e-35mm-f18-oss-2012
+    used_usd: $200–$280
+    variant: false
+e-50mm-f1.8-oss-2012:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sony E 50mm F1.8 OSS
+    url: https://thelensdb.com/lenses/sony-e-50mm-f1-8-oss
+    used_usd: $115–$166
+    variant: false
+e-55-210mm-f4.5-6.3-oss-2011:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony E 55-210mm F/4.5-6.3 OSS [SEL55210]
+    url: https://thelensdb.com/lenses/sony-e-55-210mm-f45-63-oss-sel55210-2011
+    used_usd: $106–$142
+    variant: false
+e-70-350mm-f4.5-6.3-g-oss-2019:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony E 70-350mm F/4.5-6.3 G OSS (SEL70350G)
+    url: https://thelensdb.com/lenses/sony-e-70-350mm-f45-63-g-oss-2019
+    used_usd: $304–$800
+    variant: false
+e-macro-30mm-f3.5-2011:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony E 30mm F/3.5 Macro (SEL30M35)
+    url: https://thelensdb.com/lenses/sony-e-30mm-f35-macro-2011
+    used_usd: $110–$171
+    variant: false
+e-pz-10-20mm-f4-g-2022:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony E 10-20mm F/4 G PZ [SELP1020G]
+    url: https://thelensdb.com/lenses/sony-e-10-20mm-f4-g-pz-selp1020g-2022
+    used_usd: $449–$689
+    variant: false
+e-pz-16-50mm-f3.5-5.6-oss-2012:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sony E 16-50mm F/3.5-5.6 OSS PZ [SELP1650]
+    url: https://thelensdb.com/lenses/sony-e-16-50mm-f35-56-oss-pz-selp1650-2012
+    used_usd: $57–$97
+    variant: false
+e-pz-18-105mm-f4-g-oss-2013:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony E PZ 18-105mm F4 G OSS
+    url: https://thelensdb.com/lenses/sony-e-pz-18-105mm-f4-g-oss
+    used_usd: $50–$399
+    variant: false
+e-pz-18-110mm-f4-g-oss-2017:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony E 18-110mm F/4 G OSS PZ (SELP18110G)
+    url: https://thelensdb.com/lenses/sony-e-18-110mm-f4-g-oss-pz-2016
+    used_usd: $999–$1,300
+    variant: false
+e-sonnar-24mm-f1.8-za-2011:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony E Carl Zeiss Sonnar T* 24mm F/1.8 ZA (SEL24F18Z)
+    url: https://thelensdb.com/lenses/sony-e-carl-zeiss-sonnar-t-24mm-f18-za-2011
+    used_usd: $240–$335
+    variant: false
+e-vario-tessar-16-70mm-f4-za-oss-2013:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony E ZEISS Vario-Tessar T* 16-70mm F/4 ZA OSS (SEL1670Z)
+    url: https://thelensdb.com/lenses/sony-e-zeiss-vario-tessar-t-16-70mm-f4-za-oss-2013
+    used_usd: $172–$372
+    variant: false
+fe-100-400mm-f4.5-5.6-gm-oss-2017:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 100-400mm F/4.5-5.6 GM OSS (SEL100400GM)
+    url: https://thelensdb.com/lenses/sony-fe-100-400mm-f45-56-gm-oss-2017
+    used_usd: $1,300–$1,700
+    variant: false
+fe-100-400mm-f5.6-8-oss-2026:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sony FE 100-400mm F5.6-8 OSS
+    url: https://thelensdb.com/lenses/sony-fe-100-400mm-f5-6-8-oss
+    used_usd: $725–$1,020
+    variant: false
+fe-12-24mm-f2.8-gm-2020:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 12-24mm F/2.8 GM (SEL1224GM)
+    url: https://thelensdb.com/lenses/sony-fe-12-24mm-f28-gm-2020
+    used_usd: $1,880–$2,835
+    variant: false
+fe-12-24mm-f4-g-2017:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 12-24mm F/4 G (SEL1224G)
+    url: https://thelensdb.com/lenses/sony-fe-12-24mm-f4-g-2017
+    used_usd: $950–$1,200
+    variant: false
+fe-135mm-f1.8-gm-2019:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 135mm F/1.8 GM (SEL135F18GM)
+    url: https://thelensdb.com/lenses/sony-fe-135mm-f18-gm-2019
+    used_usd: $850–$1,129
+    variant: false
+fe-14mm-f1.8-gm-2021:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 14mm F/1.8 GM (SEL14F18GM)
+    url: https://thelensdb.com/lenses/sony-fe-14mm-f18-gm-2021
+    used_usd: $939–$1,200
+    variant: false
+fe-16-25mm-f2.8-g-2024:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 16-25mm F/2.8 G [SEL1625G]
+    url: https://thelensdb.com/lenses/sony-fe-16-25mm-f28-g-sel1625g-2024
+    used_usd: $820–$1,078
+    variant: false
+fe-16-35mm-f2.8-gm-2017:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sony FE 16-35mm F/2.8 GM (SEL1635GM)
+    url: https://thelensdb.com/lenses/sony-fe-16-35mm-f28-gm-2017
+    used_usd: $977–$1,289
+    variant: false
+fe-16-35mm-f2.8-gm-ii-2023:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sony FE 16-35mm F/2.8 GM II [SEL1635GM2]
+    url: https://thelensdb.com/lenses/sony-fe-16-35mm-f28-gm-ii-sel1635gm2-2023
+    used_usd: $1,840–$2,099
+    variant: false
+fe-16mm-f1.8-g-2025:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 16mm F/1.8 G [SEL16F18G]
+    url: https://thelensdb.com/lenses/sony-fe-16mm-f18-g-sel16f18g-2025
+    used_usd: $700–$820
+    variant: false
+fe-20-70mm-f4-g-2023:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 20-70mm F/4 G [SEL2070G]
+    url: https://thelensdb.com/lenses/sony-fe-20-70mm-f4-g-sel2070g-2023
+    used_usd: $800–$1,015
+    variant: false
+fe-200-600mm-f5.6-6.3-g-oss-2019:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 200-600mm F/5.6-6.3 G OSS (SEL200600G)
+    url: https://thelensdb.com/lenses/sony-fe-200-600mm-f56-63-g-oss-2019
+    used_usd: $1,050–$1,650
+    variant: false
+fe-20mm-f1.8-g-2020:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 20mm F/1.8 G (SEL20F18G)
+    url: https://thelensdb.com/lenses/sony-fe-20mm-f18-g-2020
+    used_usd: $520–$600
+    variant: false
+fe-24-105mm-f4-g-oss-2017:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 24-105mm F/4 G OSS (SEL24105G)
+    url: https://thelensdb.com/lenses/sony-fe-24-105mm-f4-g-oss-2017
+    used_usd: $499–$730
+    variant: false
+fe-24-240mm-f3.5-6.3-oss-2015:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 24-240mm F/3.5-6.3 OSS (SEL24240)
+    url: https://thelensdb.com/lenses/sony-fe-24-240mm-f35-63-oss-2015
+    used_usd: $399–$550
+    variant: false
+fe-24-50mm-f2.8-g-2024:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 24-50mm F/2.8 G [SEL2450G]
+    url: https://thelensdb.com/lenses/sony-fe-24-50mm-f28-g-sel2450g-2024
+    used_usd: $840–$990
+    variant: false
+fe-24-70mm-f2.8-gm-2016:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 24-70mm F/2.8 GM (SEL2470GM)
+    url: https://thelensdb.com/lenses/sony-fe-24-70mm-f28-gm-2016
+    used_usd: $600–$1,321
+    variant: false
+fe-24-70mm-f2.8-gm-ii-2022:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 24-70mm F/2.8 GM II [SEL2470GM2]
+    url: https://thelensdb.com/lenses/sony-fe-24-70mm-f28-gm-ii-sel2470gm2-2022
+    used_usd: $1,500–$1,875
+    variant: false
+fe-24mm-f1.4-gm-2018:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 24mm F/1.4 GM (SEL24F14GM)
+    url: https://thelensdb.com/lenses/sony-fe-24mm-f14-gm-2018
+    used_usd: $729–$849
+    variant: false
+fe-24mm-f2.8-g-2021:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 24mm F/2.8 G (SEL24F28G)
+    url: https://thelensdb.com/lenses/sony-fe-24mm-f28-g-2021
+    used_usd: $410–$512
+    variant: false
+fe-28-60mm-f4-5.6-2021:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 28-60mm F/4-5.6 (SEL2860)
+    url: https://thelensdb.com/lenses/sony-fe-28-60mm-f4-56-2020
+    used_usd: $169–$200
+    variant: false
+fe-28-70mm-f2-gm-2024:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 28-70mm F2 GM
+    url: https://thelensdb.com/lenses/sony-fe-28-70mm-f2-gm
+    used_usd: $2,235–$2,909
+    variant: false
+fe-28-70mm-f3.5-5.6-oss-2013:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sony FE 28-70mm F/3.5-5.6 OSS II [SEL28702]
+    url: https://thelensdb.com/lenses/sony-fe-28-70mm-f35-56-oss-ii-sel28702-2025
+    used_usd: $140–$247
+    variant: true
+fe-28mm-f2-2015:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 28mm F/2 (SEL28F20)
+    url: https://thelensdb.com/lenses/sony-fe-28mm-f2-2015
+    used_usd: $145–$224
+    variant: false
+fe-300mm-f2.8-gm-oss-2024:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 300mm F/2.8 GM OSS [SEL300F28GM]
+    url: https://thelensdb.com/lenses/sony-fe-300mm-f28-gm-oss-sel300f28gm-2023
+    used_usd: $4,200–$5,758
+    variant: false
+fe-35mm-f1.4-gm-2021:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 35mm F/1.4 GM (SEL35F14GM)
+    url: https://thelensdb.com/lenses/sony-fe-35mm-f14-gm-2021
+    used_usd: $875–$1,099
+    variant: false
+fe-35mm-f1.8-2019:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 35mm F/1.8 (SEL35F18F)
+    url: https://thelensdb.com/lenses/sony-fe-35mm-f18-2019
+    used_usd: $255–$485
+    variant: false
+fe-400-800mm-f6.3-8-g-oss-2025:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 400-800mm F/6.3-8 G OSS [SEL400800G]
+    url: https://thelensdb.com/lenses/sony-fe-400-800mm-f63-8-g-oss-sel400800g-2025
+    used_usd: $1,963–$2,498
+    variant: false
+fe-400mm-f2.8-gm-oss-2018:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 400mm F/2.8 GM OSS (SEL400F28GM)
+    url: https://thelensdb.com/lenses/sony-fe-400mm-f28-gm-oss-2018
+    used_usd: $2,680–$8,817
+    variant: false
+fe-40mm-f2.5-g-2021:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 40mm F/2.5 G (SEL40F25G)
+    url: https://thelensdb.com/lenses/sony-fe-40mm-f25-g-2021
+    used_usd: $480–$576
+    variant: false
+fe-50-150mm-f2-gm-2025:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 50-150mm F/2 GM [SEL50150GM]
+    url: https://thelensdb.com/lenses/sony-fe-50-150mm-f2-gm-sel50150gm-2025
+    used_usd: $3,099–$3,598
+    variant: false
+fe-50mm-f1.2-gm-2021:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 50mm F/1.2 GM (SEL50F12GM)
+    url: https://thelensdb.com/lenses/sony-fe-50mm-f12-gm-2021
+    used_usd: $1,150–$1,459
+    variant: false
+fe-50mm-f1.4-gm-2023:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 50mm F/1.4 GM [SEL50F14GM]
+    url: https://thelensdb.com/lenses/sony-fe-50mm-f14-gm-sel50f14gm-2023
+    used_usd: $800–$1,069
+    variant: false
+fe-50mm-f1.8-2016:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 50mm F/1.8 (SEL50F18F)
+    url: https://thelensdb.com/lenses/sony-fe-50mm-f18-2016
+    used_usd: $119–$170
+    variant: false
+fe-50mm-f2.5-g-2021:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 50mm F/2.5 G (SEL50F25G)
+    url: https://thelensdb.com/lenses/sony-fe-50mm-f25-g-2021
+    used_usd: $360–$470
+    variant: false
+fe-600mm-f4-gm-oss-2019:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 600mm F/4 GM OSS (SEL600F40GM)
+    url: https://thelensdb.com/lenses/sony-fe-600mm-f4-gm-oss-2019
+    used_usd: $1,600–$11,500
+    variant: false
+fe-70-200mm-f2.8-gm-oss-2017:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sony FE 70-200mm F/2.8 GM OSS (SEL70200GM)
+    url: https://thelensdb.com/lenses/sony-fe-70-200mm-f28-gm-oss-2016
+    used_usd: $1,300–$1,600
+    variant: false
+fe-70-200mm-f2.8-gm-oss-ii-2021:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sony FE 70-200mm F/2.8 GM OSS II (SEL70200GM2)
+    url: https://thelensdb.com/lenses/sony-fe-70-200mm-f28-gm-oss-ii-2021
+    used_usd: $1,899–$2,300
+    variant: false
+fe-70-200mm-f4-g-oss-2014:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 70-200mm F/4 G OSS (SEL70200G)
+    url: https://thelensdb.com/lenses/sony-fe-70-200mm-f4-g-oss-2013
+    used_usd: $622–$820
+    variant: false
+fe-70-300mm-f4.5-5.6-g-oss-2016:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sony FE 70-300mm F/4.5-5.6 G OSS (SEL70300G)
+    url: https://thelensdb.com/lenses/sony-fe-70-300mm-f45-56-g-oss-2016
+    used_usd: $493–$750
+    variant: false
+fe-85mm-f1.4-gm-2016:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 85mm F/1.4 GM (SEL85F14GM)
+    url: https://thelensdb.com/lenses/sony-fe-85mm-f14-gm-2016
+    used_usd: $630–$872
+    variant: false
+fe-85mm-f1.4-gm-ii-2024:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 85mm F/1.4 GM II [SEL85F14GM2]
+    url: https://thelensdb.com/lenses/sony-fe-85mm-f14-gm-ii-sel85f14gm2-2024
+    used_usd: $1,210–$1,607
+    variant: false
+fe-85mm-f1.8-2017:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 85mm F/1.8 (SEL85F18)
+    url: https://thelensdb.com/lenses/sony-fe-85mm-f18-2017
+    used_usd: $280–$400
+    variant: false
+fe-distagon-35mm-f1.4-za-2015:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE ZEISS Distagon T* 35mm F/1.4 ZA (SEL35F14Z)
+    url: https://thelensdb.com/lenses/sony-fe-zeiss-distagon-t-35mm-f14-za-2015
+    used_usd: $336–$499
+    variant: false
+fe-macro-100mm-f2.8-gm-oss-2025:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 100mm F/2.8 Macro GM OSS [SEL100M28GM]
+    url: https://thelensdb.com/lenses/sony-fe-100mm-f28-macro-gm-oss-sel100m28gm-2025
+    used_usd: $1,055–$1,424
+    variant: false
+fe-macro-50mm-f2.8-2016:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 50mm F/2.8 Macro (SEL50M28)
+    url: https://thelensdb.com/lenses/sony-fe-50mm-f28-macro-2016
+    used_usd: $300–$391
+    variant: false
+fe-macro-70-200mm-f4-g-oss-ii-2023:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 70-200mm F/4 Macro G OSS II [SEL70200G2]
+    url: https://thelensdb.com/lenses/sony-fe-70-200mm-f4-macro-g-oss-ii-sel70200g2-2023
+    used_usd: $1,148–$1,420
+    variant: false
+fe-macro-90mm-f2.8-g-oss-2015:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 90mm F/2.8 Macro G OSS (SEL90M28G)
+    url: https://thelensdb.com/lenses/sony-fe-90mm-f28-macro-g-oss-2015
+    used_usd: $426–$600
+    variant: false
+fe-planar-50mm-f1.4-za-2016:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE ZEISS Planar T* 50mm F/1.4 ZA SSM (SEL50F14Z)
+    url: https://thelensdb.com/lenses/sony-fe-zeiss-planar-t-50mm-f14-za-ssm-2016
+    used_usd: $400–$665
+    variant: false
+fe-pz-16-35mm-f4-g-2022:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 16-35mm F/4 G PZ [SELP1635G]
+    url: https://thelensdb.com/lenses/sony-fe-16-35mm-f4-g-pz-selp1635g-2022
+    used_usd: $550–$936
+    variant: false
+fe-pz-28-135mm-f4-g-oss-2014:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 28-135mm F/4 G OSS PZ (SELP28135G)
+    url: https://thelensdb.com/lenses/sony-fe-28-135mm-f4-g-oss-pz-2014
+    used_usd: $391–$1,599
+    variant: false
+fe-sonnar-35mm-f2.8-za-2013:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE Carl Zeiss Sonnar T* 35mm F/2.8 ZA (SEL35F28Z)
+    url: https://thelensdb.com/lenses/sony-fe-carl-zeiss-sonnar-t-35mm-f28-za-2013
+    used_usd: $229–$380
+    variant: false
+fe-sonnar-55mm-f1.8-za-2013:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE Carl Zeiss Sonnar T* 55mm F/1.8 ZA (SEL55F18Z)
+    url: https://thelensdb.com/lenses/sony-fe-carl-zeiss-sonnar-t-55mm-f18-za-2013
+    used_usd: $250–$435
+    variant: false
+fe-stf-100mm-f2.8-gm-oss-2017:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE 100mm F/2.8 [T5.6] STF GM OSS (SEL100F28GM)
+    url: https://thelensdb.com/lenses/sony-fe-100mm-f28-t56-stf-gm-oss-2017
+    used_usd: $600–$1,100
+    variant: false
+fe-vario-tessar-16-35mm-f4-za-oss-2014:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE ZEISS Vario-Tessar T* 16-35mm F/4 ZA OSS (SEL1635Z)
+    url: https://thelensdb.com/lenses/sony-fe-zeiss-vario-tessar-t-16-35mm-f4-za-oss-2014
+    used_usd: $250–$761
+    variant: false
+fe-vario-tessar-24-70mm-f4-za-oss-2014:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sony FE Carl Zeiss Vario-Tessar T* 24-70mm F/4 ZA OSS [SEL2470Z]
+    url: https://thelensdb.com/lenses/sony-fe-carl-zeiss-vario-tessar-t-24-70mm-f4-za-oss-sel2470z-2013
+    used_usd: $180–$426
+    variant: false

@@ -1,0 +1,49 @@
+aurora-35mm-f1.4-2025:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sirui AURORA AF 35mm F/1.4
+    url: https://thelensdb.com/lenses/sirui-aurora-af-35mm-f14-2025
+    used_usd: $348–$400
+    variant: false
+aurora-85mm-f1.4-2024:
+  thelensdb:
+    date: '2026-12-06'
+    name: Sirui Aurora 85mm F1.4
+    url: https://thelensdb.com/lenses/sirui-aurora-85mm-f1-4
+    used_usd: $280–$400
+    variant: false
+sniper-16mm-f1.2-2024:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sirui SNIPER AF 16mm F/1.2
+    url: https://thelensdb.com/lenses/sirui-sniper-af-16mm-f12-2024
+    used_usd: $180–$265
+    variant: false
+sniper-23mm-f1.2-2023:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sirui SNIPER AF 23mm F/1.2
+    url: https://thelensdb.com/lenses/sirui-sniper-af-23mm-f12-2023
+    used_usd: $185–$266
+    variant: false
+sniper-33mm-f1.2-2023:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sirui SNIPER AF 33mm F/1.2
+    url: https://thelensdb.com/lenses/sirui-sniper-af-33mm-f12-2023
+    used_usd: $150–$349
+    variant: false
+sniper-56mm-f1.2-2023:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sirui SNIPER AF 56mm F/1.2
+    url: https://thelensdb.com/lenses/sirui-sniper-af-56mm-f12-2023
+    used_usd: $163–$265
+    variant: false
+sniper-75mm-f1.2-2024:
+  thelensdb:
+    date: '2026-12-07'
+    name: Sirui SNIPER AF 75mm F/1.2
+    url: https://thelensdb.com/lenses/sirui-sniper-af-75mm-f12-2024
+    used_usd: $170–$407
+    variant: false
