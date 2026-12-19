@@ -42,7 +42,8 @@
 #   7. photracs/tools/config-diff.sh: no configuration drift
 #   8. snapshot unchanged in git (photracs_tests_ui/snapshot/)
 #   9. schema from step 2 equals docs/reference/_generated/schema.graphqls
-#  10. cyrodracs_docs build.sh build and check (--strict with --strict)
+#  10. docs: cyrodracs_docs build.sh build and check (--strict with --strict),
+#      photracs_docs build.sh build (on the sibling's tools)
 # full adds: flutter tests and release check always, photracs_tests_ui/run.sh, the backend.log
 # of that run says "Database migrations: up to date (", and check --strict.
 # Test counts: FAIL 0 and PASS > 0 per suite; SKIP must equal the newest
@@ -75,6 +76,7 @@ APP="$WS/photracs"        # the application (this repo)
 FRONTEND="$WS/cyrodracs_frontend"   # the frontend library
 APPFRONT="$WS/photracs_frontend"   # the web app on it
 DOCS="$WS/cyrodracs_docs"
+APPDOCS="$WS/photracs_docs"   # the app's docs site on the tools of $DOCS
 UITESTS="$WS/photracs_tests_ui"
 DEV_DB="${GATE_DEV_DB:-$WS/cyrodracs_db/appConfig.db}"
 SNAP_DB="${GATE_SNAPSHOT_DB:-$UITESTS/snapshot/photracs.db}"
@@ -87,8 +89,8 @@ COUNTS="$CACHE/gate.counts"
 FRONT_KEY="$CACHE/gate.frontend.key"
 DEV_PORT="${GATE_DEV_PORT:-8090}"
 # Required repos, explicit (plan-ef.md section 8): grows with the split,
-# photracs_frontend since E5a, + photracs_docs (F1).
-REPOS=(cyrodracs cyrodracs_frontend cyrodracs_docs photracs_tests_ui photracs photracs_frontend)
+# photracs_frontend since E5a, photracs_docs since F1.
+REPOS=(cyrodracs cyrodracs_frontend cyrodracs_docs photracs_tests_ui photracs photracs_frontend photracs_docs)
 
 usage() { sed -n '3,17p' "${BASH_SOURCE[0]}" | sed 's/^# \{0,1\}//'; }
 
@@ -473,8 +475,10 @@ else
 fi
 
 # --- 10. docs -----------------------------------------------------------------
-(cd "$DOCS" && ./build.sh build) > "$RUN/docs-build.log" 2>&1 \
-  && ok "docs build" || bad "docs build (see docs-build.log)"
+(cd "$DOCS" && CYRODRACS_WORKSPACE="$WS" ./build.sh build) > "$RUN/docs-build.log" 2>&1 \
+  && ok "docs build (cyrodracs_docs)" || bad "docs build (cyrodracs_docs; see docs-build.log)"
+(cd "$APPDOCS" && CYRODRACS_WORKSPACE="$WS" ./build.sh build) > "$RUN/appdocs-build.log" 2>&1 \
+  && ok "docs build (photracs_docs)" || bad "docs build (photracs_docs; see appdocs-build.log)"
 if [ $STRICT = 1 ]; then
   (cd "$DOCS" && CYRODRACS_WORKSPACE="$WS" ./build.sh check --strict) > "$RUN/docs-check.log" 2>&1; rc=$?
 else
