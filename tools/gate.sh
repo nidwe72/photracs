@@ -75,8 +75,8 @@ COUNTS="$CACHE/gate.counts"
 FRONT_KEY="$CACHE/gate.frontend.key"
 DEV_PORT="${GATE_DEV_PORT:-8090}"
 # Required repos, explicit (plan-ef.md section 8): grows with the split,
-# + photracs_frontend (E5a), + photracs_docs (F1).
-REPOS=(cyrodracs cyrodracs_frontend cyrodracs_docs photracs_tests_ui photracs)
+# photracs_frontend since E5a, + photracs_docs (F1).
+REPOS=(cyrodracs cyrodracs_frontend cyrodracs_docs photracs_tests_ui photracs photracs_frontend)
 
 usage() { sed -n '3,16p' "${BASH_SOURCE[0]}" | sed 's/^# \{0,1\}//'; }
 

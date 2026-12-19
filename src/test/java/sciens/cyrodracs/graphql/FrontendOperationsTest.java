@@ -34,12 +34,14 @@ import graphql.validation.Validator;
  * lacks, GraphQL rejects the whole request, and the frontend's widget tests
  * cannot see that (their fake link answers any operation).
  *
- * <p>Reads {@code cyrodracs_frontend/lib/**}{@code /*.dart} from the
- * workspace ({@link Workspace}: environment variable {@code CYRODRACS_WORKSPACE},
+ * <p>Reads {@code cyrodracs_frontend/lib/**}{@code /*.dart} (the library) and
+ * {@code photracs_frontend/lib/**}{@code /*.dart} (the app, repo split E5a)
+ * from the workspace ({@link Workspace}: environment variable {@code CYRODRACS_WORKSPACE},
  * else the first folder above the working directory that holds
  * {@code cyrodracs_db/}; guide {@code dev/howtos.md}, "Find the workspace from
  * a script or test").
- * A missing frontend fails the test. Documents are the Dart string literals
+ * A missing frontend repo fails the test. It checks the library's working
+ * copy (HEAD), not the release tag the app names in its pubspec. Documents are the Dart string literals
  * (outside comments) that start with {@code query}, {@code mutation},
  * {@code subscription} or a selection set; the fragment constant
  * {@code _appConfigFields} is appended to every document that spreads
@@ -71,24 +73,26 @@ class FrontendOperationsTest {
 
     @Test
     void everyFrontendDocumentIsValidAgainstTheSchema() throws IOException {
-        Path lib = frontendLib();
+        List<Path> libs = frontendLibs();
         List<Literal> literals = new ArrayList<>();
         String fragments = null;
-        try (Stream<Path> files = Files.walk(lib)) {
-            for (Path file : files.filter(p -> p.toString().endsWith(".dart")).sorted().toList()) {
-                String source = Files.readString(file);
-                List<Literal> found = literals(file, source);
-                Matcher m = FRAGMENT_CONSTANT.matcher(source);
-                if (m.find()) {
-                    int offset = m.end();
-                    fragments = found.stream()
-                            .filter(l -> l.line() == lineOf(source, offset))
-                            .map(Literal::body).findFirst().orElse(null);
+        for (Path lib : libs) {
+            try (Stream<Path> files = Files.walk(lib)) {
+                for (Path file : files.filter(p -> p.toString().endsWith(".dart")).sorted().toList()) {
+                    String source = Files.readString(file);
+                    List<Literal> found = literals(file, source);
+                    Matcher m = FRAGMENT_CONSTANT.matcher(source);
+                    if (m.find()) {
+                        int offset = m.end();
+                        fragments = found.stream()
+                                .filter(l -> l.line() == lineOf(source, offset))
+                                .map(Literal::body).findFirst().orElse(null);
+                    }
+                    literals.addAll(found);
                 }
-                literals.addAll(found);
             }
         }
-        assertNotNull(fragments, "Fragment constant _appConfigFields not found in " + lib);
+        assertNotNull(fragments, "Fragment constant _appConfigFields not found in " + libs);
 
         GraphQLSchema schema = schema();
         Validator validator = new Validator();
@@ -124,7 +128,7 @@ class FrontendOperationsTest {
         }
         assertTrue(problems.isEmpty(), "Frontend GraphQL documents that do not fit the schema:\n  "
                 + String.join("\n  ", problems));
-        assertEquals(EXPECTED_DOCUMENTS, documents, "Number of GraphQL documents in " + lib
+        assertEquals(EXPECTED_DOCUMENTS, documents, "Number of GraphQL documents in " + libs
                 + " changed: check that each new one was found, then set EXPECTED_DOCUMENTS");
     }
 
@@ -135,12 +139,19 @@ class FrontendOperationsTest {
         return UnExecutableSchemaGenerator.makeUnExecutableSchema(new SchemaParser().parse(sdl));
     }
 
-    /** {@code cyrodracs_frontend/lib} of the workspace ({@link Workspace}); fails when it is missing. */
-    private static Path frontendLib() {
-        Path lib = Workspace.resolve("cyrodracs_frontend/lib");
-        assertTrue(Files.isDirectory(lib), "Frontend missing: " + lib
-                + " (the contract test needs the sibling repo cyrodracs_frontend)");
-        return lib;
+    /**
+     * {@code cyrodracs_frontend/lib} and {@code photracs_frontend/lib} of the
+     * workspace ({@link Workspace}); fails when one is missing.
+     */
+    private static List<Path> frontendLibs() {
+        List<Path> libs = new ArrayList<>();
+        for (String repo : List.of("cyrodracs_frontend", "photracs_frontend")) {
+            Path lib = Workspace.resolve(repo + "/lib");
+            assertTrue(Files.isDirectory(lib), "Frontend missing: " + lib
+                    + " (the contract test needs the sibling repo " + repo + ")");
+            libs.add(lib);
+        }
+        return libs;
     }
 
     private static int lineOf(String source, int offset) {

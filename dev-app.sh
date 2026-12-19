@@ -19,9 +19,13 @@
 #      and gate.sh rebuild target/ but never touch this copy (J); log:
 #      photracs/backend.log
 #   4. wait until POST /graphql {__typename} answers
-#   5. build the web app (BACKEND_URL=http://localhost:8090) into
-#      photracs/.cache/dev-web only when the frontend code changed; serve it
-#      with python3 -m http.server on 127.0.0.1:8383; log: .cache/dev-web.log
+#   5. build the web app photracs_frontend (BACKEND_URL=http://localhost:8090)
+#      into photracs/.cache/dev-web only when the app, the library
+#      cyrodracs_frontend or the app's pubspec_overrides.yaml changed (one
+#      key, E5a); before the build photracs_frontend/tools/prepare-build.sh
+#      writes the override if missing (only when the library exists) and
+#      copies the library HEAD's pubspec.lock; serve it with
+#      python3 -m http.server on 127.0.0.1:8383; log: .cache/dev-web.log
 #   6. register both with parley (parley.sh service), if parley is installed
 # status and stop find the processes by their port, never by class name.
 # A code change needs "photracs/dev-app.sh start" again (no hot reload).
@@ -48,7 +52,8 @@ find_workspace() {
 WS="$(find_workspace)" || exit 2
 FRAMEWORK="$WS/cyrodracs"
 APP="$WS/photracs"
-FRONTEND="$WS/cyrodracs_frontend"
+FRONTEND_APP="$WS/photracs_frontend"   # the web app (E5a)
+FRONTEND_LIB="$WS/cyrodracs_frontend"   # the framework library it builds on
 CACHE="$APP/.cache"
 BACKEND_PORT="${DEV_BACKEND_PORT:-8090}"
 WEB_PORT="${DEV_WEB_PORT:-8383}"
@@ -108,6 +113,13 @@ code_key() {
 
 # The backend jar holds framework and app: one key over both repos (E2).
 backend_key() { echo "$(code_key "$FRAMEWORK") $(code_key "$APP")" | sha256sum | cut -c1-16; }
+# The web build holds app and library (through the ignored override, whose
+# content code_key misses): one key over both + the override + the defines (E5a).
+web_key() {
+  echo "$(code_key "$FRONTEND_APP") $(code_key "$FRONTEND_LIB")" \
+    "$(cat "$FRONTEND_APP/pubspec_overrides.yaml" 2>/dev/null || echo no-override)" \
+    "${DART_DEFINES[*]}" | sha256sum | cut -c1-16
+}
 
 do_stop() {
   stop_port "$WEB_PORT" "web app"; parley_service stop webapp
@@ -130,7 +142,7 @@ do_status() {
   fi
   [ "$(cat "$CACHE/dev-backend.key" 2>/dev/null)" = "$(backend_key)" ] \
     || echo "note: backend code changed since the last build; photracs/dev-app.sh start rebuilds"
-  [ "$(cat "$CACHE/dev-web.key" 2>/dev/null)" = "$(code_key "$FRONTEND" "${DART_DEFINES[*]}")" ] \
+  [ "$(cat "$CACHE/dev-web.key" 2>/dev/null)" = "$(web_key)" ] \
     || echo "note: frontend code changed since the last build; photracs/dev-app.sh start rebuilds"
   [ $rc = 0 ] && echo "app: $APP_URL"
   return $rc
@@ -139,7 +151,7 @@ do_status() {
 do_start() {
   mkdir -p "$CACHE"
   [ -d "$FRAMEWORK/.git" ] || die "framework repo $FRAMEWORK not found"
-  [ -d "$FRONTEND/.git" ] || die "frontend repo $FRONTEND not found"
+  [ -d "$FRONTEND_APP/.git" ] || die "web app repo $FRONTEND_APP not found"
   [ -n "$FLUTTER" ] || die "flutter not found (set FLUTTER)"
   do_stop
 
@@ -164,12 +176,14 @@ do_start() {
     echo "backend: code unchanged, using $JAR"
   fi
 
-  key="$(code_key "$FRONTEND" "${DART_DEFINES[*]}")"
+  key="$(web_key)"
   if [ ! -f "$WEB_DIR/index.html" ] || [ "$(cat "$CACHE/dev-web.key" 2>/dev/null)" != "$key" ]; then
     echo "building web app ..."
-    (cd "$FRONTEND" && "$FLUTTER" build web --release "${DART_DEFINES[@]}" --output "$WEB_DIR") \
+    FLUTTER="$FLUTTER" "$FRONTEND_APP/tools/prepare-build.sh" 2>&1 | tee -a "$BUILD_LOG" | grep '^prepare-build:'
+    [ "${PIPESTATUS[0]}" = 0 ] || die "web app preparation failed (see $BUILD_LOG)"
+    (cd "$FRONTEND_APP" && "$FLUTTER" build web --release "${DART_DEFINES[@]}" --output "$WEB_DIR") \
       >> "$BUILD_LOG" 2>&1 || die "web build failed (see $BUILD_LOG)"
-    echo "$key" > "$CACHE/dev-web.key"
+    web_key > "$CACHE/dev-web.key"
   else
     echo "web app: code unchanged, using $WEB_DIR"
   fi
