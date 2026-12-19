@@ -43,7 +43,8 @@
 #   8. snapshot unchanged in git (photracs_tests_ui/snapshot/)
 #   9. schema from step 2 equals docs/reference/_generated/schema.graphqls
 #  10. docs: cyrodracs_docs build.sh build and check (--strict with --strict),
-#      photracs_docs build.sh build (on the sibling's tools)
+#      photracs_docs build.sh build and check (on the sibling's tools; its
+#      guide pages by the drift check per site, F4)
 # full adds: flutter tests and release check always, photracs_tests_ui/run.sh, the backend.log
 # of that run says "Database migrations: up to date (", and check --strict.
 # Test counts: FAIL 0 and PASS > 0 per suite; SKIP must equal the newest
@@ -489,6 +490,14 @@ stale="$(grep -c '^  STALE' "$RUN/docs-check.log")"
 [ $rc = 0 ] && ok "docs check$([ $STRICT = 1 ] && echo ' --strict'): $summary" \
             || bad "docs check$([ $STRICT = 1 ] && echo ' --strict'): $summary (see docs-check.log)"
 [ $rc = 0 ] && [ "$stale" != 0 ] && echo "      note: $stale STALE page(s); fine during the work, red in full"
+# the app site's guide pages (drift per site, F4; its check repeats check_refs)
+(cd "$APPDOCS" && CYRODRACS_WORKSPACE="$WS" ./build.sh check $([ $STRICT = 1 ] && echo --strict)) \
+  > "$RUN/appdocs-check.log" 2>&1; rc=$?
+summary="$(grep -E '^drift: (OK|FAILED)' "$RUN/appdocs-check.log" | tr '\n' ' ')"
+stale="$(grep -c '^  STALE' "$RUN/appdocs-check.log")"
+[ $rc = 0 ] && ok "docs check photracs_docs$([ $STRICT = 1 ] && echo ' --strict'): $summary" \
+            || bad "docs check photracs_docs$([ $STRICT = 1 ] && echo ' --strict'): $summary (see appdocs-check.log)"
+[ $rc = 0 ] && [ "$stale" != 0 ] && echo "      note: $stale STALE page(s) in photracs_docs; fine during the work, red in full"
 
 # --- full: UI tests -----------------------------------------------------------
 if [ "$MODE" = full ]; then
