@@ -1,36 +1,52 @@
 #!/usr/bin/env bash
 # side: app
-# Installs the framework jar (the cyrodracs repo root) into ~/.m2 when the
-# framework code changed since the last install, so photracs/ (a standalone
-# Maven project on that jar) builds against the current framework
-# (separation phase S4c1; guide: cyrodracs_docs dev/testing.md).
+# Installs the framework jar (the cyrodracs repo, a sibling of this repo in
+# the workspace) into ~/.m2 when the framework code changed since the last
+# install, so photracs (a standalone Maven project on that jar) builds
+# against the current framework (separation phases S4c1, E2; guide:
+# cyrodracs_docs dev/testing.md).
 #
-#   photracs/tools/ensure-framework.sh          install if stale, else nothing
-#   photracs/tools/ensure-framework.sh --force  install anyway
+#   tools/ensure-framework.sh          install if stale, else nothing
+#   tools/ensure-framework.sh --force  install anyway
 #
-# Key: the repo's HEAD tree without photracs/ + the uncommitted diff outside
-# photracs/ + the untracked files outside photracs/; stored in
-# photracs/.cache/framework.key. A change inside photracs/ never reinstalls.
-# The install is "./mvnw -q install -DskipTests" at the repo root (the gate
-# runs the framework's unit tests itself). Log: photracs/.cache/framework-install.log.
-# Used by photracs/dev-app.sh, photracs_tests_ui/run.sh, tools/gate.sh and
-# photracs/tools/apply-migrations.sh (which needs no jar, but keeps the rule
-# in one place for the scripts that build). Exit 0 = up to date, 1 = install failed.
+# Key: HEAD + uncommitted diff + untracked files of the whole cyrodracs repo
+# (same rule as code_key in dev-app.sh and photracs_tests_ui/run.sh); stored
+# in photracs/.cache/framework.key. A change in photracs never reinstalls.
+# The install is "./mvnw -q install -DskipTests" in cyrodracs (the gate runs
+# the framework's unit tests itself). Log: photracs/.cache/framework-install.log.
+# Used by photracs/dev-app.sh, photracs_tests_ui/run.sh and the gate.
+# Environment: CYRODRACS_WORKSPACE (else the workspace is found by walking up
+# to the folder that holds cyrodracs_db/). Exit 0 = up to date, 1 = install
+# failed, 2 = workspace or cyrodracs repo not found.
 set -uo pipefail
 
+# --- workspace (dev/howtos.md, "Find the workspace from a script or test") --
+find_workspace() {
+  if [ -n "${CYRODRACS_WORKSPACE:-}" ]; then
+    (CDPATH= cd -- "$CYRODRACS_WORKSPACE" && pwd) && return
+    echo "ensure-framework: CYRODRACS_WORKSPACE=$CYRODRACS_WORKSPACE is not a folder" >&2; return 1
+  fi
+  local d; d="$(CDPATH= cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+  while [ "$d" != / ]; do
+    [ -d "$d/cyrodracs_db" ] && { echo "$d"; return 0; }
+    d="$(dirname "$d")"
+  done
+  echo "ensure-framework: workspace not found (no cyrodracs_db/ above this script; set CYRODRACS_WORKSPACE)" >&2; return 1
+}
+WS="$(find_workspace)" || exit 2
 HERE="$(CDPATH= cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
-APP="$(dirname "$HERE")"           # cyrodracs/photracs
-REPO="$(dirname "$APP")"           # cyrodracs (the framework at the root)
+APP="$(dirname "$HERE")"           # photracs
+REPO="$WS/cyrodracs"               # the framework
+[ -d "$REPO/.git" ] || { echo "ensure-framework: framework repo $REPO not found" >&2; exit 2; }
 CACHE="$APP/.cache"
 KEY_FILE="$CACHE/framework.key"
 LOG="$CACHE/framework-install.log"
 JAR_DIR="${HOME}/.m2/repository/sciens/cyrodracs/0.0.1-SNAPSHOT"
 
 framework_key() {
-  { git -C "$REPO" ls-tree HEAD | awk -F'\t' '$2 != "photracs"'
-    git -C "$REPO" diff HEAD -- . ':(exclude)photracs'
-    git -C "$REPO" ls-files --others --exclude-standard -z -- . ':(exclude)photracs' \
-      | (cd "$REPO" && xargs -0 -r sha256sum)
+  { git -C "$REPO" rev-parse HEAD
+    git -C "$REPO" diff HEAD
+    git -C "$REPO" ls-files --others --exclude-standard -z | (cd "$REPO" && xargs -0 -r sha256sum)
   } | sha256sum | cut -c1-16
 }
 

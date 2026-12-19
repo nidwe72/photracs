@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # side: app
 # The development app in one command (separation phase S0c, decisions QF3,
-# PL, J; in photracs/ since S4c1; guide: cyrodracs_docs admin/setup.md, "Starting"):
+# PL, J; in the photracs repo since E2; guide: cyrodracs_docs admin/setup.md,
+# "Starting"):
 #
 #   photracs/dev-app.sh start    (re)start backend on 8090 and web app on 8383
 #   photracs/dev-app.sh status   what listens on 8090 / 8383, backend ready?
@@ -12,8 +13,9 @@
 #   2. back up the dev databases (photracs/tools/backup.sh, R5-Q4, BS)
 #   3. install the framework jar when the framework changed
 #      (tools/ensure-framework.sh), build the photracs jar only when the
-#      cyrodracs repo changed (same key as photracs_tests_ui/run.sh) and run
-#      it from its own copy photracs/.cache/dev-backend.jar: tests, run.sh
+#      cyrodracs or the photracs repo changed (one key over both, same as
+#      photracs_tests_ui/run.sh) and run it from its own copy
+#      photracs/.cache/dev-backend.jar: tests, run.sh
 #      and gate.sh rebuild target/ but never touch this copy (J); log:
 #      photracs/backend.log
 #   4. wait until POST /graphql {__typename} answers
@@ -44,8 +46,8 @@ find_workspace() {
   echo "dev-app: workspace not found (no cyrodracs_db/ above this script; set CYRODRACS_WORKSPACE)" >&2; return 1
 }
 WS="$(find_workspace)" || exit 2
-BACKEND="$WS/cyrodracs"
-APP="$BACKEND/photracs"
+FRAMEWORK="$WS/cyrodracs"
+APP="$WS/photracs"
 FRONTEND="$WS/cyrodracs_frontend"
 CACHE="$APP/.cache"
 BACKEND_PORT="${DEV_BACKEND_PORT:-8090}"
@@ -104,6 +106,9 @@ code_key() {
   } | sha256sum | cut -c1-16
 }
 
+# The backend jar holds framework and app: one key over both repos (E2).
+backend_key() { echo "$(code_key "$FRAMEWORK") $(code_key "$APP")" | sha256sum | cut -c1-16; }
+
 do_stop() {
   stop_port "$WEB_PORT" "web app"; parley_service stop webapp
   stop_port "$BACKEND_PORT" "backend"; parley_service stop backend
@@ -123,7 +128,7 @@ do_status() {
   if port_busy "$BACKEND_PORT"; then
     if backend_ready; then echo "backend: answers on $BACKEND_URL/graphql"; else echo "backend: not answering (yet); see $BACKEND_LOG"; rc=1; fi
   fi
-  [ "$(cat "$CACHE/dev-backend.key" 2>/dev/null)" = "$(code_key "$BACKEND")" ] \
+  [ "$(cat "$CACHE/dev-backend.key" 2>/dev/null)" = "$(backend_key)" ] \
     || echo "note: backend code changed since the last build; photracs/dev-app.sh start rebuilds"
   [ "$(cat "$CACHE/dev-web.key" 2>/dev/null)" = "$(code_key "$FRONTEND" "${DART_DEFINES[*]}")" ] \
     || echo "note: frontend code changed since the last build; photracs/dev-app.sh start rebuilds"
@@ -133,6 +138,7 @@ do_status() {
 
 do_start() {
   mkdir -p "$CACHE"
+  [ -d "$FRAMEWORK/.git" ] || die "framework repo $FRAMEWORK not found"
   [ -d "$FRONTEND/.git" ] || die "frontend repo $FRONTEND not found"
   [ -n "$FLUTTER" ] || die "flutter not found (set FLUTTER)"
   do_stop
@@ -145,11 +151,11 @@ do_start() {
 
   : > "$BUILD_LOG"
   local key
-  key="$(code_key "$BACKEND")"
+  key="$(backend_key)"
   if [ ! -f "$JAR" ] || [ "$(cat "$CACHE/dev-backend.key" 2>/dev/null)" != "$key" ]; then
     "$APP/tools/ensure-framework.sh" || die "framework install failed"
     echo "building backend ..."
-    (cd "$APP" && ../mvnw -q package -DskipTests) >> "$BUILD_LOG" 2>&1 \
+    (cd "$APP" && ./mvnw -q package -DskipTests) >> "$BUILD_LOG" 2>&1 \
       || die "backend build failed (see $BUILD_LOG)"
     local jar; jar="$(ls "$APP"/target/photracs-*.jar 2>/dev/null | grep -v plain | head -1)"
     [ -n "$jar" ] || die "backend build produced no jar"

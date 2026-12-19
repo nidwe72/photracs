@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   photracs: the camera and lens catalogue, an application on the cyrodracs
-  framework (separation phase S4c1, decisions R5-R2, T1, FT). A standalone
-  Maven project inside the cyrodracs repo: it uses the framework as the jar
-  installed by tools/ensure-framework.sh (./mvnw install at the repo root),
-  never the framework's sources. It holds the app code (package photracs),
-  its A migration scripts, its settings, the framework's Spring tests (they
-  run on the application's data until the playground topic) and the app
-  tools in tools/. Build and test: cd photracs && ../mvnw test.
+  framework (separation phases S4c1, E1-E2; decisions R5-R2, T1, FT). Its
+  own repo, a sibling of the framework repo cyrodracs in the workspace: it
+  uses the framework as the jar installed by tools/ensure-framework.sh
+  (./mvnw install in cyrodracs), never the framework's sources. It holds the
+  app code (package photracs), its A migration scripts, its settings, the
+  framework's Spring tests (they run on the application's data until the
+  playground topic) and the app tools in tools/. Build and test: ./mvnw test.
 -->
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">

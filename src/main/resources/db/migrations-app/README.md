@@ -1,9 +1,9 @@
 # Application scripts (photracs)
 
 Migration scripts of the application: `A<nnnn>__<what>.sql|.py`. They share
-one number sequence with the framework scripts in `../migrations/`
-(`V<nnnn>`) and run together with them in number order. How to write and
-apply one: cyrodracs_docs `dev/howtos.md`, "Write and apply a database
+one number sequence with the framework scripts in the cyrodracs repo,
+`cyrodracs/src/main/resources/db/migrations/` (`V<nnnn>`), and run together
+with them in number order. How to write and apply one: cyrodracs_docs `dev/howtos.md`, "Write and apply a database
 migration".
 
 - **Run them only through `tools/apply-migrations.sh`**, never by hand. The
@@ -21,7 +21,7 @@ migration".
 ## Mapping: old V name → file here
 
 Every script `V0007`–`V0066` except the framework script `V0016` (still in
-`../migrations/`) moved here; the number stays, only the letter changes:
+`cyrodracs/src/main/resources/db/migrations/`) moved here; the number stays, only the letter changes:
 `V<nnnn>` → `A<nnnn>`.
 
 | Old name | File now |

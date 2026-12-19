@@ -4,16 +4,18 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 
 /**
- * The workspace folder that holds the repos side by side ({@code cyrodracs},
- * {@code cyrodracs_frontend}, {@code cyrodracs_docs}, {@code photracs_tests_ui})
- * and {@code cyrodracs_db}; tests address the other repos from here by their
- * fixed folder names (separation phase S4c0; guide {@code dev/howtos.md},
- * "Find the workspace from a script or test").
+ * The workspace folder that holds the repos side by side (framework
+ * {@code cyrodracs}, {@code cyrodracs_frontend}, {@code cyrodracs_docs};
+ * application {@code photracs}, {@code photracs_frontend},
+ * {@code photracs_tests_ui}, {@code photracs_docs}) and {@code cyrodracs_db};
+ * tests address the other repos from here by their fixed folder names
+ * (separation phases S4c0, E2; guide {@code dev/howtos.md}, "Find the
+ * workspace from a script or test").
  *
  * <p>Rule: the environment variable {@code CYRODRACS_WORKSPACE}, if set;
  * else the first folder at or above the working directory that holds
  * {@code cyrodracs_db/}. So a test finds the workspace however deep its
- * project lies (the repo root today, {@code cyrodracs/photracs/} from S4c1).
+ * project lies (a repo root such as {@code photracs/}, or a sub-folder).
  */
 public final class Workspace {
 

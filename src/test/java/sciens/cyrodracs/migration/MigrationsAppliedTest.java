@@ -37,12 +37,12 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 class MigrationsAppliedTest {
 
     /**
-     * The two source folders (separation phase S4c1): framework V scripts in
-     * the framework's resources at the repo root, the A scripts in photracs'.
+     * The two source folders (separation phases S4c1, E2): framework V scripts
+     * in the cyrodracs repo, the A scripts in the photracs repo.
      */
     private static final Map<String, Path> FOLDERS = Map.of(
             "migrations", Workspace.resolve("cyrodracs/src/main/resources/db/migrations"),
-            "migrations-app", Workspace.resolve("cyrodracs/photracs/src/main/resources/db/migrations-app"));
+            "migrations-app", Workspace.resolve("photracs/src/main/resources/db/migrations-app"));
 
     @Test
     void theSnapshotLedgerMatchesTheScripts() throws Exception {
@@ -163,7 +163,7 @@ class MigrationsAppliedTest {
         assertEquals(0, ok.exitValue(), out);
         assertTrue(out.strip().endsWith("0 pending"), out);
 
-        Process app = run(tmp, Workspace.resolve("cyrodracs/photracs/tools/apply-migrations.sh").toString(), db, "--check");
+        Process app = run(tmp, Workspace.resolve("photracs/tools/apply-migrations.sh").toString(), db, "--check");
         String appOut = output(app);
         assertEquals(0, app.exitValue(), appOut);
         assertTrue(appOut.strip().endsWith("0 pending"), appOut);

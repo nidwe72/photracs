@@ -12,9 +12,15 @@ It lives in the cyrodracs workspace beside its sibling repos (`cyrodracs`,
 database folder `cyrodracs_db/`. Documentation: `cyrodracs_docs`
 (Administrator and Developer Guide).
 
-Status: imported, not yet rewired. Until the next steps of the repo split
-(blocks E/F in `cyrodracs_docs`, `specs/specifications.md`) the scripts here
-still expect the old place `cyrodracs/photracs/`; use that copy until then.
+Build and test: `./mvnw test` (the scripts install the framework jar from
+the sibling `cyrodracs` first, `tools/ensure-framework.sh`). Development app:
+`./dev-app.sh start|status|stop`. UI tests: `photracs_tests_ui/run.sh`.
+
+Status: the repo split (blocks E/F in `cyrodracs_docs`,
+`specs/specifications.md`) is in progress. Since phase E2 the scripts and
+tests here run from this repo; the old copy `cyrodracs/photracs/` still
+exists until phase E4 and is used only by the gate (`cyrodracs/tools/gate.sh`)
+until phase E3.
 
 ## History
 

@@ -16,7 +16,7 @@ class WorkspaceTest {
     @Test
     void walksUpToTheFolderHoldingCyrodracsDb(@TempDir Path tmp) throws Exception {
         Files.createDirectories(tmp.resolve("cyrodracs_db"));
-        Path deep = Files.createDirectories(tmp.resolve("cyrodracs/photracs/sub"));
+        Path deep = Files.createDirectories(tmp.resolve("photracs/sub"));
         assertEquals(tmp, Workspace.root(null, deep));
         assertEquals(tmp, Workspace.root(" ", tmp));
     }
