@@ -9,9 +9,12 @@ on the framework jar `sciens:cyrodracs`, installed from the sibling
 - Package `photracs` (boot class `PhotracsApplication`), entities in
   `photracs.model`. Framework code belongs in `../cyrodracs`, screens in
   `../cyrodracs_frontend`; the web app is `../photracs_frontend`.
-- **Specs are not in this repo.** They live in
+- **Specs are not in this repo.** The application's (`lenses.md`,
+  `domainEntities.md`) live in `../photracs_docs/docs/specs/`, the
+  framework's and the roadmap `specifications.md` in
   `../cyrodracs_docs/docs/specs/`. A comment like `lenses.md L8` or
-  `CF3.4.3` means the heading with that ID in that spec file.
+  `CF3.4.3` means the heading with that ID in that spec file (file names and
+  prefixes are unique over both sites).
 - Tests: `tools/ensure-framework.sh && ./mvnw test`: the app's tests and the
   framework's Spring tests (`src/test/java/sciens/cyrodracs/`), all on a
   temporary copy of `../photracs_tests_ui/snapshot/photracs.db`.
@@ -30,7 +33,7 @@ on the framework jar `sciens:cyrodracs`, installed from the sibling
   tests, docs); `tools/gate.sh start <phase>` writes a start record.
 - Dev app: `./dev-app.sh start|status|stop` (backend 8090 from
   `.cache/dev-backend.jar`, web app 8383 from `../photracs_frontend`).
-- After changing spec-relevant behaviour, update the spec in `cyrodracs_docs`
+- After changing spec-relevant behaviour, update the spec (`photracs_docs` or `cyrodracs_docs`)
   and run `../cyrodracs_docs/build.sh check`; it also lists guide pages
   whose code changed — update those too (`../cyrodracs_docs/CLAUDE.md`, "Done rule").
 
