@@ -24,7 +24,9 @@
 #      cyrodracs_frontend or the app's pubspec_overrides.yaml changed (one
 #      key, E5a); before the build photracs_frontend/tools/prepare-build.sh
 #      writes the override if missing (only when the library exists) and
-#      copies the library HEAD's pubspec.lock; serve it with
+#      copies the library HEAD's pubspec.lock; after the build
+#      prepare-build.sh --restore puts back the app's committed lock (DP1),
+#      so git status stays clean; serve it with
 #      python3 -m http.server on 127.0.0.1:8383; log: .cache/dev-web.log
 #   6. register both with parley (parley.sh service), if parley is installed
 # status and stop find the processes by their port, never by class name.
@@ -180,9 +182,17 @@ do_start() {
   if [ ! -f "$WEB_DIR/index.html" ] || [ "$(cat "$CACHE/dev-web.key" 2>/dev/null)" != "$key" ]; then
     echo "building web app ..."
     FLUTTER="$FLUTTER" "$FRONTEND_APP/tools/prepare-build.sh" 2>&1 | tee -a "$BUILD_LOG" | grep '^prepare-build:'
-    [ "${PIPESTATUS[0]}" = 0 ] || die "web app preparation failed (see $BUILD_LOG)"
+    if [ "${PIPESTATUS[0]}" != 0 ]; then
+      "$FRONTEND_APP/tools/prepare-build.sh" --restore >> "$BUILD_LOG" 2>&1
+      die "web app preparation failed (see $BUILD_LOG)"
+    fi
     (cd "$FRONTEND_APP" && "$FLUTTER" build web --release "${DART_DEFINES[@]}" --output "$WEB_DIR") \
-      >> "$BUILD_LOG" 2>&1 || die "web build failed (see $BUILD_LOG)"
+      >> "$BUILD_LOG" 2>&1
+    local wrc=$?
+    # put back the app's committed pubspec.lock before the key is taken (DP1)
+    "$FRONTEND_APP/tools/prepare-build.sh" --restore 2>&1 | tee -a "$BUILD_LOG" | grep '^prepare-build:'
+    [ "${PIPESTATUS[0]}" = 0 ] || die "could not restore photracs_frontend/pubspec.lock (see $BUILD_LOG)"
+    [ $wrc = 0 ] || die "web build failed (see $BUILD_LOG)"
     web_key > "$CACHE/dev-web.key"
   else
     echo "web app: code unchanged, using $WEB_DIR"

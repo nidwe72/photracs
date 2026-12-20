@@ -28,10 +28,13 @@
 #      (app, after tools/prepare-build.sh), when the library, the app, the
 #      override or the release tag changed since the last green gate; with
 #      them the release check (3c.3-4). Frontend version rule (ED, 3c):
-#      override and app lock not tracked; the app's ref is a library tag
-#      vX.Y.Z with version X.Y.Z; release check: the app's working tree on
-#      the tag (file://, the tag's lock, own pub cache, offline): pub get,
-#      analyze, test; its package versions equal the tag's lock; library
+#      override not tracked, app lock committed (DP = A); the app's ref is a
+#      library tag vX.Y.Z with version X.Y.Z; the committed lock names the
+#      tag and its commit and has the tag lock's versions; after the app's
+#      tests its lock is the committed one again (prepare-build.sh
+#      --restore); release check: the app's working tree on the tag
+#      (file://, its committed lock enforced, own pub cache, offline): pub
+#      get, analyze, test; its package versions equal the tag's lock; library
 #      lib/, pubspec.yaml, pubspec.lock ahead of the tag: a note, a failure
 #      with an explicit --strict (phase ends, before a push); once the app
 #      is pushed, its tag must exist on the library's remote
@@ -252,12 +255,14 @@ fi
 # check (3c).
 # pubspec helper: "ref <pubspec>", "url <pubspec>" (of the cyrodracs_frontend
 # git dependency), "version <pubspec>", "rewrite <pubspec> <url>" (git URL),
-# "lockcmp <tag lock> <app lock>" (shared package versions)
+# "lockcmp <tag lock> <app lock>" (shared package versions),
+# "lockdep <lock>" (source url ref resolved-ref of cyrodracs_frontend),
+# "lockurl <lock> <url>" (rewrite the git URL of cyrodracs_frontend)
 pub_py() {
   python3 - "$@" <<'PY'
 import sys, yaml
 cmd, path = sys.argv[1], sys.argv[2]
-data = yaml.safe_load(open(path)) if cmd != "lockcmp" else None
+data = yaml.safe_load(open(path)) if cmd not in ("lockcmp", "lockurl") else None
 def dep():
     d = (data.get("dependencies") or {}).get("cyrodracs_frontend")
     if not isinstance(d, dict) or not isinstance(d.get("git"), dict):
@@ -277,6 +282,15 @@ elif cmd == "lockcmp":
             if tag[k]["version"] != app[k]["version"]]
     print(f"{len(shared)} shared, {len(diff)} differ" + (": " + ", ".join(diff[:5]) if diff else ""))
     sys.exit(1 if diff or not shared else 0)
+elif cmd == "lockdep":
+    p = (data.get("packages") or {}).get("cyrodracs_frontend") or {}
+    d = p.get("description") if isinstance(p.get("description"), dict) else {}
+    print(p.get("source", "none"), d.get("url", "-"), d.get("ref", "-"), d.get("resolved-ref", "-"))
+elif cmd == "lockurl":
+    p = yaml.safe_load(open(path))["packages"]["cyrodracs_frontend"]
+    old = p["description"]["url"]; text = open(path).read()
+    if text.count(f'url: "{old}"') != 1: sys.exit(f"url line '{old}' not found once in the lock")
+    open(path, "w").write(text.replace(f'url: "{old}"', f'url: "{sys.argv[3]}"'))
 PY
 }
 flutter_suite() {  # suite folder log -> judge the counts of "flutter test" in folder
@@ -315,16 +329,35 @@ if [ "$MODE" = full ] || [ "$(cat "$FRONT_KEY" 2>/dev/null)" != "$fkey" ]; then
     else
       bad "webapp tests: prepare-build.sh failed (see webapp-tests.log)"
     fi
+    # the override build rewrote the app's lock: put back the committed one (DP1)
+    "$APPFRONT/tools/prepare-build.sh" --restore >> "$RUN/webapp-tests.log" 2>&1 \
+      || bad "webapp: prepare-build.sh --restore failed (see webapp-tests.log)"
   fi
 else
   note "flutter tests and release check: library, app, override and tag unchanged since the last green gate (key $fkey; full always runs them)"
 fi
 
 # --- 3c. frontend version rule (ED; plan-ef section 5, checks 1-6) ----------
-# 1. override and app lock are never tracked
-tracked="$(git -C "$APPFRONT" ls-files -- pubspec_overrides.yaml pubspec.lock)"
-[ -z "$tracked" ] && ok "frontend: pubspec_overrides.yaml and pubspec.lock not tracked in photracs_frontend" \
-                  || bad "frontend: tracked in photracs_frontend: $(echo $tracked) (must stay ignored)"
+# 1. the override is never tracked, the app lock is (decision DP = A), and
+#    the working tree holds no override build's lock (prepare-build.sh
+#    --restore after every build; a lock with a path source is never committed)
+tracked="$(git -C "$APPFRONT" ls-files -- pubspec_overrides.yaml)"
+[ -z "$tracked" ] && ok "frontend: pubspec_overrides.yaml not tracked in photracs_frontend" \
+                  || bad "frontend: pubspec_overrides.yaml tracked in photracs_frontend (must stay ignored)"
+APPLOCK="$RUN/app-committed.lock"
+if [ -z "$(git -C "$APPFRONT" ls-files -- pubspec.lock)" ]; then
+  bad "frontend: pubspec.lock not tracked in photracs_frontend (decision DP = A: the app's lock is committed)"
+  : > "$APPLOCK"
+else
+  git -C "$APPFRONT" show :pubspec.lock > "$APPLOCK"
+  wdep="$(pub_py lockdep "$APPFRONT/pubspec.lock" 2>/dev/null)"
+  if [ "${wdep%% *}" = path ]; then
+    bad "frontend: photracs_frontend/pubspec.lock is an override build's lock (path source); run photracs_frontend/tools/prepare-build.sh --restore"
+  elif ! git -C "$APPFRONT" diff --quiet -- pubspec.lock; then
+    note "frontend: photracs_frontend/pubspec.lock has uncommitted changes (checked: the working tree's lock)"
+    cp "$APPFRONT/pubspec.lock" "$APPLOCK"
+  fi
+fi
 # 2. the ref is a tag vX.Y.Z of the local library with version X.Y.Z
 REF_OK=0
 if ! [[ "$REF" =~ ^v([0-9]+\.[0-9]+\.[0-9]+)$ ]]; then
@@ -340,10 +373,28 @@ else
     bad "frontend: library version at $REF is '$libver', expected ${REF#v}"
   fi
 fi
-# 3. release check: the app from its working tree (no override, no lock,
-#    uncommitted edits count) on the tag through file://, with the tag's lock;
-#    own pub cache (git clones of the library stay out of ~/.pub-cache; the
-#    hosted packages are read from it, so it runs offline)
+# 2b. the committed app lock (or its uncommitted successor) was resolved
+#    against the tag: cyrodracs_frontend from git, the pubspec's URL, ref and
+#    the tag's commit; shared package versions equal the tag's lock
+if [ $REF_OK = 1 ] && [ -s "$APPLOCK" ]; then
+  git -C "$FRONTEND" show "$REF:pubspec.lock" > "$RUN/tag.lock"
+  read -r lsrc lurl lref lres <<< "$(pub_py lockdep "$APPLOCK" 2>/dev/null)"
+  if [ "$lsrc" = git ] && [ "$lurl" = "$LIBURL" ] && [ "$lref" = "$REF" ] && [ "$lres" = "$TAGSHA" ]; then
+    ok "frontend: app lock names cyrodracs_frontend $REF (${TAGSHA:0:7}) from $LIBURL"
+  else
+    bad "frontend: app lock names cyrodracs_frontend '$lsrc $lurl $lref ${lres:0:7}', expected git $LIBURL $REF ${TAGSHA:0:7} (regenerate it: dev/howtos.md)"
+  fi
+  if lcmp=$(pub_py lockcmp "$RUN/tag.lock" "$APPLOCK" 2>&1); then
+    ok "frontend: app lock's package versions equal the lock of $REF ($lcmp)"
+  else
+    bad "frontend: app lock's package versions differ from the lock of $REF ($lcmp)"
+  fi
+fi
+# 3. release check: the app from its working tree (no override, uncommitted
+#    edits count) on the tag through file://, with its committed lock (git
+#    URL rewritten to file://, --enforce-lockfile: the lock is complete and
+#    used as it is); own pub cache (git clones of the library stay out of
+#    ~/.pub-cache; the hosted packages are read from it, so it runs offline)
 # 4. shared package versions equal the tag's lock
 if [ $FLUTTER_RAN = 1 ] && [ -n "$FLUTTER" ]; then
   if [ $REF_OK = 1 ]; then
@@ -358,12 +409,13 @@ if [ $FLUTTER_RAN = 1 ] && [ -n "$FLUTTER" ]; then
     (cd "$APPFRONT" && git ls-files -co --exclude-standard -z \
       | xargs -0 -r sh -c 'for f; do [ -e "$f" ] && cp --parents -- "$f" "$0"; done' "$REL/app")
     git -C "$FRONTEND" show "$REF:pubspec.lock" > "$REL/tag.lock"
-    cp "$REL/tag.lock" "$REL/app/pubspec.lock"
+    cp "$APPLOCK" "$REL/app/pubspec.lock"
     if pub_py rewrite "$REL/app/pubspec.yaml" "file://$FRONTEND" >> "$RLOG" 2>&1 \
+       && pub_py lockurl "$REL/app/pubspec.lock" "file://$FRONTEND" >> "$RLOG" 2>&1 \
        && (cd "$REL/app" && export PUB_CACHE="$REL/pub-cache" \
-           && "$FLUTTER" pub get --offline && "$FLUTTER" analyze \
+           && "$FLUTTER" pub get --offline --enforce-lockfile && "$FLUTTER" analyze \
            && "$FLUTTER" test --reporter expanded) >> "$RLOG" 2>&1; then
-      ok "frontend release check: photracs_frontend $appsha on cyrodracs_frontend $REF (offline, tag lock): pub get, analyze, test green"
+      ok "frontend release check: photracs_frontend $appsha on cyrodracs_frontend $REF (offline, committed lock enforced): pub get, analyze, test green"
     else
       bad "frontend release check: photracs_frontend $appsha does not build on cyrodracs_frontend $REF (see release-check.log)"
     fi
