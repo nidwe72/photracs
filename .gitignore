@@ -7,3 +7,6 @@ __pycache__/
 .vscode/
 .mvn/wrapper/maven-wrapper.jar
 *.db
+# the private switch (decision VM = A): local framework jar instead of the
+# release, written by tools/ensure-framework.sh; never committed
+.mvn/maven.config

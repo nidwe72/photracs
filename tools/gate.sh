@@ -45,6 +45,15 @@
 #   7. photracs/tools/config-diff.sh: no configuration drift
 #   8. snapshot unchanged in git (photracs_tests_ui/snapshot/)
 #   9. schema from step 2 equals docs/reference/_generated/schema.graphqls
+#   3d. backend version rule (VM, VN): photracs/pom.xml names a framework
+#      release com.github.nidwe72:cyrodracs:vX.Y.Z (JitPack), the same version
+#      as the library tag; the switch .mvn/maven.config is not tracked; the
+#      framework tag exists (before its creation: HEAD has the version, a
+#      note); framework ahead of the tag: a note, red with --strict; release
+#      check (full always, fast when changed): the framework at the tag
+#      installed under the release coordinates into a scratch Maven repo,
+#      the app's working tree without the switch packaged offline there;
+#      once the app is pushed, its tag exists on the framework's remote
 #  10. docs: cyrodracs_docs build.sh build and check (--strict with --strict),
 #      photracs_docs build.sh build and check (on the sibling's tools; its
 #      guide pages by the drift check per site, F4)
@@ -458,6 +467,146 @@ else
   note "frontend: photracs_frontend not pushed yet (no remote origin/main${origin:+, origin $origin}); tag on GitHub not checked"
 fi
 
+# --- 3d. backend version rule and release check (VM, VN, VH; phase VR1) ----
+# 1. photracs/pom.xml names a release: cyrodracs.groupId com.github.nidwe72
+#    (JitPack) and cyrodracs.version vX.Y.Z; the same version as the library
+#    tag in photracs_frontend/pubspec.yaml (VN: one framework version); the
+#    private switch .mvn/maven.config is not tracked
+# 2. the framework tag vX.Y.Z exists in cyrodracs with pom version X.Y.Z;
+#    before it is created (the phase that makes the release) the framework's
+#    working tree must carry X.Y.Z and the check runs on it (a note)
+# 3. framework ahead of the tag (src/main, pom.xml, jitpack.yml; working
+#    tree): a note, a failure with an explicit --strict (as 3c.5)
+# 4. release check (full always; fast when framework, app, version or tag
+#    changed since the last green gate): offline, in a scratch Maven repo
+#    (-Dmaven.repo.local, ~/.m2 only read as -Dmaven.repo.local.tail): the
+#    framework from the tag commit (git archive) installed under the release
+#    coordinates as JitPack serves them (groupId com.github.nidwe72, version
+#    = the tag), then the app's working tree WITHOUT the switch: package
+#    (main and test code compile, boot jar holds cyrodracs-vX.Y.Z.jar)
+# 5. once the app is pushed naming a release: that tag exists on the
+#    framework's remote, and JitPack serves it (network; JitPack only a note)
+pom_py() {  # "cyro <pom>" -> "groupId version" of the cyrodracs properties; "ver <pom>" -> project version
+  python3 - "$@" <<'PY'
+import sys, xml.etree.ElementTree as ET
+ns = {"m": "http://maven.apache.org/POM/4.0.0"}
+r = ET.parse(sys.argv[2]).getroot()
+if sys.argv[1] == "cyro":
+    pr = r.find("m:properties", ns)
+    g = pr.find("m:cyrodracs.groupId", ns) if pr is not None else None
+    v = pr.find("m:cyrodracs.version", ns) if pr is not None else None
+    print(g.text.strip() if g is not None else "-", v.text.strip() if v is not None else "-")
+else:
+    v = r.find("m:version", ns); print(v.text.strip() if v is not None else "")
+PY
+}
+FWREL_GROUP="com.github.nidwe72"
+read -r fwgroup FWREF <<< "$(pom_py cyro "$APP/pom.xml" 2>/dev/null)"
+[ -z "$(git -C "$APP" ls-files -- .mvn/maven.config)" ] \
+  && ok "backend: the private switch .mvn/maven.config is not tracked in photracs" \
+  || bad "backend: .mvn/maven.config is tracked in photracs (the private switch must stay ignored)"
+FW_OK=0; FWSRC=""; FWVER=""
+if [ "$fwgroup" != "$FWREL_GROUP" ] || ! [[ "$FWREF" =~ ^v([0-9]+\.[0-9]+\.[0-9]+)$ ]]; then
+  bad "backend: photracs/pom.xml names cyrodracs '$fwgroup:$FWREF', expected a release $FWREL_GROUP:vX.Y.Z"
+else
+  FWVER="${BASH_REMATCH[1]}"
+  [ "$FWREF" = "$REF" ] \
+    && ok "backend: photracs names framework $FWREF on both sides (pom.xml and photracs_frontend/pubspec.yaml)" \
+    || bad "backend: photracs names framework $FWREF in pom.xml but library $REF in photracs_frontend/pubspec.yaml (decision VN: one framework version)"
+  FWSHA="$(git -C "$BACKEND" rev-parse -q --verify "refs/tags/$FWREF^{commit}" 2>/dev/null)"
+  if [ -n "$FWSHA" ]; then
+    tagver="$(git -C "$BACKEND" show "$FWREF:pom.xml" > "$RUN/fw-tag-pom.xml" 2>/dev/null && pom_py ver "$RUN/fw-tag-pom.xml")"
+    if [ "$tagver" = "$FWVER" ]; then
+      FW_OK=1; FWSRC="$FWSHA"; ok "backend: $FWREF is a framework tag (${FWSHA:0:7}), pom version $tagver"
+    else
+      bad "backend: framework pom version at $FWREF is '$tagver', expected $FWVER"
+    fi
+    if git -C "$BACKEND" diff --quiet "$FWREF" -- src/main pom.xml jitpack.yml; then
+      ok "backend: framework src/main, pom.xml, jitpack.yml equal the tag $FWREF"
+    else
+      msg="backend: framework differs from the tag $FWREF in src/main, pom.xml or jitpack.yml (unreleased framework changes)"
+      if [ $STRICT_GIVEN = 1 ]; then bad "$msg; release a new version (dev/howtos.md)"
+      else note "$msg; red with --strict"; fi
+    fi
+  else
+    headver="$(pom_py ver "$BACKEND/pom.xml" 2>/dev/null)"
+    if [ "$headver" = "$FWVER" ]; then
+      FW_OK=1; FWSRC="worktree"
+      note "backend: framework tag $FWREF not created yet; the release check uses the cyrodracs working tree (pom version $headver), the state to tag"
+    else
+      bad "backend: framework tag $FWREF not found in cyrodracs (and its pom version is '$headver')"
+    fi
+  fi
+fi
+bkey="$( { code_key "$BACKEND"; code_key "$APP"; echo "$fwgroup $FWREF $FWSRC"; } | sha256sum | cut -c1-16)"
+BREL_RAN=0
+if [ $FW_OK = 1 ] && { [ "$MODE" = full ] || [ "$(cat "$CACHE/gate.release.key" 2>/dev/null)" != "$bkey" ]; }; then
+  BREL_RAN=1
+  BREL="$RUN/backend-release"; BLOG="$RUN/backend-release.log"
+  FWSHOW="${FWSRC:0:7}"; [ "$FWSRC" = worktree ] && FWSHOW="working tree"
+  mkdir -p "$BREL/m2" "$BREL/framework" "$BREL/app"
+  release_pom() {  # pom group version ref: the project's groupId/version as JitPack serves them
+    python3 - "$@" <<'PY'
+import re, sys
+p, group, ver, ref = sys.argv[1:]
+t = open(p).read()
+# JitPack serves the jar under com.github.<user>:<repo>:<tag>; the project's
+# own groupId and version are the first ones after </parent>
+head, sep, rest = t.partition("</parent>")
+rest, n1 = re.subn(r"<groupId>sciens</groupId>", f"<groupId>{group}</groupId>", rest, count=1)
+rest, n2 = re.subn(rf"<version>{re.escape(ver)}</version>", f"<version>{ref}</version>", rest, count=1)
+if not sep or n1 != 1 or n2 != 1: sys.exit(f"release pom: groupId/version not found once ({n1}, {n2})")
+open(p, "w").write(head + sep + rest)
+print(f"release pom: {group}:cyrodracs:{ref}")
+PY
+  }
+  fw_export() {  # tag commit or "worktree" -> folder
+    if [ "$1" = worktree ]; then
+      (cd "$BACKEND" && git ls-files -co --exclude-standard -z \
+        | xargs -0 -r sh -c 'for f; do [ -e "$f" ] && cp --parents -- "$f" "$0"; done' "$2")
+    else
+      git -C "$BACKEND" archive "$1" | tar -x -C "$2"
+    fi
+  }
+  mvn_rel() { ./mvnw -o -B -q "-Dmaven.repo.local=$BREL/m2" "-Dmaven.repo.local.tail=$HOME/.m2/repository" "$@"; }
+  appsha="$(git -C "$APP" rev-parse --short HEAD)"
+  [ -n "$(git -C "$APP" status --porcelain)" ] && appsha="$appsha+changes"
+  echo "backend release check: photracs $appsha against cyrodracs $FWREF ($FWSHOW) as $FWREL_GROUP:cyrodracs:$FWREF, scratch repo $BREL/m2" > "$BLOG"
+  (cd "$APP" && git ls-files -co --exclude-standard -z \
+    | xargs -0 -r sh -c 'for f; do [ -e "$f" ] && cp --parents -- "$f" "$0"; done' "$BREL/app")
+  if fw_export "$FWSRC" "$BREL/framework" \
+     && release_pom "$BREL/framework/pom.xml" "$FWREL_GROUP" "$FWVER" "$FWREF" >> "$BLOG" 2>&1 \
+     && (cd "$BREL/framework" && mvn_rel install -DskipTests) >> "$BLOG" 2>&1 \
+     && [ ! -e "$BREL/app/.mvn/maven.config" ] \
+     && (cd "$BREL/app" && mvn_rel package -DskipTests) >> "$BLOG" 2>&1 \
+     && unzip -l "$(ls "$BREL"/app/target/photracs-*.jar | grep -v plain | head -1)" \
+        "BOOT-INF/lib/cyrodracs-$FWREF.jar" >> "$BLOG" 2>&1; then
+    ok "backend release check: photracs $appsha builds without the switch on $FWREL_GROUP:cyrodracs:$FWREF ($FWSHOW; offline, scratch Maven repo; main and test code, boot jar)"
+  else
+    bad "backend release check: photracs $appsha does not build on $FWREL_GROUP:cyrodracs:$FWREF without the switch (see backend-release.log)"
+  fi
+elif [ $FW_OK = 1 ]; then
+  note "backend release check: framework, app, version and tag unchanged since the last green gate (key $bkey; full always runs it)"
+fi
+# 5. the pushed app names a release whose tag is on the framework's remote
+if git -C "$APP" rev-parse -q --verify refs/remotes/origin/main > /dev/null \
+   && git -C "$APP" show origin/main:pom.xml > "$RUN/origin-pom.xml" 2>/dev/null; then
+  read -r og oref <<< "$(pom_py cyro "$RUN/origin-pom.xml" 2>/dev/null)"
+  if [ "$og" != "$FWREL_GROUP" ]; then
+    note "backend: the pushed photracs (origin/main) names no framework release yet ($og:$oref); tag on GitHub not checked"
+  elif out="$(git -C "$BACKEND" ls-remote --tags origin "refs/tags/$oref" 2>&1)" && [ -n "$out" ]; then
+    ok "backend: tag $oref of the pushed photracs exists on the framework's remote"
+    code="$(curl -s -o /dev/null -w '%{http_code}' -m 60 \
+            "https://jitpack.io/com/github/nidwe72/cyrodracs/$oref/cyrodracs-$oref.pom" 2>/dev/null)"
+    [ "$code" = 200 ] && ok "backend: JitPack serves $FWREL_GROUP:cyrodracs:$oref" \
+                      || note "backend: JitPack does not serve $FWREL_GROUP:cyrodracs:$oref yet (HTTP ${code:-none}; first build after the tag push takes minutes)"
+  else
+    bad "backend: tag $oref of the pushed photracs not found on the framework's remote (${out:-no such tag}); push it: git -C cyrodracs push origin $oref"
+  fi
+else
+  note "backend: photracs not pushed (no origin/main); framework tag on GitHub not checked"
+fi
+
 # --- 4. importer tests --------------------------------------------------------
 (cd "$APP/tools/importer/tests" && python3 -m unittest -q) > "$RUN/importer-tests.log" 2>&1
 rc=$?
@@ -586,6 +735,7 @@ done
 printf '  %s\n' "${RESULTS[@]}"
 if [ $FAILED = 0 ]; then
   [ $FLUTTER_RAN = 1 ] && echo "$fkey" > "$FRONT_KEY"
+  [ $BREL_RAN = 1 ] && echo "$bkey" > "$CACHE/gate.release.key"
   echo "gate $MODE: GREEN"
   exit 0
 fi

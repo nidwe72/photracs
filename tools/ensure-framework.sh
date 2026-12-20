@@ -6,6 +6,14 @@
 # against the current framework (separation phases S4c1, E2; guide:
 # cyrodracs_docs dev/testing.md).
 #
+# The private switch (decision VM = A, phase VR1): pom.xml names the released
+# framework (com.github.nidwe72:cyrodracs:vX.Y.Z from JitPack); this script
+# writes the git-ignored .mvn/maven.config, which Maven reads on every build
+# in this repo (./mvnw, IDE), with the coordinates of the local install
+# instead: -Dcyrodracs.groupId=sciens -Dcyrodracs.version=<version in
+# ../cyrodracs/pom.xml>. Without the file (a clone of photracs alone) the
+# build uses the release. Same idea as the web app's pubspec_overrides.yaml.
+#
 #   tools/ensure-framework.sh          install if stale, else nothing
 #   tools/ensure-framework.sh --force  install anyway
 #
@@ -41,7 +49,28 @@ REPO="$WS/cyrodracs"               # the framework
 CACHE="$APP/.cache"
 KEY_FILE="$CACHE/framework.key"
 LOG="$CACHE/framework-install.log"
-JAR_DIR="${HOME}/.m2/repository/sciens/cyrodracs/0.0.1-SNAPSHOT"
+SWITCH="$APP/.mvn/maven.config"
+# the framework's own version (project.version of cyrodracs/pom.xml)
+VERSION="$(python3 - "$REPO/pom.xml" <<'PY'
+import sys, xml.etree.ElementTree as ET
+ns = {"m": "http://maven.apache.org/POM/4.0.0"}
+v = ET.parse(sys.argv[1]).getroot().find("m:version", ns)
+print(v.text.strip() if v is not None and v.text else "")
+PY
+)"
+[ -n "$VERSION" ] || { echo "ensure-framework: no <version> in $REPO/pom.xml" >&2; exit 1; }
+JAR_DIR="${HOME}/.m2/repository/sciens/cyrodracs/$VERSION"
+
+# the private switch: local install instead of the release (kept up to date
+# even when no install is needed)
+write_switch() {
+  local want; want="$(printf '%s\n' "-Dcyrodracs.groupId=sciens" "-Dcyrodracs.version=$VERSION")"
+  if [ "$(cat "$SWITCH" 2>/dev/null)" != "$want" ]; then
+    mkdir -p "$(dirname "$SWITCH")" && printf '%s\n' "$want" > "$SWITCH" \
+      && echo "framework: private switch .mvn/maven.config -> sciens:cyrodracs:$VERSION (local install)"
+  fi
+}
+write_switch || { echo "ensure-framework: cannot write $SWITCH" >&2; exit 1; }
 
 framework_key() {
   { git -C "$REPO" rev-parse HEAD
@@ -53,10 +82,10 @@ framework_key() {
 mkdir -p "$CACHE"
 key="$(framework_key)" || { echo "ensure-framework: cannot read git state of $REPO" >&2; exit 1; }
 if [ "${1:-}" != --force ] && [ "$(cat "$KEY_FILE" 2>/dev/null)" = "$key" ] \
-   && ls "$JAR_DIR"/cyrodracs-0.0.1-SNAPSHOT.jar > /dev/null 2>&1; then
+   && ls "$JAR_DIR/cyrodracs-$VERSION.jar" > /dev/null 2>&1; then
   exit 0
 fi
-echo "framework: installing the cyrodracs jar (framework code changed) ..."
+echo "framework: installing the cyrodracs jar $VERSION (framework code changed) ..."
 if (cd "$REPO" && ./mvnw -q install -DskipTests) > "$LOG" 2>&1; then
   echo "$key" > "$KEY_FILE"
   echo "framework: installed (key $key)"

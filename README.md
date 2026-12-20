@@ -14,16 +14,40 @@ It lives in the cyrodracs workspace beside its sibling repos (`cyrodracs`,
 Guide, "Setup and operation"; notes for Claude: `CLAUDE.md`. Documentation: `cyrodracs_docs`
 (Administrator and Developer Guide).
 
-Build and test: `./mvnw test` (the scripts install the framework jar from
-the sibling `cyrodracs` first, `tools/ensure-framework.sh`). Development app:
+## How photracs gets the framework
+
+- `pom.xml` names a **released framework version**:
+  `com.github.nidwe72:cyrodracs:v0.1.0` from [JitPack](https://jitpack.io),
+  which builds the jar from the tag `v0.1.0` of
+  [cyrodracs](https://github.com/nidwe72/cyrodracs). A clone of this repo
+  alone builds: `./mvnw package -DskipTests` (the tests need the workspace:
+  they run on the UI-test snapshot database of `photracs_tests_ui`).
+- For local work the **private switch**, the git-ignored
+  `.mvn/maven.config`, sets the framework to the jar installed from the
+  sibling folder `../cyrodracs` (`sciens:cyrodracs`, the version in its
+  `pom.xml`). `tools/ensure-framework.sh` writes it and installs the jar when
+  the framework code changed; `dev-app.sh`, the UI tests and the gate call it.
+  Delete the file to build against the release.
+- The framework version here and the library tag in
+  `../photracs_frontend/pubspec.yaml` are the same (one framework version);
+  the gate checks that, and that this repo builds on the release without the
+  switch. Moving to a new framework version: `cyrodracs_docs`, Developer
+  Guide, how-to "Release a framework version".
+
+## Running
+
+Build and test: `tools/ensure-framework.sh && ./mvnw test`. Development app:
 `./dev-app.sh start|status|stop`. UI tests: `photracs_tests_ui/run.sh`.
 
 Status: the repo split (blocks E/F in `cyrodracs_docs`,
-`specs/specifications.md`) is in progress. Since phase E2 the scripts and
+`specs/specifications.md`) is done and published. Since phase E2 the scripts and
 tests here run from this repo; since phase E4 the old copy
 `cyrodracs/photracs/` is gone (commit `529efdc` in `cyrodracs`). Since phase E3 the full gate is
 here: `tools/gate.sh fast|full [--strict]` and `tools/gate.sh start <phase>`
-(the framework keeps a small gate in `cyrodracs/tools/gate.sh`).
+(the framework keeps a small gate in `cyrodracs/tools/gate.sh`). Until phase
+VR1 (2026-12-20) `pom.xml` named the framework as `sciens:cyrodracs:0.0.1-SNAPSHOT`,
+always the jar installed from the sibling folder; since then it names the
+release and the local jar is the private switch.
 
 ## History
 

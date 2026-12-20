@@ -2,9 +2,13 @@
 <!--
   photracs: the camera and lens catalogue, an application on the cyrodracs
   framework (separation phases S4c1, E1-E2; decisions R5-R2, T1, FT). Its
-  own repo, a sibling of the framework repo cyrodracs in the workspace: it
-  uses the framework as the jar installed by tools/ensure-framework.sh
-  (./mvnw install in cyrodracs), never the framework's sources. It holds the
+  own repo, a sibling of the framework repo cyrodracs in the workspace. It
+  uses the framework as a jar, never the framework's sources (decisions VM,
+  VH, phase VR1): committed is a released version from JitPack (below), so a
+  clone of this repo alone builds; for local work the git-ignored
+  .mvn/maven.config written by tools/ensure-framework.sh (the private switch)
+  sets cyrodracs.groupId/cyrodracs.version to the jar installed from the
+  sibling ../cyrodracs (./mvnw install there). It holds the
   app code (package photracs), its A migration scripts, its settings, the
   framework's Spring tests (they run on the application's data until the
   playground topic) and the app tools in tools/. Build and test: ./mvnw test.
@@ -25,8 +29,20 @@
     <description>photracs: camera and lens catalogue on the cyrodracs framework</description>
     <properties>
         <java.version>17</java.version>
-        <cyrodracs.version>0.0.1-SNAPSHOT</cyrodracs.version>
+        <!-- The released framework (JitPack builds it from the tag vX.Y.Z of
+             github.com/nidwe72/cyrodracs). Same version as the library tag in
+             photracs_frontend/pubspec.yaml (decision VN, checked by the gate).
+             Overridden locally by .mvn/maven.config (the private switch). -->
+        <cyrodracs.groupId>com.github.nidwe72</cyrodracs.groupId>
+        <cyrodracs.version>v0.1.0</cyrodracs.version>
     </properties>
+    <repositories>
+        <!-- released framework versions (decision VH = A) -->
+        <repository>
+            <id>jitpack.io</id>
+            <url>https://jitpack.io</url>
+        </repository>
+    </repositories>
     <dependencyManagement>
         <dependencies>
             <!-- Same SQLite driver as the framework pins: without this the Boot
@@ -40,9 +56,10 @@
         </dependencies>
     </dependencyManagement>
     <dependencies>
-        <!-- The framework: installed jar from ~/.m2 (tools/ensure-framework.sh) -->
+        <!-- The framework: the release from JitPack, or with the private switch
+             the jar installed from ../cyrodracs (tools/ensure-framework.sh) -->
         <dependency>
-            <groupId>sciens</groupId>
+            <groupId>${cyrodracs.groupId}</groupId>
             <artifactId>cyrodracs</artifactId>
             <version>${cyrodracs.version}</version>
         </dependency>

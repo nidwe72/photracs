@@ -3,8 +3,12 @@
 photracs, the camera and lens catalogue: the application on the cyrodracs
 framework (repo split E1–E4; before that `cyrodracs/photracs/`, see
 `README.md`, History). Java 17, Spring Boot 4, a standalone Maven project
-on the framework jar `sciens:cyrodracs`, installed from the sibling
-`../cyrodracs` (`tools/ensure-framework.sh`; never the framework's sources).
+on the framework jar (never the framework's sources). `pom.xml` names the
+release `com.github.nidwe72:cyrodracs:vX.Y.Z` (JitPack); locally the
+git-ignored `.mvn/maven.config` (the private switch, written by
+`tools/ensure-framework.sh`) uses `sciens:cyrodracs` installed from the
+sibling `../cyrodracs` instead. Same version as the library tag in
+`../photracs_frontend/pubspec.yaml`; never commit `.mvn/maven.config`.
 
 - Package `photracs` (boot class `PhotracsApplication`), entities in
   `photracs.model`. Framework code belongs in `../cyrodracs`, screens in
