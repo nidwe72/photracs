@@ -3,7 +3,9 @@
 photracs, the camera and lens catalogue: an application on the cyrodracs
 framework (repository `cyrodracs`). This repository holds the app backend
 (`pom.xml`, package `photracs`), its A migration scripts
-(`src/main/resources/db/migrations-app/`), the framework's Spring tests, the
+(`src/main/resources/db/migrations-app/`), its tests (the framework's Spring tests moved to
+`cyrodracs_demo` in playground phases D6–D7e; the app-side guards in
+`photracs.guards` stay), the
 app tools in `tools/` (importer, migrations, apply-migrations, config-diff,
 ensure-framework, backup) and `dev-app.sh`.
 
