@@ -1,16 +1,11 @@
 package sciens.cyrodracs;
 
-import graphql.GraphQL;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.boot.autoconfigure.AutoConfigurationPackages;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.context.ApplicationContext;
-import org.springframework.data.repository.Repository;
-import org.springframework.graphql.execution.GraphQlSource;
-import sciens.cyrodracs.appconfig.EntityTypeRegistry;
+import sciens.cyrodracs.testsupport.FrameworkSwitchOnCheck;
 
-import javax.sql.DataSource;
 import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.*;
@@ -30,8 +25,8 @@ import static org.junit.jupiter.api.Assertions.*;
 public class EnableCyrodracsTest {
 
     /** The app's entity types (model package) and the Spring Data repositories (45 app + 3 framework). */
-    static final int ENTITY_TYPES = 45;
-    static final int REPOSITORIES = 48;
+    public static final int ENTITY_TYPES = 45;
+    public static final int REPOSITORIES = 48;
 
     @Autowired ApplicationContext context;
 
@@ -62,34 +57,12 @@ public class EnableCyrodracsTest {
                         List.of("org.boot", "sciens.cyrodracs", "com.example.model")));
     }
 
-    private static boolean covered(List<String> packages, String pkg) {
-        return packages.stream().anyMatch(p -> pkg.equals(p) || pkg.startsWith(p + "."));
-    }
-
-    /** The checks shared with {@code EnableCyrodracsAloneTest}. */
+    /**
+     * The checks shared with {@code EnableCyrodracsAloneTest} and
+     * {@code PhotracsApplicationTests}: {@link FrameworkSwitchOnCheck} of the
+     * framework's test support (playground phase D3) with the app's counts.
+     */
     public static void assertFrameworkSwitchedOn(ApplicationContext context) {
-        EntityTypeRegistry registry = context.getBean(EntityTypeRegistry.class);
-
-        List<String> packages = AutoConfigurationPackages.get(context.getAutowireCapableBeanFactory());
-        assertTrue(covered(packages, CyrodracsConfiguration.FRAMEWORK_PACKAGE), packages.toString());
-        assertTrue(covered(packages, registry.modelPackage()), packages.toString());
-        // Spring Data scans each package on its own: nested or repeated packages would give repositories twice
-        for (String p : packages) {
-            assertEquals(1, packages.stream().filter(q -> q.equals(p) || p.startsWith(q + ".")).count(),
-                    "package " + p + " registered twice or inside another: " + packages);
-        }
-
-        assertEquals(ENTITY_TYPES, registry.names().size(), registry.names().toString());
-
-        String[] repositories = context.getBeanNamesForType(Repository.class);
-        assertEquals(REPOSITORIES, repositories.length, String.join(", ", repositories));
-
-        assertEquals(1, context.getBeanNamesForType(DataSource.class).length,
-                String.join(", ", context.getBeanNamesForType(DataSource.class)));
-        assertEquals(1, context.getBeanNamesForType(GraphQlSource.class).length,
-                String.join(", ", context.getBeanNamesForType(GraphQlSource.class)));
-        // the framework's own GraphQlSource (generated SDL), not Boot's
-        GraphQL graphQl = context.getBean(GraphQlSource.class).graphQl();
-        assertNotNull(graphQl.getGraphQLSchema().getQueryType().getFieldDefinition("entityTypeNames"));
+        FrameworkSwitchOnCheck.assertSwitchedOn(context, ENTITY_TYPES, REPOSITORIES);
     }
 }

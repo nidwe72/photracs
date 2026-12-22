@@ -3,7 +3,7 @@ package sciens.cyrodracs.migration;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
-import sciens.cyrodracs.testsupport.TestDatabaseSession;
+import photracs.testsupport.Snapshot;
 
 import javax.sql.DataSource;
 import java.sql.Connection;
@@ -37,7 +37,7 @@ class SeederTypesMatchSnapshotTest {
     void theSeederAddsNoTypeTheSnapshotLacks() throws Exception {
         Set<String> snapshot;
         try (Connection c = DriverManager.getConnection(
-                "jdbc:sqlite:file:" + TestDatabaseSession.snapshotFile("photracs.db") + "?mode=ro")) {
+                "jdbc:sqlite:file:" + Snapshot.file("photracs.db") + "?mode=ro")) {
             snapshot = types(c);
         }
         Set<String> afterSeeder;

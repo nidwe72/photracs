@@ -7,10 +7,11 @@
 # cyrodracs_docs dev/testing.md).
 #
 # The private switch (decision VM = A, phase VR1): pom.xml names the released
-# framework (com.github.nidwe72:cyrodracs:vX.Y.Z from JitPack); this script
-# writes the git-ignored .mvn/maven.config, which Maven reads on every build
-# in this repo (./mvnw, IDE), with the coordinates of the local install
-# instead: -Dcyrodracs.groupId=sciens -Dcyrodracs.version=<version in
+# framework (com.github.nidwe72.cyrodracs:cyrodracs:vX.Y.Z and the test
+# support cyrodracs-test-support from JitPack; up to v0.1.0
+# com.github.nidwe72:cyrodracs); this script writes the git-ignored
+# .mvn/maven.config, which Maven reads on every build in this repo (./mvnw,
+# IDE), with the coordinates of the local install instead (both artifacts): -Dcyrodracs.groupId=sciens -Dcyrodracs.version=<version in
 # ../cyrodracs/pom.xml>. Without the file (a clone of photracs alone) the
 # build uses the release. Same idea as the web app's pubspec_overrides.yaml.
 #

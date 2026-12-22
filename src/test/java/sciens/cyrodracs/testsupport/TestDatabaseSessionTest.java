@@ -1,6 +1,7 @@
 package sciens.cyrodracs.testsupport;
 
 import org.junit.jupiter.api.Test;
+import photracs.testsupport.Snapshot;
 
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -12,7 +13,12 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-/** The test run works on a fresh copy with the test configuration applied. */
+/**
+ * The test run works on a fresh copy of the photracs snapshot with the test
+ * configuration applied: the app side of the framework's generic
+ * {@link TestDatabaseSession} (artifact {@code cyrodracs-test-support} since
+ * playground phase D3; its own tests live in the framework's module).
+ */
 class TestDatabaseSessionTest {
 
     @Test
@@ -22,7 +28,7 @@ class TestDatabaseSessionTest {
         Path copy = Path.of(url.substring("jdbc:sqlite:".length()));
         assertTrue(copy.startsWith(Path.of(System.getProperty("java.io.tmpdir"))), "copy in temp: " + copy);
         assertTrue(Files.exists(copy));
-        assertNotEquals(Path.of(TestDatabaseSession.snapshotFile("photracs.db")), copy, "never the snapshot itself");
+        assertNotEquals(Path.of(Snapshot.file("photracs.db")), copy, "never the snapshot itself");
 
         try (Connection c = DriverManager.getConnection(url);
              ResultSet rs = c.createStatement().executeQuery(

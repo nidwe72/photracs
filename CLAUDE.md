@@ -4,9 +4,10 @@ photracs, the camera and lens catalogue: the application on the cyrodracs
 framework (repo split E1–E4; before that `cyrodracs/photracs/`, see
 `README.md`, History). Java 17, Spring Boot 4, a standalone Maven project
 on the framework jar (never the framework's sources). `pom.xml` names the
-release `com.github.nidwe72:cyrodracs:vX.Y.Z` (JitPack); locally the
+release `com.github.nidwe72.cyrodracs:cyrodracs:vX.Y.Z` (JitPack; tests
+also `cyrodracs-test-support` of the same release); locally the
 git-ignored `.mvn/maven.config` (the private switch, written by
-`tools/ensure-framework.sh`) uses `sciens:cyrodracs` installed from the
+`tools/ensure-framework.sh`) uses group `sciens`, installed from the
 sibling `../cyrodracs` instead. Same version as the library tag in
 `../photracs_frontend/pubspec.yaml`; never commit `.mvn/maven.config`.
 
@@ -21,7 +22,9 @@ sibling `../cyrodracs` instead. Same version as the library tag in
   prefixes are unique over both sites).
 - Tests: `tools/ensure-framework.sh && ./mvnw test`: the app's tests and the
   framework's Spring tests (`src/test/java/sciens/cyrodracs/`), all on a
-  temporary copy of `../photracs_tests_ui/snapshot/photracs.db`.
+  temporary copy of `../photracs_tests_ui/snapshot/photracs.db` (the
+  framework's `TestDatabaseSession` from `cyrodracs-test-support`, inputs as
+  surefire properties in `pom.xml`; snapshot files: `photracs.testsupport.Snapshot`).
 - DB changes: one numbered script per change, A here
   (`src/main/resources/db/migrations-app/`), V in `../cyrodracs`, one number
   sequence; apply to the dev DB and the snapshot with

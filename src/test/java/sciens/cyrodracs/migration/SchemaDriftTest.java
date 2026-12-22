@@ -9,7 +9,7 @@ import jakarta.persistence.metamodel.EntityType;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
-import sciens.cyrodracs.testsupport.TestDatabaseSession;
+import photracs.testsupport.Snapshot;
 
 import javax.sql.DataSource;
 import java.lang.reflect.Field;
@@ -124,7 +124,7 @@ class SchemaDriftTest {
     /** The snapshot file the test copy was made from, read-only. */
     private static Connection snapshot() throws SQLException {
         return DriverManager.getConnection("jdbc:sqlite:file:"
-                + System.getProperty("test.db.source", TestDatabaseSession.snapshotFile("photracs.db")) + "?mode=ro");
+                + System.getProperty("test.db.source", Snapshot.file("photracs.db")) + "?mode=ro");
     }
 
     private static String columnList(String list) {

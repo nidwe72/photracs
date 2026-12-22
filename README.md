@@ -17,14 +17,15 @@ Guide, "Setup and operation"; notes for Claude: `CLAUDE.md`. Documentation: `cyr
 ## How photracs gets the framework
 
 - `pom.xml` names a **released framework version**:
-  `com.github.nidwe72:cyrodracs:v0.1.0` from [JitPack](https://jitpack.io),
-  which builds the jar from the tag `v0.1.0` of
-  [cyrodracs](https://github.com/nidwe72/cyrodracs). A clone of this repo
+  `com.github.nidwe72.cyrodracs:cyrodracs:v0.2.0` (and for the tests
+  `cyrodracs-test-support` of the same release) from
+  [JitPack](https://jitpack.io), which builds the jars from the tag
+  `v0.2.0` of [cyrodracs](https://github.com/nidwe72/cyrodracs). A clone of this repo
   alone builds: `./mvnw package -DskipTests` (the tests need the workspace:
   they run on the UI-test snapshot database of `photracs_tests_ui`).
 - For local work the **private switch**, the git-ignored
   `.mvn/maven.config`, sets the framework to the jar installed from the
-  sibling folder `../cyrodracs` (`sciens:cyrodracs`, the version in its
+  sibling folder `../cyrodracs` (group `sciens`, the version in its
   `pom.xml`). `tools/ensure-framework.sh` writes it and installs the jar when
   the framework code changed; `dev-app.sh`, the UI tests and the gate call it.
   Delete the file to build against the release.

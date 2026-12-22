@@ -30,11 +30,14 @@
     <properties>
         <java.version>17</java.version>
         <!-- The released framework (JitPack builds it from the tag vX.Y.Z of
-             github.com/nidwe72/cyrodracs). Same version as the library tag in
-             photracs_frontend/pubspec.yaml (decision VN, checked by the gate).
-             Overridden locally by .mvn/maven.config (the private switch). -->
-        <cyrodracs.groupId>com.github.nidwe72</cyrodracs.groupId>
-        <cyrodracs.version>v0.1.0</cyrodracs.version>
+             github.com/nidwe72/cyrodracs; from 0.2.0 a Maven reactor, so its
+             artifacts cyrodracs and cyrodracs-test-support come under the
+             group com.github.nidwe72.cyrodracs). Same version as the library
+             tag in photracs_frontend/pubspec.yaml (decision VN, checked by
+             the gate). Overridden locally by .mvn/maven.config (the private
+             switch: group sciens, the version of ../cyrodracs/pom.xml). -->
+        <cyrodracs.groupId>com.github.nidwe72.cyrodracs</cyrodracs.groupId>
+        <cyrodracs.version>v0.2.0</cyrodracs.version>
     </properties>
     <repositories>
         <!-- released framework versions (decision VH = A) -->
@@ -76,9 +79,14 @@
             <scope>test</scope>
         </dependency>
         <dependency>
-            <!-- TestDatabaseSession: fresh DB copy per test run (testing.md T6) -->
-            <groupId>org.junit.platform</groupId>
-            <artifactId>junit-platform-launcher</artifactId>
+            <!-- The framework's test support (playground phase D3, model v5
+                 4.5): Workspace, TestDatabaseSession (registered as listener
+                 in src/test/resources/META-INF/services; inputs below in the
+                 surefire configuration), FrameworkSwitchOnCheck. Brings the
+                 JUnit launcher API with it. -->
+            <groupId>${cyrodracs.groupId}</groupId>
+            <artifactId>cyrodracs-test-support</artifactId>
+            <version>${cyrodracs.version}</version>
             <scope>test</scope>
         </dependency>
     </dependencies>
@@ -97,6 +105,20 @@
             <plugin>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-maven-plugin</artifactId>
+            </plugin>
+            <plugin>
+                <!-- The test database of TestDatabaseSession (testing.md T6):
+                     a fresh copy of the UI-test snapshot of the workspace
+                     with the shared test configuration applied (the same
+                     files the UI tests use); the snapshot is never written. -->
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <configuration>
+                    <systemPropertyVariables>
+                        <test.db.source>${project.basedir}/../photracs_tests_ui/snapshot/photracs.db</test.db.source>
+                        <test.config.sql>${project.basedir}/../photracs_tests_ui/snapshot/test-config.sql</test.config.sql>
+                    </systemPropertyVariables>
+                </configuration>
             </plugin>
         </plugins>
     </build>
