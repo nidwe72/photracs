@@ -237,7 +237,8 @@ class PickerCandidatesEndToEndTest {
      * candidates because no CameraLensMount2CameraProducer rows can
      * possibly reference a producer that doesn't yet exist. Mirrors the
      * GRID's own zero-rows behaviour in create-new mode (see
-     * {@code GridDataEndToEndTest#gridReturnsZeroRowsInCreateNewMode}).
+     * {@code GridDataEndToEndTest#gridReturnsZeroRowsInCreateNewMode}, in
+     * the demo app since playground phase D7c).
      *
      * <p>Driven by the GRID's {@code parentReference}: with no record id
      * the row predicate is the never-true {@code id IS NULL}
