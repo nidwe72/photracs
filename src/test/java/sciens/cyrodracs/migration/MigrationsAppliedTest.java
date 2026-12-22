@@ -41,7 +41,7 @@ class MigrationsAppliedTest {
      * in the cyrodracs repo, the A scripts in the photracs repo.
      */
     private static final Map<String, Path> FOLDERS = Map.of(
-            "migrations", Workspace.resolve("cyrodracs/src/main/resources/db/migrations"),
+            "migrations", Workspace.resolve("cyrodracs/framework/src/main/resources/db/migrations"),
             "migrations-app", Workspace.resolve("photracs/src/main/resources/db/migrations-app"));
 
     @Test

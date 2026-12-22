@@ -20,7 +20,8 @@
 #   1. port 8090: refuse when a backend runs there from target/classes or
 #      Maven (spring-boot:run would be rebuilt under it); a jar is fine
 #   2. backend tests (two Maven projects, counted together): the
-#      framework's unit tests in cyrodracs (./mvnw test, also writing the
+#      framework's unit tests in cyrodracs (./mvnw test in its Maven reactor,
+#      summed over the modules' */target/surefire-reports, also writing the
 #      GraphQL schema to a scratch file), then
 #      photracs/tools/ensure-framework.sh (install the framework jar when
 #      stale) and the Spring tests in photracs (./mvnw test; decision FT)
@@ -223,21 +224,23 @@ fi
 # --- 2. backend tests (+ schema to a scratch file) --------------------------
 # framework unit tests in cyrodracs, then the photracs project (Spring tests)
 SCHEMA_TMP="$RUN/schema.graphqls"
-surefire_counts() {  # reports folder -> "pass fail skip"
-  python3 - "$1" <<'PY'
+surefire_counts() {  # reports folder(s) as glob patterns -> "pass fail skip"
+  python3 - "$@" <<'PY'
 import glob, os, sys, xml.etree.ElementTree as ET
 t = f = s = 0
-for x in glob.glob(os.path.join(sys.argv[1], "TEST-*.xml")):
+for x in [x for d in sys.argv[1:] for x in glob.glob(os.path.join(d, "TEST-*.xml"))]:
     r = ET.parse(x).getroot()
     t += int(r.get("tests", 0)); s += int(r.get("skipped", 0))
     f += int(r.get("failures", 0)) + int(r.get("errors", 0))
 print(t - f - s, f, s)
 PY
 }
-rm -rf "$BACKEND/target/surefire-reports" "$APP/target/surefire-reports"
+# cyrodracs is a Maven reactor (playground D2a): its count is the sum over
+# every module's */target/surefire-reports.
+rm -rf "$BACKEND"/target/surefire-reports "$BACKEND"/*/target/surefire-reports "$APP/target/surefire-reports"
 (cd "$BACKEND" && ./mvnw -q test "-Dschema.snapshot=$SCHEMA_TMP") > "$RUN/backend-tests.log" 2>&1
 rc1=$?
-read -r p1 f1 s1 <<< "$(surefire_counts "$BACKEND/target/surefire-reports")"
+read -r p1 f1 s1 <<< "$(surefire_counts "$BACKEND/*/target/surefire-reports")"
 "$APP/tools/ensure-framework.sh" > "$RUN/photracs-tests.log" 2>&1; rc0=$?
 rc2=1; p2=0; f2=0; s2=0
 if [ $rc0 = 0 ]; then
