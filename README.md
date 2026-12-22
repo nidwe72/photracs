@@ -45,7 +45,8 @@ Status: the repo split (blocks E/F in `cyrodracs_docs`,
 tests here run from this repo; since phase E4 the old copy
 `cyrodracs/photracs/` is gone (commit `529efdc` in `cyrodracs`). Since phase E3 the full gate is
 here: `tools/gate.sh fast|full [--strict]` and `tools/gate.sh start <phase>`
-(the framework keeps a small gate in `cyrodracs/tools/gate.sh`). Until phase
+(the framework keeps a small gate in `cyrodracs/tools/gate.sh`; since
+playground D5 the full gate runs it first and then only photracs' part). Until phase
 VR1 (2026-12-20) `pom.xml` named the framework as `sciens:cyrodracs:0.0.1-SNAPSHOT`,
 always the jar installed from the sibling folder; since then it names the
 release and the local jar is the private switch.

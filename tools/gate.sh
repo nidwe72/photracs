@@ -2,34 +2,41 @@
 # side: app
 # The full gate: one command for every check of a phase, over the framework
 # and the application (separation phase S0b, decision R5-Q5; since the repo
-# split phase E3 in the photracs repo, the framework keeps a small gate in
-# cyrodracs/tools/gate.sh; guide: cyrodracs_docs dev/testing.md, "The gate").
+# split phase E3 in the photracs repo; guide: cyrodracs_docs dev/testing.md,
+# "The gate"). Since playground D5 (model v5 4.6, QG = A) it first runs the
+# framework gate cyrodracs/tools/gate.sh in the same mode, which does
+# everything the framework repos hold (framework unit tests, schema, library
+# flutter tests, the demo's tests and release check, the cyrodracs_docs
+# build and check); this gate then runs only photracs' part.
 # No check may pass silently: a missing folder or repo, a skipped suite or a
 # pending migration is red.
 #
-#   tools/gate.sh fast [--strict]   during the work (about 1.5-2 min)
+#   tools/gate.sh fast [--strict]   during the work (about 2-3 min)
 #   tools/gate.sh full [--strict]   at the end of a phase: fast + flutter test
 #                                   + UI tests (about 25-30 min); docs check
 #                                   always strict; an explicit --strict also
 #                                   fails a library ahead of its release tag
 #   tools/gate.sh start <phase>     append a start record (HEADs, DB hashes,
-#                                   newest backup, last test counts) to
-#                                   parley .../application-framework-separation/start-records.md
+#                                   newest backup, last test counts of both
+#                                   gates) to parley
+#                                   .../application-framework-separation/start-records.md
 #
 # fast:
 #   1. port 8090: refuse when a backend runs there from target/classes or
 #      Maven (spring-boot:run would be rebuilt under it); a jar is fine
-#   2. backend tests (two Maven projects, counted together): the
-#      framework's unit tests in cyrodracs (./mvnw test in its Maven reactor,
-#      summed over the modules' */target/surefire-reports, also writing the
-#      GraphQL schema to a scratch file), then
-#      photracs/tools/ensure-framework.sh (install the framework jar when
-#      stale) and the Spring tests in photracs (./mvnw test; decision FT)
-#   3. flutter test in cyrodracs_frontend (library) and photracs_frontend
-#      (app, after tools/prepare-build.sh), when the library, the app, the
-#      override or the release tag changed since the last green gate; after
-#      the app's tests its lock is the committed one again (prepare-build.sh
-#      --restore)
+#   2. the framework gate: cyrodracs/tools/gate.sh fast|full (the mode of
+#      this run; --strict only when given here: its full is docs-strict by
+#      itself but leaves "ahead of the tag" a note). Its PASS/FAIL/SKIP lines
+#      become this gate's, prefixed "framework gate:"; its logs and counts
+#      stay in cyrodracs/.cache/ (suites framework, flutter, demo)
+#  2b. backend tests of photracs: photracs/tools/ensure-framework.sh
+#      (install the framework jar when stale) and the Spring tests in
+#      photracs (./mvnw test; decision FT; suite backend)
+#   3. flutter test in photracs_frontend (app, after tools/prepare-build.sh;
+#      suite webapp; the library's own tests run in step 2), when the
+#      library, the app, the override or the release tag changed since the
+#      last green gate; after the app's tests its lock is the committed one
+#      again (prepare-build.sh --restore)
 #  3r. the release check of photracs: cyrodracs/tools/app-release-check.sh
 #      (shared with the framework gate, playground D2c): frontend version
 #      rule (ED, DP = A: override not tracked, lock committed and resolved
@@ -51,18 +58,19 @@
 #   6. migration ledger (version, sha256) identical in both DBs
 #   7. photracs/tools/config-diff.sh: no configuration drift
 #   8. snapshot unchanged in git (photracs_tests_ui/snapshot/)
-#   9. schema from step 2 equals docs/reference/_generated/schema.graphqls
-#  10. docs: cyrodracs_docs build.sh build and check (--strict with --strict),
-#      photracs_docs build.sh build and check (on the sibling's tools; its
-#      guide pages by the drift check per site, F4)
-# full adds: flutter tests and release check always, photracs_tests_ui/run.sh, the backend.log
-# of that run says "Database migrations: up to date (", and check --strict.
+#   9. docs: photracs_docs build.sh build and check (on the tools of
+#      cyrodracs_docs; its guide pages by the drift check per site, F4);
+#      cyrodracs_docs itself and the schema snapshot are checked in step 2
+# full adds: the framework gate's full, the app's flutter tests and release
+# check always, photracs_tests_ui/run.sh, the backend.log of that run says
+# "Database migrations: up to date (", and check --strict.
 # Test counts: FAIL 0 and PASS > 0 per suite; SKIP must equal the newest
-# start record (never fixed numbers).
+# start record (never fixed numbers; the framework gate judges its own).
 #
 # Exit 0 = all green, 1 = a check failed, 2 = usage / refused to run.
-# Logs: photracs/.cache/gate/<run>/,
-# counts: photracs/.cache/gate.counts. Environment: CYRODRACS_WORKSPACE,
+# Logs: photracs/.cache/gate/<run>/ (the framework gate's output in
+# framework-gate.log), counts: photracs/.cache/gate.counts (the framework
+# gate's: cyrodracs/.cache/gate.counts). Environment: CYRODRACS_WORKSPACE,
 # FLUTTER, GATE_START_RECORDS (other start-records file, for trials),
 # GATE_DEV_PORT (other dev backend port, for trials),
 # GATE_DEV_DB / GATE_SNAPSHOT_DB (other databases, for trials).
@@ -91,7 +99,6 @@ APPDOCS="$WS/photracs_docs"   # the app's docs site on the tools of $DOCS
 UITESTS="$WS/photracs_tests_ui"
 DEV_DB="${GATE_DEV_DB:-$WS/cyrodracs_db/appConfig.db}"
 SNAP_DB="${GATE_SNAPSHOT_DB:-$UITESTS/snapshot/photracs.db}"
-SCHEMA_DOC="$DOCS/docs/reference/_generated/schema.graphqls"
 START_RECORDS="${GATE_START_RECORDS:-$WS/../parley/projects/cyrodracs/application-framework-separation/start-records.md}"
 FLUTTER="${FLUTTER:-$WS/../flutter/bin/flutter}"
 [ -x "$FLUTTER" ] || FLUTTER="$(command -v flutter || true)"
@@ -155,8 +162,11 @@ if [ "$MODE" = start ]; then
     echo "- snapshot sha256: $(sha256sum "$SNAP_DB" | cut -d' ' -f1)"
     newest="$(ls -t "$WS/cyrodracs_db/backups" 2>/dev/null | head -1)"
     echo "- newest backup: ${newest:-none}"
+    # this gate's suites (since playground D5 backend = the photracs Spring
+    # tests only; the framework's unit tests and the library's flutter tests
+    # are the framework gate's, next line)
     line=""
-    for s in backend flutter webapp importer ui; do
+    for s in backend webapp importer ui; do
       c="$(count_get $s)"; [ -n "$c" ] && line="$line $s $c,"
     done
     if [ -n "$line" ]; then
@@ -164,9 +174,20 @@ if [ "$MODE" = start ]; then
     else
       echo "- counts: none yet (no gate run)"
     fi
+    FW_COUNTS="$BACKEND/.cache/gate.counts"
+    line=""
+    for s in framework flutter demo; do
+      c="$(awk -v s="$s" '$1 == s { print $2 "/" $3 "/" $4 }' "$FW_COUNTS" 2>/dev/null)"
+      [ -n "$c" ] && line="$line $s $c,"
+    done
+    if [ -n "$line" ]; then
+      echo "- framework gate counts (cyrodracs/tools/gate.sh, last green run $(awk '{print $5" "$6}' "$FW_COUNTS" | sort | tail -1)):${line%,}"
+    else
+      echo "- framework gate counts: none yet (no green framework gate run)"
+    fi
   } >> "$START_RECORDS"
   echo "gate: start record for $PHASE appended to $START_RECORDS"
-  tail -n 11 "$START_RECORDS"
+  tail -n 12 "$START_RECORDS"
   exit 0
 fi
 
@@ -218,9 +239,29 @@ else
   ok "port $DEV_PORT: free"
 fi
 
-# --- 2. backend tests (+ schema to a scratch file) --------------------------
-# framework unit tests in cyrodracs, then the photracs project (Spring tests)
-SCHEMA_TMP="$RUN/schema.graphqls"
+# --- 2. the framework gate ----------------------------------------------------
+# cyrodracs/tools/gate.sh in this run's mode (playground D5, model v5 4.6):
+# framework unit tests of the reactor, schema snapshot, the library's flutter
+# tests, the demo's tests and release check, cyrodracs_docs build and check.
+# --strict only when given here (its full alone keeps "ahead of the tag" a
+# note). Exit 2 (refused, e.g. a demo repo missing) is red here.
+fw_args=("$MODE"); [ $STRICT_GIVEN = 1 ] && fw_args+=(--strict)
+CYRODRACS_WORKSPACE="$WS" FLUTTER="$FLUTTER" "$BACKEND/tools/gate.sh" "${fw_args[@]}" \
+  > "$RUN/framework-gate.log" 2>&1; rc=$?
+while IFS= read -r l; do
+  case "$l" in
+    "PASS  "*) ok "framework gate: ${l#PASS  }" ;;
+    "FAIL  "*) bad "framework gate: ${l#FAIL  }" ;;
+    "SKIP  "*) note "framework gate: ${l#SKIP  }" ;;
+  esac
+done < "$RUN/framework-gate.log"
+if [ $rc != 0 ] && ! grep -q '^FAIL  ' "$RUN/framework-gate.log"; then
+  bad "framework gate: cyrodracs/tools/gate.sh $MODE failed or refused (rc $rc, see framework-gate.log)"
+fi
+fwlogs="$(grep -oE 'logs [^ ]+' "$RUN/framework-gate.log" | head -1 | cut -d' ' -f2)"
+[ -n "$fwlogs" ] && echo "      framework gate logs: $fwlogs"
+
+# --- 2b. backend tests of photracs (Spring tests) ---------------------------
 surefire_counts() {  # reports folder(s) as glob patterns -> "pass fail skip"
   python3 - "$@" <<'PY'
 import glob, os, sys, xml.etree.ElementTree as ET
@@ -232,12 +273,9 @@ for x in [x for d in sys.argv[1:] for x in glob.glob(os.path.join(d, "TEST-*.xml
 print(t - f - s, f, s)
 PY
 }
-# cyrodracs is a Maven reactor (playground D2a): its count is the sum over
-# every module's */target/surefire-reports.
-rm -rf "$BACKEND"/target/surefire-reports "$BACKEND"/*/target/surefire-reports "$APP/target/surefire-reports"
-(cd "$BACKEND" && ./mvnw -q test "-Dschema.snapshot=$SCHEMA_TMP") > "$RUN/backend-tests.log" 2>&1
-rc1=$?
-read -r p1 f1 s1 <<< "$(surefire_counts "$BACKEND/*/target/surefire-reports")"
+# The framework's unit tests ran in step 2 (framework gate); the suite
+# backend is photracs alone since playground D5.
+rm -rf "$APP/target/surefire-reports"
 "$APP/tools/ensure-framework.sh" > "$RUN/photracs-tests.log" 2>&1; rc0=$?
 rc2=1; p2=0; f2=0; s2=0
 if [ $rc0 = 0 ]; then
@@ -245,23 +283,19 @@ if [ $rc0 = 0 ]; then
   rc2=$?
   read -r p2 f2 s2 <<< "$(surefire_counts "$APP/target/surefire-reports")"
 fi
-p=$(( ${p1:-0} + ${p2:-0} )); f=$(( ${f1:-0} + ${f2:-0} )); s=$(( ${s1:-0} + ${s2:-0} ))
-echo "      framework (cyrodracs): ${p1:-0} passed, ${f1:-0} failed, ${s1:-0} skipped; photracs: ${p2:-0} passed, ${f2:-0} failed, ${s2:-0} skipped"
 if [ $rc0 != 0 ]; then
   bad "backend tests: framework install failed (see photracs-tests.log)"
-elif { [ $rc1 != 0 ] && [ "${f1:-0}" = 0 ]; } || { [ $rc2 != 0 ] && [ "${f2:-0}" = 0 ]; }; then
-  bad "backend tests: maven failed before or outside the tests (cyrodracs rc $rc1, photracs rc $rc2; see backend-tests.log, photracs-tests.log)"
-elif [ "${p1:-0}" -le 0 ] || [ "${p2:-0}" -le 0 ]; then
-  bad "backend tests: one project ran nothing (cyrodracs ${p1:-0}, photracs ${p2:-0} passed)"
+elif [ $rc2 != 0 ] && [ "${f2:-0}" = 0 ]; then
+  bad "backend tests: maven failed before or outside the tests (rc $rc2; see photracs-tests.log)"
 else
-  judge_counts backend "$p" "$f" "$s"
+  judge_counts backend "${p2:-0}" "${f2:-0}" "${s2:-0}"
 fi
 
-# --- 3. flutter tests (library and app) ---------------------------------------
+# --- 3. flutter tests of the web app -------------------------------------------
 # One key over both frontends, the override's content and the commit of the
 # release tag (plan-ef M6): when any of them changed since the last green
-# gate (full: always), fast runs the flutter tests of both. The release
-# check is step 3r (its own keys).
+# gate (full: always), fast runs the app's flutter tests (it builds on the
+# library's working copy). The release check is step 3r (its own keys).
 # pubspec helper: "ref <pubspec>", "url <pubspec>" (of the cyrodracs_frontend
 # git dependency)
 pub_py() {
@@ -297,13 +331,12 @@ FLUTTER_RAN=0
 if [ "$MODE" = full ] || [ "$(cat "$FRONT_KEY" 2>/dev/null)" != "$fkey" ]; then
   FLUTTER_RAN=1
   if [ -z "$FLUTTER" ]; then
-    bad "flutter tests: flutter not found (set FLUTTER)"
+    bad "webapp tests: flutter not found (set FLUTTER)"
   else
-    # 3a. the library (suite flutter), 3b. the app on the library's working
-    # copy through the override (suite webapp; prepare-build.sh as for
-    # dev-app.sh and run.sh: override if missing, lock from library HEAD)
-    : > "$RUN/flutter-tests.log"
-    flutter_suite flutter "$FRONTEND" "$RUN/flutter-tests.log"
+    # the app on the library's working copy through the override (suite
+    # webapp; prepare-build.sh as for dev-app.sh and run.sh: override if
+    # missing, lock from library HEAD). The library's own tests (suite
+    # flutter) are the framework gate's (step 2).
     if FLUTTER="$FLUTTER" "$APPFRONT/tools/prepare-build.sh" > "$RUN/webapp-tests.log" 2>&1; then
       flutter_suite webapp "$APPFRONT" "$RUN/webapp-tests.log"
     else
@@ -314,7 +347,7 @@ if [ "$MODE" = full ] || [ "$(cat "$FRONT_KEY" 2>/dev/null)" != "$fkey" ]; then
       || bad "webapp: prepare-build.sh --restore failed (see webapp-tests.log)"
   fi
 else
-  note "flutter tests: library, app, override and tag unchanged since the last green gate (key $fkey; full always runs them)"
+  note "webapp tests: library, app, override and tag unchanged since the last green gate (key $fkey; full always runs them)"
 fi
 
 # --- 3r. the release check of photracs (the framework's shared check) -------
@@ -455,30 +488,11 @@ else
   bad "snapshot: photracs_tests_ui/snapshot/ has uncommitted changes"
 fi
 
-# --- 9. schema snapshot up to date ------------------------------------------
-if [ ! -s "$SCHEMA_TMP" ]; then
-  bad "schema: SchemaSnapshotTest wrote nothing (see backend-tests.log)"
-elif diff -u "$SCHEMA_DOC" "$SCHEMA_TMP" > "$RUN/schema.diff"; then
-  ok "schema: equals docs/reference/_generated/schema.graphqls"
-else
-  bad "schema: differs from the docs snapshot (run cyrodracs_docs/build.sh schema; see schema.diff)"
-fi
-
-# --- 10. docs -----------------------------------------------------------------
-(cd "$DOCS" && CYRODRACS_WORKSPACE="$WS" ./build.sh build) > "$RUN/docs-build.log" 2>&1 \
-  && ok "docs build (cyrodracs_docs)" || bad "docs build (cyrodracs_docs; see docs-build.log)"
+# --- 9. docs of photracs -------------------------------------------------------
+# cyrodracs_docs (build, check, the schema snapshot) is the framework gate's
+# (step 2); photracs_docs is built and checked here with its tools.
 (cd "$APPDOCS" && CYRODRACS_WORKSPACE="$WS" ./build.sh build) > "$RUN/appdocs-build.log" 2>&1 \
   && ok "docs build (photracs_docs)" || bad "docs build (photracs_docs; see appdocs-build.log)"
-if [ $STRICT = 1 ]; then
-  (cd "$DOCS" && CYRODRACS_WORKSPACE="$WS" ./build.sh check --strict) > "$RUN/docs-check.log" 2>&1; rc=$?
-else
-  (cd "$DOCS" && CYRODRACS_WORKSPACE="$WS" ./build.sh check) > "$RUN/docs-check.log" 2>&1; rc=$?
-fi
-summary="$(grep -E '^(check|drift): (OK|FAILED)' "$RUN/docs-check.log" | tr '\n' ' ')"
-stale="$(grep -c '^  STALE' "$RUN/docs-check.log")"
-[ $rc = 0 ] && ok "docs check$([ $STRICT = 1 ] && echo ' --strict'): $summary" \
-            || bad "docs check$([ $STRICT = 1 ] && echo ' --strict'): $summary (see docs-check.log)"
-[ $rc = 0 ] && [ "$stale" != 0 ] && echo "      note: $stale STALE page(s); fine during the work, red in full"
 # the app site's guide pages (drift per site, F4; its check repeats check_refs)
 (cd "$APPDOCS" && CYRODRACS_WORKSPACE="$WS" ./build.sh check $([ $STRICT = 1 ] && echo --strict)) \
   > "$RUN/appdocs-check.log" 2>&1; rc=$?

@@ -36,8 +36,11 @@ sibling `../cyrodracs` instead. Same version as the library tag in
   backups `tools/backup.sh [--prune N]` (`../cyrodracs_db/backup.sh` points
   here).
 - All checks: `tools/gate.sh fast|full [--strict]` (every repo of the workspace:
-  backend, both frontends with the release check, importer, migrations, UI
-  tests, docs); `tools/gate.sh start <phase>` writes a start record.
+  first the framework gate `../cyrodracs/tools/gate.sh` in the same mode
+  (framework unit tests, schema, library, demo, cyrodracs_docs), then
+  photracs' part: Spring tests, web app with the release check, importer,
+  migrations, UI tests, photracs_docs); `tools/gate.sh start <phase>` writes
+  a start record with the counts of both gates.
 - Dev app: `./dev-app.sh start|status|stop` (backend 8090 from
   `.cache/dev-backend.jar`, web app 8383 from `../photracs_frontend`).
 - After changing spec-relevant behaviour, update the spec (`photracs_docs` or `cyrodracs_docs`)
