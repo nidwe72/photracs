@@ -13,10 +13,10 @@ import sciens.cyrodracs.testsupport.FrameworkSwitchOnCheck;
  * app's counts). photracs' guard of the split class {@code EnableCyrodracsTest}
  * (playground phase D6b, model v5 4.5): the framework half (the test-only
  * boot class in the framework package, the package registrar) runs in the
- * demo {@code cyrodracs_demo}. The tests in {@code photracs.model} and
- * {@code photracs.guards} use this context too; the framework tests still in
- * {@code sciens.cyrodracs} use the test-only boot class
- * {@code sciens.cyrodracs.CyrodracsTestApplication}.
+ * demo {@code cyrodracs_demo}. All tests of this repo live in
+ * {@code photracs…} and use this context (since playground phase D10 there
+ * is no test package {@code sciens.cyrodracs} and no test-only boot class
+ * here any more; {@code photracs.guards.PackageBoundaryTest} keeps it so).
  */
 @SpringBootTest
 class PhotracsApplicationTests {

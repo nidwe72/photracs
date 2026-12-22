@@ -21,10 +21,10 @@ sibling `../cyrodracs` instead. Same version as the library tag in
   `CF3.4.3` means the heading with that ID in that spec file (file names and
   prefixes are unique over both sites).
 - Tests: `tools/ensure-framework.sh && ./mvnw test`: the app's tests
-  (`photracs.model`, the app-side guards `photracs.guards`, and
-  `ProducerViewsTest` still in `src/test/java/sciens/cyrodracs/`; the
-  framework's Spring tests run in `../cyrodracs_demo` since playground
-  phase D7e), all on a
+  (`photracs.model` and the app-side guards `photracs.guards`; no test
+  lives in `sciens.cyrodracs`, `photracs.guards.PackageBoundaryTest` checks
+  it since playground phase D10; the framework's Spring tests run in
+  `../cyrodracs_demo` since phase D7e), all on a
   temporary copy of `../photracs_tests_ui/snapshot/photracs.db` (the
   framework's `TestDatabaseSession` from `cyrodracs-test-support`, inputs as
   surefire properties in `pom.xml`; snapshot files: `photracs.testsupport.Snapshot`).
