@@ -1,4 +1,4 @@
-package sciens.cyrodracs.migration;
+package photracs.guards;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -20,7 +20,10 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
  * (framework phase A1). The seeder only makes sure the configuration types
  * exist; a new type must also reach both databases as a migration script.
  * Compares the snapshot file (read-only) with the test copy after the
- * backend started, i.e. after the seeder ran.
+ * backend started, i.e. after the seeder ran. photracs' guard of a split
+ * class (playground phase D6b, model v5 4.5); the demo checks its dump
+ * ({@code sciens.cyrodracs.migration.SeederTypesMatchSnapshotTest} in
+ * {@code cyrodracs_demo}).
  */
 @SpringBootTest
 class SeederTypesMatchSnapshotTest {

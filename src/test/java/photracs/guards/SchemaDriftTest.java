@@ -1,4 +1,4 @@
-package sciens.cyrodracs.migration;
+package photracs.guards;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.EntityManagerFactory;
@@ -28,7 +28,10 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 
 /**
  * Schema drift (lenses.md L18.19, phase P1): the database schema comes from
- * the migration scripts, not from Hibernate.
+ * the migration scripts, not from Hibernate. photracs' guard of a split
+ * class (playground phase D6b, model v5 4.5): its snapshot against its
+ * entities; the demo checks its dump against its entities
+ * ({@code sciens.cyrodracs.migration.SchemaDriftTest} in {@code cyrodracs_demo}).
  *
  * <p>(a) The tables and columns of the snapshot file equal those of the
  * test copy after Spring has started: a column that

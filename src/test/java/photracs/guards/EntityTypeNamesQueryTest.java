@@ -1,4 +1,4 @@
-package sciens.cyrodracs.graphql;
+package photracs.guards;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -10,13 +10,17 @@ import sciens.cyrodracs.appconfig.EntityTypeRegistry;
 
 import java.util.List;
 import java.util.Locale;
+import java.util.Map;
 
 import static org.junit.jupiter.api.Assertions.*;
 
 /**
- * The query entityTypeNames serves the registry's names for the config editor's entity
- * drop-downs (separation phase S2b, R5-QB): alphabetical, the registry's names (the enum
- * that listed them until S2c is gone), SOURCE_KEY_HISTORY included (EK).
+ * photracs' guard of a split class (playground phase D6b, model v5 4.5): the
+ * query entityTypeNames serves the photo app's types to the config editor,
+ * {@code SOURCE_KEY_HISTORY} included (EK). The query itself (alphabetical,
+ * equal to the registry) is tested in the demo
+ * ({@code sciens.cyrodracs.graphql.EntityTypeNamesQueryTest} in
+ * {@code cyrodracs_demo}). Runs in the app's context.
  */
 @SpringBootTest
 class EntityTypeNamesQueryTest {
@@ -31,23 +35,13 @@ class EntityTypeNamesQueryTest {
         ExecutionGraphQlResponse response = graphQl.execute(request).block();
         assertNotNull(response);
         assertTrue(response.getErrors().isEmpty(), response.getErrors().toString());
-        return (List<String>) response.<java.util.Map<String, Object>>getData().get("entityTypeNames");
+        return (List<String>) response.<Map<String, Object>>getData().get("entityTypeNames");
     }
 
     @Test
-    void namesAreAlphabetical() {
+    void theAppsNamesAreServedWithSourceKeyHistory() {
         List<String> names = fetch();
-        assertFalse(names.isEmpty());
-        assertEquals(names.stream().sorted().toList(), names);
-    }
-
-    @Test
-    void namesEqualTheRegistry() {
-        assertEquals(registry.names(), fetch());
-    }
-
-    @Test
-    void namesContainSourceKeyHistory() {
-        assertTrue(fetch().contains("SOURCE_KEY_HISTORY"));
+        assertEquals(registry.names(), names);
+        assertTrue(names.contains("SOURCE_KEY_HISTORY"));
     }
 }

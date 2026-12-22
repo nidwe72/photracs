@@ -1,4 +1,4 @@
-package sciens.cyrodracs.expression;
+package photracs.guards;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -8,6 +8,7 @@ import sciens.cyrodracs.appconfig.AppConfigStore;
 import sciens.cyrodracs.appconfig.ConfigIssue;
 import sciens.cyrodracs.appconfig.Expression;
 import sciens.cyrodracs.appconfig.ExpressionType;
+import sciens.cyrodracs.expression.CompileCheckService;
 import sciens.cyrodracs.expression.CompileCheckService.CompileCheckResult;
 
 import java.util.ArrayList;
@@ -15,7 +16,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.TreeMap;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertEquals;
 
 /**
  * Safety net of the lens model update (lenses.md L18.19, phase P1): a
@@ -27,6 +28,12 @@ import static org.junit.jupiter.api.Assertions.*;
  * through {@link CompileCheckService#check}. A compile check does not
  * catch a wrong entity cast; {@code photracs.model.FormRulesRunTest}
  * runs the rules on stored records for that.
+ *
+ * <p>photracs' guard of a split class (playground phase D6b, model v5 4.5):
+ * the photo app's configuration; the check itself (an unknown getter does
+ * not compile) and the demo's configuration are tested in the demo
+ * ({@code sciens.cyrodracs.expression.StoredExpressionsCompileTest} in
+ * {@code cyrodracs_demo}).
  *
  * <p>The configuration integrity checker reports nothing but the one known
  * warning of the test configuration: the list view
@@ -83,16 +90,6 @@ class StoredExpressionsCompileTest {
                 "test-config expressions: " + counted);
         assertEquals(66, counted.get("app INJECTABLE_CLASS"), counted.toString());
         assertEquals(6, counted.get("app INJECTABLE_SNIPPET"), counted.toString());
-    }
-
-    /** The check this test relies on: an unknown getter in a stored body does not compile. */
-    @Test
-    void aBodyWithAnUnknownGetterFails() {
-        Expression e = store.getAppConfig().getExpressions().get("isCameraProducerSelected");
-        assertTrue(compileCheck.check(e.getType(), e.getBaseClass(), e.getExpression(), null).valid());
-        String broken = e.getExpression().replace("c.getProducer()", "c.getNoSuchProducer()");
-        assertNotEquals(e.getExpression(), broken);
-        assertFalse(compileCheck.check(e.getType(), e.getBaseClass(), broken, null).valid());
     }
 
     @Test

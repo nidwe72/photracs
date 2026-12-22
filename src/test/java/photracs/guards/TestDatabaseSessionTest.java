@@ -1,7 +1,8 @@
-package sciens.cyrodracs.testsupport;
+package photracs.guards;
 
 import org.junit.jupiter.api.Test;
 import photracs.testsupport.Snapshot;
+import sciens.cyrodracs.testsupport.TestDatabaseSession;
 
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -17,7 +18,11 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
  * The test run works on a fresh copy of the photracs snapshot with the test
  * configuration applied: the app side of the framework's generic
  * {@link TestDatabaseSession} (artifact {@code cyrodracs-test-support} since
- * playground phase D3; its own tests live in the framework's module).
+ * playground phase D3; its own tests, the statement splitter among them,
+ * live in the framework's module). photracs' guard of a split class
+ * (playground phase D6b, model v5 4.5); the demo checks its build from the
+ * dump ({@code sciens.cyrodracs.testsupport.TestDatabaseSessionTest} in
+ * {@code cyrodracs_demo}).
  */
 class TestDatabaseSessionTest {
 
@@ -37,18 +42,5 @@ class TestDatabaseSessionTest {
             rs.next();
             assertEquals(1, rs.getInt(1), "test form e2eFields present");
         }
-    }
-
-    @Test
-    void splitsTheScriptIntoStatements() {
-        var statements = TestDatabaseSession.statements("""
-                -- comment
-                DELETE FROM a WHERE id >= 1;
-                INSERT INTO a VALUES
-                (1, 'x');
-                SELECT 'test-config rows', 1, 1;
-                """);
-        assertEquals(3, statements.size());
-        assertEquals("INSERT INTO a VALUES\n(1, 'x')", statements.get(1));
     }
 }

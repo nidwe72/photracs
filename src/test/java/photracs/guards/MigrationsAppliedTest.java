@@ -1,7 +1,8 @@
-package sciens.cyrodracs.migration;
+package photracs.guards;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
+import sciens.cyrodracs.migration.MigrationLedger;
 import sciens.cyrodracs.testsupport.TestDatabaseSession;
 import sciens.cyrodracs.testsupport.Workspace;
 
@@ -19,6 +20,7 @@ import java.util.Map;
 import java.util.Set;
 import java.util.TreeSet;
 import java.util.concurrent.TimeUnit;
+import java.util.regex.Pattern;
 import java.util.stream.Stream;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -26,15 +28,24 @@ import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 /**
- * The test database (a copy of the UI-test snapshot) has every migration
- * script applied, unchanged (framework phase A0b), and the two script folders
- * follow the rules of separation phase S1 (D3, R5-Q1, CQ, L1, L3): V files
- * only in {@code db/migrations}, A files only in {@code db/migrations-app},
- * one number sequence, side marker on every new script, legacy rows under
- * their V names, and the runner {@code tools/apply_migrations.py} reads the
- * same {@code LAST_LEGACY}.
+ * photracs' guard of a split class (playground phase D6b, model v5 4.5,
+ * 5.6): the test database (a copy of the UI-test snapshot) has every
+ * migration script applied, unchanged (framework phase A0b), and the photo
+ * app's A scripts follow the rules of separation phase S1 (D3, R5-Q1, CQ,
+ * L1, L3): V files only in the framework's {@code db/migrations}, A files
+ * only in {@code db/migrations-app}, one number sequence over both folders,
+ * side marker on every new A script, legacy rows under their V names, and
+ * photracs' wrapper {@code tools/apply-migrations.sh} finds the snapshot up
+ * to date. The framework's part (V folder rules, the runner's
+ * {@code LAST_LEGACY}, the wrapper without an app folder, refusal of rows
+ * without a file) is tested in the demo
+ * ({@code sciens.cyrodracs.migration.MigrationsAppliedTest} in
+ * {@code cyrodracs_demo}).
  */
 class MigrationsAppliedTest {
+
+    /** A script file name (the rule of {@code MigrationLedger}). */
+    private static final Pattern FILE = Pattern.compile("([VA])(\\d{4})__([A-Za-z0-9_]+)\\.(sql|py)");
 
     /**
      * The two source folders (separation phases S4c1, E2): framework V scripts
@@ -63,15 +74,6 @@ class MigrationsAppliedTest {
         assertEquals("V0016", scripts.get(16).version());
     }
 
-    @Test
-    void onlyWellFormedNamesCount() {
-        assertTrue(MigrationLedger.FILE.matcher("V0012__add_lens_tables.sql").matches());
-        assertTrue(MigrationLedger.FILE.matcher("A0013__lenses_data.py").matches());
-        assertFalse(MigrationLedger.FILE.matcher("V12__x.sql").matches());
-        assertFalse(MigrationLedger.FILE.matcher("V0012_x.sql").matches());
-        assertFalse(MigrationLedger.FILE.matcher("B0012__x.sql").matches());
-    }
-
     /** V files only in db/migrations, A files only in db/migrations-app, no number twice (source folders). */
     @Test
     void eachFolderHoldsOnlyItsLetterAndNoNumberRepeats() throws IOException {
@@ -82,7 +84,7 @@ class MigrationsAppliedTest {
             for (Path p : files(FOLDERS.get(folder[0]))) {
                 String f = p.getFileName().toString();
                 if (!f.matches("[A-Za-z]\\d{4}__.*")) continue;
-                if (!MigrationLedger.FILE.matcher(f).matches() || !f.startsWith(folder[1])) wrong.add(folder[0] + "/" + f);
+                if (!FILE.matcher(f).matches() || !f.startsWith(folder[1])) wrong.add(folder[0] + "/" + f);
                 if (!numbers.add(f.substring(1, 5))) twice.add(f);
             }
         }
@@ -90,20 +92,20 @@ class MigrationsAppliedTest {
         assertEquals(List.of(), twice, "a number exists only once across both folders");
     }
 
-    /** Every script above LAST_LEGACY states its side within its first 3 lines, matching its folder. */
+    /** Every A script above LAST_LEGACY states its side within its first 3 lines (V scripts: the demo's test). */
     @Test
     void newScriptsStateTheirSide() throws IOException {
         List<String> wrong = new ArrayList<>();
         for (MigrationLedger.Script s : MigrationLedger.scripts().values()) {
-            if (s.number() <= MigrationLedger.LAST_LEGACY) continue;
-            String side = s.version().startsWith("A") ? "app" : "framework";
+            if (s.number() <= MigrationLedger.LAST_LEGACY || !s.version().startsWith("A")) continue;
+            String side = "app";
             Path p = files(FOLDERS.get(s.folder().substring("db/".length()))).stream()
                     .filter(f -> f.getFileName().toString().startsWith(s.file() + ".")).findFirst().orElseThrow();
             List<String> head = Files.readAllLines(p, StandardCharsets.UTF_8).stream().limit(3).toList();
             boolean ok = head.stream().anyMatch(l -> l.matches("\\s*(--|#)\\s*side:\\s*" + side + "\\s*"));
             if (!ok) wrong.add(s.folder() + "/" + p.getFileName() + " (expected 'side: " + side + "')");
         }
-        assertEquals(List.of(), wrong, "side marker within the first 3 lines: '-- side: app' / '# side: framework' …");
+        assertEquals(List.of(), wrong, "side marker within the first 3 lines: '-- side: app' / '# side: app'");
     }
 
     /** The snapshot ledger follows the legacy rule (L1): legacy numbers under V names, new ones under their own. */
@@ -130,10 +132,9 @@ class MigrationsAppliedTest {
         assertEquals(List.of(), wrong);
     }
 
-    /** The runner reads the same LAST_LEGACY (one source) and finds the snapshot up to date too. */
+    /** The runner with photracs' A folder finds the snapshot up to date too. */
     @Test
     void theRunnerAgrees() throws Exception {
-        assertEquals(String.valueOf(MigrationLedger.LAST_LEGACY), python("--print-last-legacy").strip());
         TestDatabaseSession.prepare();
         String url = System.getProperty("app.default-db.url");
         String out = python("--app-folder", FOLDERS.get("migrations-app").toString(),
@@ -143,36 +144,16 @@ class MigrationsAppliedTest {
         assertEquals(MigrationLedger.scripts().size(), lines.stream().filter(l -> l.startsWith("applied")).count(), out);
     }
 
-    /**
-     * The wrapper runs from any working directory and takes the A folder as a
-     * parameter (separation phase S4c0): from a temp folder with the A folder
-     * named explicitly it agrees; with an empty A folder the A ledger rows
-     * match no file and it refuses (exit 4). photracs' own wrapper passes its
-     * folder (S4c1) and agrees too.
-     */
+    /** photracs' wrapper passes its A folder (separation phase S4c1) and agrees, from any working directory. */
     @Test
-    void theRunnerRunsFromAnyFolderWithTheAppFolderAsParameter(@TempDir Path tmp) throws Exception {
+    void theAppsWrapperAgrees(@TempDir Path tmp) throws Exception {
         TestDatabaseSession.prepare();
         String url = System.getProperty("app.default-db.url");
         String db = url.substring(url.indexOf(':', "jdbc:".length()) + 1);
-        Path wrapper = Workspace.resolve("cyrodracs/tools/apply-migrations.sh");
-        Path appFolder = FOLDERS.get("migrations-app");
-
-        Process ok = run(tmp, wrapper.toString(), "--app-folder", appFolder.toString(), db, "--check");
-        String out = output(ok);
-        assertEquals(0, ok.exitValue(), out);
-        assertTrue(out.strip().endsWith("0 pending"), out);
-
         Process app = run(tmp, Workspace.resolve("photracs/tools/apply-migrations.sh").toString(), db, "--check");
         String appOut = output(app);
         assertEquals(0, app.exitValue(), appOut);
         assertTrue(appOut.strip().endsWith("0 pending"), appOut);
-
-        Path empty = Files.createDirectories(tmp.resolve("no-app-scripts"));
-        Process refused = run(tmp, wrapper.toString(), "--app-folder", empty.toString(), db, "--check");
-        String why = output(refused);
-        assertEquals(4, refused.exitValue(), why);
-        assertTrue(why.contains("ledger rows that match no file"), why);
     }
 
     private static String python(String... args) throws Exception {
