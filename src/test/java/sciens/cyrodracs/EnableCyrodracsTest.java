@@ -17,9 +17,9 @@ import static org.junit.jupiter.api.Assertions.*;
  * {@code @EnableAutoConfiguration} and {@code @EnableCyrodracs}, so the
  * framework package is registered twice; that must give the same single
  * beans. The application's context ({@code photracs.PhotracsApplication}) is
- * checked by {@code photracs.PhotracsApplicationTests}, a boot class outside
- * both packages by {@code sciens.enablecheck.EnableCyrodracsAloneTest}
- * (separation phase S4b2).
+ * checked by {@code photracs.PhotracsApplicationTests}; a boot class outside
+ * both packages (separation phase S4b2) by {@code EnableCyrodracsAloneTest},
+ * which lives in the demo since playground phase D6a.
  */
 @SpringBootTest
 public class EnableCyrodracsTest {
@@ -58,8 +58,8 @@ public class EnableCyrodracsTest {
     }
 
     /**
-     * The checks shared with {@code EnableCyrodracsAloneTest} and
-     * {@code PhotracsApplicationTests}: {@link FrameworkSwitchOnCheck} of the
+     * The checks shared with {@code PhotracsApplicationTests}:
+     * {@link FrameworkSwitchOnCheck} of the
      * framework's test support (playground phase D3) with the app's counts.
      */
     public static void assertFrameworkSwitchedOn(ApplicationContext context) {
