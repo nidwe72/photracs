@@ -19,10 +19,11 @@ Guide, "Setup and operation"; notes for Claude: `CLAUDE.md`. Documentation: `cyr
 ## How photracs gets the framework
 
 - `pom.xml` names a **released framework version**:
-  `com.github.nidwe72.cyrodracs:cyrodracs:v0.2.0` (and for the tests
-  `cyrodracs-test-support` of the same release) from
+  `com.github.nidwe72.cyrodracs:cyrodracs:v0.3.0` (and for the tests
+  `cyrodracs-test-support` of the same release; the UI tests in
+  `photracs_tests_ui` use its `cyrodracs-testkit`) from
   [JitPack](https://jitpack.io), which builds the jars from the tag
-  `v0.2.0` of [cyrodracs](https://github.com/nidwe72/cyrodracs). A clone of this repo
+  `v0.3.0` of [cyrodracs](https://github.com/nidwe72/cyrodracs). A clone of this repo
   alone builds: `./mvnw package -DskipTests` (the tests need the workspace:
   they run on the UI-test snapshot database of `photracs_tests_ui`).
 - For local work the **private switch**, the git-ignored

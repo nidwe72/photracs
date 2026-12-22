@@ -14,6 +14,9 @@
 # IDE), with the coordinates of the local install instead (both artifacts): -Dcyrodracs.groupId=sciens -Dcyrodracs.version=<version in
 # ../cyrodracs/pom.xml>. Without the file (a clone of photracs alone) the
 # build uses the release. Same idea as the web app's pubspec_overrides.yaml.
+# The UI tests ../photracs_tests_ui have their own switch of the same content
+# (their testkit cyrodracs-testkit, a framework module since 0.3.0, phase
+# D8b): this script writes it too when that repo is there; run.sh calls it.
 #
 #   tools/ensure-framework.sh          install if stale, else nothing
 #   tools/ensure-framework.sh --force  install anyway
@@ -51,6 +54,7 @@ CACHE="$APP/.cache"
 KEY_FILE="$CACHE/framework.key"
 LOG="$CACHE/framework-install.log"
 SWITCH="$APP/.mvn/maven.config"
+UI_SWITCH="$WS/photracs_tests_ui/.mvn/maven.config"   # the UI tests' own switch
 # the framework's own version (project.version of cyrodracs/pom.xml)
 VERSION="$(python3 - "$REPO/pom.xml" <<'PY'
 import sys, xml.etree.ElementTree as ET
@@ -64,14 +68,18 @@ JAR_DIR="${HOME}/.m2/repository/sciens/cyrodracs/$VERSION"
 
 # the private switch: local install instead of the release (kept up to date
 # even when no install is needed)
-write_switch() {
+write_switch() {  # file what
   local want; want="$(printf '%s\n' "-Dcyrodracs.groupId=sciens" "-Dcyrodracs.version=$VERSION")"
-  if [ "$(cat "$SWITCH" 2>/dev/null)" != "$want" ]; then
-    mkdir -p "$(dirname "$SWITCH")" && printf '%s\n' "$want" > "$SWITCH" \
-      && echo "framework: private switch .mvn/maven.config -> sciens:cyrodracs:$VERSION (local install)"
+  if [ "$(cat "$1" 2>/dev/null)" != "$want" ]; then
+    mkdir -p "$(dirname "$1")" && printf '%s\n' "$want" > "$1" \
+      && echo "framework: private switch $2 -> sciens:$VERSION (local install)"
   fi
 }
-write_switch || { echo "ensure-framework: cannot write $SWITCH" >&2; exit 1; }
+write_switch "$SWITCH" "photracs/.mvn/maven.config" || { echo "ensure-framework: cannot write $SWITCH" >&2; exit 1; }
+if [ -d "$WS/photracs_tests_ui/.git" ]; then
+  write_switch "$UI_SWITCH" "photracs_tests_ui/.mvn/maven.config" \
+    || { echo "ensure-framework: cannot write $UI_SWITCH" >&2; exit 1; }
+fi
 
 framework_key() {
   { git -C "$REPO" rev-parse HEAD
@@ -83,10 +91,11 @@ framework_key() {
 mkdir -p "$CACHE"
 key="$(framework_key)" || { echo "ensure-framework: cannot read git state of $REPO" >&2; exit 1; }
 if [ "${1:-}" != --force ] && [ "$(cat "$KEY_FILE" 2>/dev/null)" = "$key" ] \
-   && ls "$JAR_DIR/cyrodracs-$VERSION.jar" > /dev/null 2>&1; then
+   && ls "$JAR_DIR/cyrodracs-$VERSION.jar" \
+         "$HOME/.m2/repository/sciens/cyrodracs-testkit/$VERSION/cyrodracs-testkit-$VERSION.jar" > /dev/null 2>&1; then
   exit 0
 fi
-echo "framework: installing the cyrodracs jar $VERSION (framework code changed) ..."
+echo "framework: installing the cyrodracs jars $VERSION (framework code changed) ..."
 if (cd "$REPO" && ./mvnw -q install -DskipTests) > "$LOG" 2>&1; then
   echo "$key" > "$KEY_FILE"
   echo "framework: installed (key $key)"

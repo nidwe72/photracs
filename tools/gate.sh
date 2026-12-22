@@ -47,7 +47,9 @@
 #      com.github.nidwe72.cyrodracs from v0.2.0, the same version as the
 #      library tag; the tag with its versions; framework ahead of the tag in
 #      every module's src/main and pom.xml; photracs built without the
-#      switch, offline). Ahead of a tag: a note, red with an explicit
+#      switch, offline); the UI tests (photracs_tests_ui, from 0.3.0 on the
+#      framework's testkit): switch not tracked, the same release as
+#      photracs, compiled without the switch, offline. Ahead of a tag: a note, red with an explicit
 #      --strict. full: both builds always, fast: when their key changed
 #  3p. pushed state (network): once photracs_frontend is pushed, its tag is
 #      on the library's remote; once photracs is pushed naming a release,
@@ -358,13 +360,14 @@ fi
 # release coordinates of the tag's shape, single jar or reactor; the same
 # version on both sides (VN); the tag with its versions; framework ahead of
 # the tag in every module's src/main and pom.xml; the build without the
-# switch, offline). Its PASS/FAIL/SKIP lines become this gate's. "Ahead of
+# switch, offline) and U1-U3 for photracs_tests_ui (its switch, the same
+# release, compiled on the released testkit). Its PASS/FAIL/SKIP lines become this gate's. "Ahead of
 # the tag" is red only with an explicit --strict. full: both builds always;
 # fast: a build only when its key (in photracs/.cache) changed.
 release_args=(--logs "$RUN/release" --keys "$CACHE")
 [ "$MODE" = fast ] && release_args+=(--fast)
 [ $STRICT_GIVEN = 1 ] && release_args+=(--strict)
-FLUTTER="$FLUTTER" "$BACKEND/tools/app-release-check.sh" "$APP" "$APPFRONT" "${release_args[@]}" \
+FLUTTER="$FLUTTER" "$BACKEND/tools/app-release-check.sh" "$APP" "$APPFRONT" "$UITESTS" "${release_args[@]}" \
   > "$RUN/app-release-check.log" 2>&1; rc=$?
 while IFS= read -r l; do
   case "$l" in

@@ -33,11 +33,11 @@
              github.com/nidwe72/cyrodracs; from 0.2.0 a Maven reactor, so its
              artifacts cyrodracs and cyrodracs-test-support come under the
              group com.github.nidwe72.cyrodracs). Same version as the library
-             tag in photracs_frontend/pubspec.yaml (decision VN, checked by
-             the gate). Overridden locally by .mvn/maven.config (the private
+             tag in photracs_frontend/pubspec.yaml and the testkit in
+             photracs_tests_ui/pom.xml (decision VN, checked by the gate). Overridden locally by .mvn/maven.config (the private
              switch: group sciens, the version of ../cyrodracs/pom.xml). -->
         <cyrodracs.groupId>com.github.nidwe72.cyrodracs</cyrodracs.groupId>
-        <cyrodracs.version>v0.2.0</cyrodracs.version>
+        <cyrodracs.version>v0.3.0</cyrodracs.version>
     </properties>
     <repositories>
         <!-- released framework versions (decision VH = A) -->
