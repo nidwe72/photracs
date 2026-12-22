@@ -21,8 +21,10 @@ import static org.junit.jupiter.api.Assertions.*;
  *
  * <p>Verifies the algorithm against the canonical
  * {@code lensMountMappings} GRID's row entity
- * ({@code CameraLensMount2CameraProducer}) — same domain as the
- * CF3.4.4 picker tests in {@code PickerCandidatesEndToEndTest}.</p>
+ * ({@code CameraLensMount2CameraProducer}). The CF3.4.4 picker tests,
+ * {@code PickerCandidatesEndToEndTest}, live in the demo app since
+ * playground phase D7d (on its tables contactForm.staff and
+ * contactForm.registrations).</p>
  */
 @SpringBootTest
 class PendingDotPathResolverServiceTest {
