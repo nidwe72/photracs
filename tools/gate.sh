@@ -27,18 +27,24 @@
 #      stale) and the Spring tests in photracs (./mvnw test; decision FT)
 #   3. flutter test in cyrodracs_frontend (library) and photracs_frontend
 #      (app, after tools/prepare-build.sh), when the library, the app, the
-#      override or the release tag changed since the last green gate; with
-#      them the release check (3c.3-4). Frontend version rule (ED, 3c):
-#      override not tracked, app lock committed (DP = A); the app's ref is a
-#      library tag vX.Y.Z with version X.Y.Z; the committed lock names the
-#      tag and its commit and has the tag lock's versions; after the app's
-#      tests its lock is the committed one again (prepare-build.sh
-#      --restore); release check: the app's working tree on the tag
-#      (file://, its committed lock enforced, own pub cache, offline): pub
-#      get, analyze, test; its package versions equal the tag's lock; library
-#      lib/, pubspec.yaml, pubspec.lock ahead of the tag: a note, a failure
-#      with an explicit --strict (phase ends, before a push); once the app
-#      is pushed, its tag must exist on the library's remote
+#      override or the release tag changed since the last green gate; after
+#      the app's tests its lock is the committed one again (prepare-build.sh
+#      --restore)
+#  3r. the release check of photracs: cyrodracs/tools/app-release-check.sh
+#      (shared with the framework gate, playground D2c): frontend version
+#      rule (ED, DP = A: override not tracked, lock committed and resolved
+#      against the library tag vX.Y.Z, the app built offline on the tag,
+#      library ahead of the tag) and backend version rule (VM, VN: switch not
+#      tracked, pom.xml names the release coordinates of the tag's shape,
+#      single jar com.github.nidwe72 up to v0.1.0 or reactor
+#      com.github.nidwe72.cyrodracs from v0.2.0, the same version as the
+#      library tag; the tag with its versions; framework ahead of the tag in
+#      every module's src/main and pom.xml; photracs built without the
+#      switch, offline). Ahead of a tag: a note, red with an explicit
+#      --strict. full: both builds always, fast: when their key changed
+#  3p. pushed state (network): once photracs_frontend is pushed, its tag is
+#      on the library's remote; once photracs is pushed naming a release,
+#      that tag is on the framework's remote and JitPack serves it (a note)
 #   4. importer tests (photracs/tools/importer/tests)
 #   5. photracs/tools/apply-migrations.sh --check on the dev DB and the
 #      snapshot: "0 pending"
@@ -46,15 +52,6 @@
 #   7. photracs/tools/config-diff.sh: no configuration drift
 #   8. snapshot unchanged in git (photracs_tests_ui/snapshot/)
 #   9. schema from step 2 equals docs/reference/_generated/schema.graphqls
-#   3d. backend version rule (VM, VN): photracs/pom.xml names a framework
-#      release com.github.nidwe72:cyrodracs:vX.Y.Z (JitPack), the same version
-#      as the library tag; the switch .mvn/maven.config is not tracked; the
-#      framework tag exists (before its creation: HEAD has the version, a
-#      note); framework ahead of the tag: a note, red with --strict; release
-#      check (full always, fast when changed): the framework at the tag
-#      installed under the release coordinates into a scratch Maven repo,
-#      the app's working tree without the switch packaged offline there;
-#      once the app is pushed, its tag exists on the framework's remote
 #  10. docs: cyrodracs_docs build.sh build and check (--strict with --strict),
 #      photracs_docs build.sh build and check (on the sibling's tools; its
 #      guide pages by the drift check per site, F4)
@@ -260,49 +257,21 @@ else
   judge_counts backend "$p" "$f" "$s"
 fi
 
-# --- 3. flutter tests (library and app) and the frontend version rule -------
+# --- 3. flutter tests (library and app) ---------------------------------------
 # One key over both frontends, the override's content and the commit of the
 # release tag (plan-ef M6): when any of them changed since the last green
-# gate (full: always), fast runs the flutter tests of both and the release
-# check (3c).
+# gate (full: always), fast runs the flutter tests of both. The release
+# check is step 3r (its own keys).
 # pubspec helper: "ref <pubspec>", "url <pubspec>" (of the cyrodracs_frontend
-# git dependency), "version <pubspec>", "rewrite <pubspec> <url>" (git URL),
-# "lockcmp <tag lock> <app lock>" (shared package versions),
-# "lockdep <lock>" (source url ref resolved-ref of cyrodracs_frontend),
-# "lockurl <lock> <url>" (rewrite the git URL of cyrodracs_frontend)
+# git dependency)
 pub_py() {
   python3 - "$@" <<'PY'
 import sys, yaml
 cmd, path = sys.argv[1], sys.argv[2]
-data = yaml.safe_load(open(path)) if cmd not in ("lockcmp", "lockurl") else None
-def dep():
-    d = (data.get("dependencies") or {}).get("cyrodracs_frontend")
-    if not isinstance(d, dict) or not isinstance(d.get("git"), dict):
-        sys.exit("no git dependency cyrodracs_frontend")
-    return d["git"]
-if cmd == "ref": print(dep().get("ref", ""))
-elif cmd == "url": print(dep().get("url", ""))
-elif cmd == "version": print(data.get("version", ""))
-elif cmd == "rewrite":
-    old = dep()["url"]; text = open(path).read()
-    if text.count(f"url: {old}") != 1: sys.exit(f"url line '{old}' not found once")
-    open(path, "w").write(text.replace(f"url: {old}", f"url: {sys.argv[3]}"))
-elif cmd == "lockcmp":
-    tag = yaml.safe_load(open(path))["packages"]; app = yaml.safe_load(open(sys.argv[3]))["packages"]
-    shared = sorted(set(tag) & set(app))
-    diff = [f"{k} {tag[k]['version']}->{app[k]['version']}" for k in shared
-            if tag[k]["version"] != app[k]["version"]]
-    print(f"{len(shared)} shared, {len(diff)} differ" + (": " + ", ".join(diff[:5]) if diff else ""))
-    sys.exit(1 if diff or not shared else 0)
-elif cmd == "lockdep":
-    p = (data.get("packages") or {}).get("cyrodracs_frontend") or {}
-    d = p.get("description") if isinstance(p.get("description"), dict) else {}
-    print(p.get("source", "none"), d.get("url", "-"), d.get("ref", "-"), d.get("resolved-ref", "-"))
-elif cmd == "lockurl":
-    p = yaml.safe_load(open(path))["packages"]["cyrodracs_frontend"]
-    old = p["description"]["url"]; text = open(path).read()
-    if text.count(f'url: "{old}"') != 1: sys.exit(f"url line '{old}' not found once in the lock")
-    open(path, "w").write(text.replace(f'url: "{old}"', f'url: "{sys.argv[3]}"'))
+d = (yaml.safe_load(open(path)).get("dependencies") or {}).get("cyrodracs_frontend")
+if not isinstance(d, dict) or not isinstance(d.get("git"), dict):
+    sys.exit("no git dependency cyrodracs_frontend")
+print(d["git"].get(cmd, ""))
 PY
 }
 flutter_suite() {  # suite folder log -> judge the counts of "flutter test" in folder
@@ -321,7 +290,6 @@ flutter_suite() {  # suite folder log -> judge the counts of "flutter test" in f
 }
 OVERRIDE="$APPFRONT/pubspec_overrides.yaml"
 REF="$(pub_py ref "$APPFRONT/pubspec.yaml" 2>&1)" || REF=""
-LIBURL="$(pub_py url "$APPFRONT/pubspec.yaml" 2>/dev/null)" || LIBURL=""
 TAGSHA="$(git -C "$FRONTEND" rev-parse -q --verify "refs/tags/$REF^{commit}" 2>/dev/null)"
 fkey="$( { code_key "$FRONTEND"; code_key "$APPFRONT"; cat "$OVERRIDE" 2>/dev/null; echo "$REF $TAGSHA"; } \
          | sha256sum | cut -c1-16)"
@@ -346,113 +314,38 @@ if [ "$MODE" = full ] || [ "$(cat "$FRONT_KEY" 2>/dev/null)" != "$fkey" ]; then
       || bad "webapp: prepare-build.sh --restore failed (see webapp-tests.log)"
   fi
 else
-  note "flutter tests and release check: library, app, override and tag unchanged since the last green gate (key $fkey; full always runs them)"
+  note "flutter tests: library, app, override and tag unchanged since the last green gate (key $fkey; full always runs them)"
 fi
 
-# --- 3c. frontend version rule (ED; plan-ef section 5, checks 1-6) ----------
-# 1. the override is never tracked, the app lock is (decision DP = A), and
-#    the working tree holds no override build's lock (prepare-build.sh
-#    --restore after every build; a lock with a path source is never committed)
-tracked="$(git -C "$APPFRONT" ls-files -- pubspec_overrides.yaml)"
-[ -z "$tracked" ] && ok "frontend: pubspec_overrides.yaml not tracked in photracs_frontend" \
-                  || bad "frontend: pubspec_overrides.yaml tracked in photracs_frontend (must stay ignored)"
-APPLOCK="$RUN/app-committed.lock"
-if [ -z "$(git -C "$APPFRONT" ls-files -- pubspec.lock)" ]; then
-  bad "frontend: pubspec.lock not tracked in photracs_frontend (decision DP = A: the app's lock is committed)"
-  : > "$APPLOCK"
-else
-  git -C "$APPFRONT" show :pubspec.lock > "$APPLOCK"
-  wdep="$(pub_py lockdep "$APPFRONT/pubspec.lock" 2>/dev/null)"
-  if [ "${wdep%% *}" = path ]; then
-    bad "frontend: photracs_frontend/pubspec.lock is an override build's lock (path source); run photracs_frontend/tools/prepare-build.sh --restore"
-  elif ! git -C "$APPFRONT" diff --quiet -- pubspec.lock; then
-    note "frontend: photracs_frontend/pubspec.lock has uncommitted changes (checked: the working tree's lock)"
-    cp "$APPFRONT/pubspec.lock" "$APPLOCK"
-  fi
+# --- 3r. the release check of photracs (the framework's shared check) -------
+# cyrodracs/tools/app-release-check.sh (playground D2c; model v5 4.6, review5
+# S1/S2): frontend F1-F5 (override not tracked, lock committed and resolved
+# against the library tag, the app's build on the tag offline, library ahead
+# of the tag) and backend B1-B5 (switch not tracked, pom.xml names the
+# release coordinates of the tag's shape, single jar or reactor; the same
+# version on both sides (VN); the tag with its versions; framework ahead of
+# the tag in every module's src/main and pom.xml; the build without the
+# switch, offline). Its PASS/FAIL/SKIP lines become this gate's. "Ahead of
+# the tag" is red only with an explicit --strict. full: both builds always;
+# fast: a build only when its key (in photracs/.cache) changed.
+release_args=(--logs "$RUN/release" --keys "$CACHE")
+[ "$MODE" = fast ] && release_args+=(--fast)
+[ $STRICT_GIVEN = 1 ] && release_args+=(--strict)
+FLUTTER="$FLUTTER" "$BACKEND/tools/app-release-check.sh" "$APP" "$APPFRONT" "${release_args[@]}" \
+  > "$RUN/app-release-check.log" 2>&1; rc=$?
+while IFS= read -r l; do
+  case "$l" in
+    "PASS  "*) ok "${l#PASS  }" ;;
+    "FAIL  "*) bad "${l#FAIL  }" ;;
+    "SKIP  "*) note "${l#SKIP  }" ;;
+  esac
+done < "$RUN/app-release-check.log"
+if [ $rc != 0 ] && ! grep -q '^FAIL  ' "$RUN/app-release-check.log"; then
+  bad "release check: cyrodracs/tools/app-release-check.sh failed (rc $rc, see app-release-check.log)"
 fi
-# 2. the ref is a tag vX.Y.Z of the local library with version X.Y.Z
-REF_OK=0
-if ! [[ "$REF" =~ ^v([0-9]+\.[0-9]+\.[0-9]+)$ ]]; then
-  bad "frontend: ref '$REF' in photracs_frontend/pubspec.yaml is not a tag vX.Y.Z"
-elif [ -z "$TAGSHA" ]; then
-  bad "frontend: tag $REF not found in cyrodracs_frontend"
-else
-  libver="$(git -C "$FRONTEND" show "$REF:pubspec.yaml" > "$RUN/tag-pubspec.yaml" 2>/dev/null \
-            && pub_py version "$RUN/tag-pubspec.yaml")"
-  if [ "$libver" = "${BASH_REMATCH[1]}" ]; then
-    REF_OK=1; ok "frontend: ref $REF is a library tag (${TAGSHA:0:7}), version $libver"
-  else
-    bad "frontend: library version at $REF is '$libver', expected ${REF#v}"
-  fi
-fi
-# 2b. the committed app lock (or its uncommitted successor) was resolved
-#    against the tag: cyrodracs_frontend from git, the pubspec's URL, ref and
-#    the tag's commit; shared package versions equal the tag's lock
-if [ $REF_OK = 1 ] && [ -s "$APPLOCK" ]; then
-  git -C "$FRONTEND" show "$REF:pubspec.lock" > "$RUN/tag.lock"
-  read -r lsrc lurl lref lres <<< "$(pub_py lockdep "$APPLOCK" 2>/dev/null)"
-  if [ "$lsrc" = git ] && [ "$lurl" = "$LIBURL" ] && [ "$lref" = "$REF" ] && [ "$lres" = "$TAGSHA" ]; then
-    ok "frontend: app lock names cyrodracs_frontend $REF (${TAGSHA:0:7}) from $LIBURL"
-  else
-    bad "frontend: app lock names cyrodracs_frontend '$lsrc $lurl $lref ${lres:0:7}', expected git $LIBURL $REF ${TAGSHA:0:7} (regenerate it: dev/howtos.md)"
-  fi
-  if lcmp=$(pub_py lockcmp "$RUN/tag.lock" "$APPLOCK" 2>&1); then
-    ok "frontend: app lock's package versions equal the lock of $REF ($lcmp)"
-  else
-    bad "frontend: app lock's package versions differ from the lock of $REF ($lcmp)"
-  fi
-fi
-# 3. release check: the app from its working tree (no override, uncommitted
-#    edits count) on the tag through file://, with its committed lock (git
-#    URL rewritten to file://, --enforce-lockfile: the lock is complete and
-#    used as it is); own pub cache (git clones of the library stay out of
-#    ~/.pub-cache; the hosted packages are read from it, so it runs offline)
-# 4. shared package versions equal the tag's lock
-if [ $FLUTTER_RAN = 1 ] && [ -n "$FLUTTER" ]; then
-  if [ $REF_OK = 1 ]; then
-    REL="$RUN/release"; RLOG="$RUN/release-check.log"
-    mkdir -p "$REL/app" "$REL/pub-cache"
-    real_cache="${PUB_CACHE:-$HOME/.pub-cache}"
-    ln -s "$real_cache/hosted" "$REL/pub-cache/hosted"
-    [ -d "$real_cache/hosted-hashes" ] && cp -r "$real_cache/hosted-hashes" "$REL/pub-cache/"
-    appsha="$(git -C "$APPFRONT" rev-parse --short HEAD)"
-    [ -n "$(git -C "$APPFRONT" status --porcelain)" ] && appsha="$appsha+changes"
-    echo "release check: photracs_frontend $appsha against cyrodracs_frontend $REF (${TAGSHA:0:7}), file://$FRONTEND" > "$RLOG"
-    (cd "$APPFRONT" && git ls-files -co --exclude-standard -z \
-      | xargs -0 -r sh -c 'for f; do [ -e "$f" ] && cp --parents -- "$f" "$0"; done' "$REL/app")
-    git -C "$FRONTEND" show "$REF:pubspec.lock" > "$REL/tag.lock"
-    cp "$APPLOCK" "$REL/app/pubspec.lock"
-    if pub_py rewrite "$REL/app/pubspec.yaml" "file://$FRONTEND" >> "$RLOG" 2>&1 \
-       && pub_py lockurl "$REL/app/pubspec.lock" "file://$FRONTEND" >> "$RLOG" 2>&1 \
-       && (cd "$REL/app" && export PUB_CACHE="$REL/pub-cache" \
-           && "$FLUTTER" pub get --offline --enforce-lockfile && "$FLUTTER" analyze \
-           && "$FLUTTER" test --reporter expanded) >> "$RLOG" 2>&1; then
-      ok "frontend release check: photracs_frontend $appsha on cyrodracs_frontend $REF (offline, committed lock enforced): pub get, analyze, test green"
-    else
-      bad "frontend release check: photracs_frontend $appsha does not build on cyrodracs_frontend $REF (see release-check.log)"
-    fi
-    if [ -f "$REL/app/pubspec.lock" ] && lcmp=$(pub_py lockcmp "$REL/tag.lock" "$REL/app/pubspec.lock" 2>&1); then
-      ok "frontend: package versions equal the lock of $REF ($lcmp)"
-    else
-      bad "frontend: package versions differ from the lock of $REF (${lcmp:-no lock})"
-    fi
-  else
-    bad "frontend release check: no valid tag ref (check above)"
-  fi
-fi
-# 5. library ahead of the tag (lib/, pubspec.yaml, pubspec.lock; working tree):
-#    a note during the work, a failure with an explicit --strict (phase ends,
-#    before a push: the released version must hold everything the app uses)
-if [ $REF_OK = 1 ]; then
-  if git -C "$FRONTEND" diff --quiet "$REF" -- lib pubspec.yaml pubspec.lock; then
-    ok "frontend: library lib/, pubspec.yaml, pubspec.lock equal the tag $REF"
-  else
-    msg="frontend: library differs from the tag $REF in lib/, pubspec.yaml or pubspec.lock (unreleased library changes)"
-    if [ $STRICT_GIVEN = 1 ]; then bad "$msg; release a new version (dev/howtos.md)"
-    else note "$msg; red with --strict"; fi
-  fi
-fi
-# 6. once photracs_frontend is pushed: the ref of origin/main exists as a tag
+
+# --- 3p. pushed state (needs the network; not in the shared check) ---------
+# 3p.1 once photracs_frontend is pushed: the ref of origin/main exists as a tag
 #    on the library's remote (needs the network). A clone of a local folder
 #    (origin = a path, as in a fresh-clone trial) is not a push.
 origin="$(git -C "$APPFRONT" remote get-url origin 2>/dev/null)"
@@ -470,139 +363,31 @@ else
   note "frontend: photracs_frontend not pushed yet (no remote origin/main${origin:+, origin $origin}); tag on GitHub not checked"
 fi
 
-# --- 3d. backend version rule and release check (VM, VN, VH; phase VR1) ----
-# 1. photracs/pom.xml names a release: cyrodracs.groupId com.github.nidwe72
-#    (JitPack) and cyrodracs.version vX.Y.Z; the same version as the library
-#    tag in photracs_frontend/pubspec.yaml (VN: one framework version); the
-#    private switch .mvn/maven.config is not tracked
-# 2. the framework tag vX.Y.Z exists in cyrodracs with pom version X.Y.Z;
-#    before it is created (the phase that makes the release) the framework's
-#    working tree must carry X.Y.Z and the check runs on it (a note)
-# 3. framework ahead of the tag (src/main, pom.xml, jitpack.yml; working
-#    tree): a note, a failure with an explicit --strict (as 3c.5)
-# 4. release check (full always; fast when framework, app, version or tag
-#    changed since the last green gate): offline, in a scratch Maven repo
-#    (-Dmaven.repo.local, ~/.m2 only read as -Dmaven.repo.local.tail): the
-#    framework from the tag commit (git archive) installed under the release
-#    coordinates as JitPack serves them (groupId com.github.nidwe72, version
-#    = the tag), then the app's working tree WITHOUT the switch: package
-#    (main and test code compile, boot jar holds cyrodracs-vX.Y.Z.jar)
-# 5. once the app is pushed naming a release: that tag exists on the
-#    framework's remote, and JitPack serves it (network; JitPack only a note)
-pom_py() {  # "cyro <pom>" -> "groupId version" of the cyrodracs properties; "ver <pom>" -> project version
-  python3 - "$@" <<'PY'
+# 3p.2 the pushed photracs names a release whose tag is on the framework's
+#    remote, and JitPack serves it (JitPack only a note). The group says the
+#    shape: com.github.nidwe72 (single jar, up to v0.1.0) or
+#    com.github.nidwe72.cyrodracs (reactor, from v0.2.0)
+pom_cyro() {  # pom -> "groupId version" of the cyrodracs properties
+  python3 - "$1" <<'PY2'
 import sys, xml.etree.ElementTree as ET
 ns = {"m": "http://maven.apache.org/POM/4.0.0"}
-r = ET.parse(sys.argv[2]).getroot()
-if sys.argv[1] == "cyro":
-    pr = r.find("m:properties", ns)
-    g = pr.find("m:cyrodracs.groupId", ns) if pr is not None else None
-    v = pr.find("m:cyrodracs.version", ns) if pr is not None else None
-    print(g.text.strip() if g is not None else "-", v.text.strip() if v is not None else "-")
-else:
-    v = r.find("m:version", ns); print(v.text.strip() if v is not None else "")
-PY
+pr = ET.parse(sys.argv[1]).getroot().find("m:properties", ns)
+g = pr.find("m:cyrodracs.groupId", ns) if pr is not None else None
+v = pr.find("m:cyrodracs.version", ns) if pr is not None else None
+print(g.text.strip() if g is not None else "-", v.text.strip() if v is not None else "-")
+PY2
 }
-FWREL_GROUP="com.github.nidwe72"
-read -r fwgroup FWREF <<< "$(pom_py cyro "$APP/pom.xml" 2>/dev/null)"
-[ -z "$(git -C "$APP" ls-files -- .mvn/maven.config)" ] \
-  && ok "backend: the private switch .mvn/maven.config is not tracked in photracs" \
-  || bad "backend: .mvn/maven.config is tracked in photracs (the private switch must stay ignored)"
-FW_OK=0; FWSRC=""; FWVER=""
-if [ "$fwgroup" != "$FWREL_GROUP" ] || ! [[ "$FWREF" =~ ^v([0-9]+\.[0-9]+\.[0-9]+)$ ]]; then
-  bad "backend: photracs/pom.xml names cyrodracs '$fwgroup:$FWREF', expected a release $FWREL_GROUP:vX.Y.Z"
-else
-  FWVER="${BASH_REMATCH[1]}"
-  [ "$FWREF" = "$REF" ] \
-    && ok "backend: photracs names framework $FWREF on both sides (pom.xml and photracs_frontend/pubspec.yaml)" \
-    || bad "backend: photracs names framework $FWREF in pom.xml but library $REF in photracs_frontend/pubspec.yaml (decision VN: one framework version)"
-  FWSHA="$(git -C "$BACKEND" rev-parse -q --verify "refs/tags/$FWREF^{commit}" 2>/dev/null)"
-  if [ -n "$FWSHA" ]; then
-    tagver="$(git -C "$BACKEND" show "$FWREF:pom.xml" > "$RUN/fw-tag-pom.xml" 2>/dev/null && pom_py ver "$RUN/fw-tag-pom.xml")"
-    if [ "$tagver" = "$FWVER" ]; then
-      FW_OK=1; FWSRC="$FWSHA"; ok "backend: $FWREF is a framework tag (${FWSHA:0:7}), pom version $tagver"
-    else
-      bad "backend: framework pom version at $FWREF is '$tagver', expected $FWVER"
-    fi
-    if git -C "$BACKEND" diff --quiet "$FWREF" -- src/main pom.xml jitpack.yml; then
-      ok "backend: framework src/main, pom.xml, jitpack.yml equal the tag $FWREF"
-    else
-      msg="backend: framework differs from the tag $FWREF in src/main, pom.xml or jitpack.yml (unreleased framework changes)"
-      if [ $STRICT_GIVEN = 1 ]; then bad "$msg; release a new version (dev/howtos.md)"
-      else note "$msg; red with --strict"; fi
-    fi
-  else
-    headver="$(pom_py ver "$BACKEND/pom.xml" 2>/dev/null)"
-    if [ "$headver" = "$FWVER" ]; then
-      FW_OK=1; FWSRC="worktree"
-      note "backend: framework tag $FWREF not created yet; the release check uses the cyrodracs working tree (pom version $headver), the state to tag"
-    else
-      bad "backend: framework tag $FWREF not found in cyrodracs (and its pom version is '$headver')"
-    fi
-  fi
-fi
-bkey="$( { code_key "$BACKEND"; code_key "$APP"; echo "$fwgroup $FWREF $FWSRC"; } | sha256sum | cut -c1-16)"
-BREL_RAN=0
-if [ $FW_OK = 1 ] && { [ "$MODE" = full ] || [ "$(cat "$CACHE/gate.release.key" 2>/dev/null)" != "$bkey" ]; }; then
-  BREL_RAN=1
-  BREL="$RUN/backend-release"; BLOG="$RUN/backend-release.log"
-  FWSHOW="${FWSRC:0:7}"; [ "$FWSRC" = worktree ] && FWSHOW="working tree"
-  mkdir -p "$BREL/m2" "$BREL/framework" "$BREL/app"
-  release_pom() {  # pom group version ref: the project's groupId/version as JitPack serves them
-    python3 - "$@" <<'PY'
-import re, sys
-p, group, ver, ref = sys.argv[1:]
-t = open(p).read()
-# JitPack serves the jar under com.github.<user>:<repo>:<tag>; the project's
-# own groupId and version are the first ones after </parent>
-head, sep, rest = t.partition("</parent>")
-rest, n1 = re.subn(r"<groupId>sciens</groupId>", f"<groupId>{group}</groupId>", rest, count=1)
-rest, n2 = re.subn(rf"<version>{re.escape(ver)}</version>", f"<version>{ref}</version>", rest, count=1)
-if not sep or n1 != 1 or n2 != 1: sys.exit(f"release pom: groupId/version not found once ({n1}, {n2})")
-open(p, "w").write(head + sep + rest)
-print(f"release pom: {group}:cyrodracs:{ref}")
-PY
-  }
-  fw_export() {  # tag commit or "worktree" -> folder
-    if [ "$1" = worktree ]; then
-      (cd "$BACKEND" && git ls-files -co --exclude-standard -z \
-        | xargs -0 -r sh -c 'for f; do [ -e "$f" ] && cp --parents -- "$f" "$0"; done' "$2")
-    else
-      git -C "$BACKEND" archive "$1" | tar -x -C "$2"
-    fi
-  }
-  mvn_rel() { ./mvnw -o -B -q "-Dmaven.repo.local=$BREL/m2" "-Dmaven.repo.local.tail=$HOME/.m2/repository" "$@"; }
-  appsha="$(git -C "$APP" rev-parse --short HEAD)"
-  [ -n "$(git -C "$APP" status --porcelain)" ] && appsha="$appsha+changes"
-  echo "backend release check: photracs $appsha against cyrodracs $FWREF ($FWSHOW) as $FWREL_GROUP:cyrodracs:$FWREF, scratch repo $BREL/m2" > "$BLOG"
-  (cd "$APP" && git ls-files -co --exclude-standard -z \
-    | xargs -0 -r sh -c 'for f; do [ -e "$f" ] && cp --parents -- "$f" "$0"; done' "$BREL/app")
-  if fw_export "$FWSRC" "$BREL/framework" \
-     && release_pom "$BREL/framework/pom.xml" "$FWREL_GROUP" "$FWVER" "$FWREF" >> "$BLOG" 2>&1 \
-     && (cd "$BREL/framework" && mvn_rel install -DskipTests) >> "$BLOG" 2>&1 \
-     && [ ! -e "$BREL/app/.mvn/maven.config" ] \
-     && (cd "$BREL/app" && mvn_rel package -DskipTests) >> "$BLOG" 2>&1 \
-     && unzip -l "$(ls "$BREL"/app/target/photracs-*.jar | grep -v plain | head -1)" \
-        "BOOT-INF/lib/cyrodracs-$FWREF.jar" >> "$BLOG" 2>&1; then
-    ok "backend release check: photracs $appsha builds without the switch on $FWREL_GROUP:cyrodracs:$FWREF ($FWSHOW; offline, scratch Maven repo; main and test code, boot jar)"
-  else
-    bad "backend release check: photracs $appsha does not build on $FWREL_GROUP:cyrodracs:$FWREF without the switch (see backend-release.log)"
-  fi
-elif [ $FW_OK = 1 ]; then
-  note "backend release check: framework, app, version and tag unchanged since the last green gate (key $bkey; full always runs it)"
-fi
-# 5. the pushed app names a release whose tag is on the framework's remote
 if git -C "$APP" rev-parse -q --verify refs/remotes/origin/main > /dev/null \
    && git -C "$APP" show origin/main:pom.xml > "$RUN/origin-pom.xml" 2>/dev/null; then
-  read -r og oref <<< "$(pom_py cyro "$RUN/origin-pom.xml" 2>/dev/null)"
-  if [ "$og" != "$FWREL_GROUP" ]; then
+  read -r og oref <<< "$(pom_cyro "$RUN/origin-pom.xml" 2>/dev/null)"
+  if [ "$og" != com.github.nidwe72 ] && [ "$og" != com.github.nidwe72.cyrodracs ]; then
     note "backend: the pushed photracs (origin/main) names no framework release yet ($og:$oref); tag on GitHub not checked"
   elif out="$(git -C "$BACKEND" ls-remote --tags origin "refs/tags/$oref" 2>&1)" && [ -n "$out" ]; then
     ok "backend: tag $oref of the pushed photracs exists on the framework's remote"
     code="$(curl -s -o /dev/null -w '%{http_code}' -m 60 \
-            "https://jitpack.io/com/github/nidwe72/cyrodracs/$oref/cyrodracs-$oref.pom" 2>/dev/null)"
-    [ "$code" = 200 ] && ok "backend: JitPack serves $FWREL_GROUP:cyrodracs:$oref" \
-                      || note "backend: JitPack does not serve $FWREL_GROUP:cyrodracs:$oref yet (HTTP ${code:-none}; first build after the tag push takes minutes)"
+            "https://jitpack.io/${og//.//}/cyrodracs/$oref/cyrodracs-$oref.pom" 2>/dev/null)"
+    [ "$code" = 200 ] && ok "backend: JitPack serves $og:cyrodracs:$oref" \
+                      || note "backend: JitPack does not serve $og:cyrodracs:$oref yet (HTTP ${code:-none}; first build after the tag push takes minutes)"
   else
     bad "backend: tag $oref of the pushed photracs not found on the framework's remote (${out:-no such tag}); push it: git -C cyrodracs push origin $oref"
   fi
@@ -738,7 +523,6 @@ done
 printf '  %s\n' "${RESULTS[@]}"
 if [ $FAILED = 0 ]; then
   [ $FLUTTER_RAN = 1 ] && echo "$fkey" > "$FRONT_KEY"
-  [ $BREL_RAN = 1 ] && echo "$bkey" > "$CACHE/gate.release.key"
   echo "gate $MODE: GREEN"
   exit 0
 fi
