@@ -11,8 +11,8 @@
 # No check may pass silently: a missing folder or repo, a skipped suite or a
 # pending migration is red.
 #
-#   tools/gate.sh fast [--strict]   during the work (about 2-3 min)
-#   tools/gate.sh full [--strict]   at the end of a phase: fast + flutter test
+#   tools/gate.sh fast [--strict] [--serial] [--fail-fast]   during the work (about 2-3 min)
+#   tools/gate.sh full [--strict] […]  at the end of a phase: fast + flutter test
 #                                   + UI tests (about 25-30 min); docs check
 #                                   always strict; an explicit --strict also
 #                                   fails a library ahead of its release tag
@@ -69,6 +69,16 @@
 # Test counts: FAIL 0 and PASS > 0 per suite; SKIP must equal the newest
 # start record (never fixed numbers; the framework gate judges its own).
 #
+# --serial: lanes one after another (since GS1 always so); --fail-fast: the
+# first FAIL stops the gate (the rest is listed as not run); both are passed
+# on to the framework gate.
+# Every step runs as a lane of the framework's job runner
+# cyrodracs/tools/gate-lib.sh (impl-speed GS1): result lines in
+# <run>/results/, times in <run>/timings.tsv (a timing table under the
+# summary, with the framework gate's lanes as fw:<lane>), a failed lane's
+# last 15 log lines under it. One gate at a time: the gate lock
+# cyrodracs/.cache/gate.lock (a second gate refuses with exit 2; this gate
+# holds it for the framework gate it runs).
 # Exit 0 = all green, 1 = a check failed, 2 = usage / refused to run.
 # Logs: photracs/.cache/gate/<run>/ (the framework gate's output in
 # framework-gate.log), counts: photracs/.cache/gate.counts (the framework
@@ -115,11 +125,16 @@ REPOS=(cyrodracs cyrodracs_frontend cyrodracs_docs photracs_tests_ui photracs ph
 usage() { sed -n '3,17p' "${BASH_SOURCE[0]}" | sed 's/^# \{0,1\}//'; }
 
 MODE="${1:-}"; shift || true
-STRICT=0; STRICT_GIVEN=0; PHASE=""
+STRICT=0; STRICT_GIVEN=0; PHASE=""; PASS_ON=()
 case "$MODE" in
   fast|full)
     for a in "$@"; do
-      case "$a" in --strict) STRICT=1; STRICT_GIVEN=1 ;; *) echo "gate: unknown option $a" >&2; usage; exit 2 ;; esac
+      case "$a" in
+        --strict) STRICT=1; STRICT_GIVEN=1 ;;
+        --serial) export GL_SERIAL=1; PASS_ON+=(--serial) ;;
+        --fail-fast) export GL_FAIL_FAST=1; PASS_ON+=(--fail-fast) ;;
+        *) echo "gate: unknown option $a" >&2; usage; exit 2 ;;
+      esac
     done
     [ "$MODE" = full ] && STRICT=1 ;;
   start)
@@ -194,14 +209,13 @@ if [ "$MODE" = start ]; then
 fi
 
 # ============================================================================
+# shellcheck source=../../cyrodracs/tools/gate-lib.sh
+. "$BACKEND/tools/gate-lib.sh"
+gl_lock "$BACKEND/.cache/gate.lock" "gate $MODE ($0)"
 RUN="$CACHE/gate/$(date +%Y-%m-%dT%H-%M-%S)"
 mkdir -p "$RUN"
 MARK="$RUN/.started"; touch "$MARK"
-RESULTS=()
-FAILED=0
-ok()   { RESULTS+=("PASS  $1"); echo "PASS  $1"; }
-bad()  { RESULTS+=("FAIL  $1"); echo "FAIL  $1"; FAILED=1; }
-note() { RESULTS+=("SKIP  $1"); echo "SKIP  $1"; }
+gl_init "$RUN"
 
 # skipped tests compared with the newest start record (if it has counts)
 start_skip() {  # suite -> skip count of the newest start record, or empty
@@ -247,7 +261,8 @@ fi
 # tests, the demo's tests and release check, cyrodracs_docs build and check.
 # --strict only when given here (its full alone keeps "ahead of the tag" a
 # note). Exit 2 (refused, e.g. a demo repo missing) is red here.
-fw_args=("$MODE"); [ $STRICT_GIVEN = 1 ] && fw_args+=(--strict)
+fw_args=("$MODE" "${PASS_ON[@]}"); [ $STRICT_GIVEN = 1 ] && fw_args+=(--strict)
+step_framework_gate() {
 CYRODRACS_WORKSPACE="$WS" FLUTTER="$FLUTTER" "$BACKEND/tools/gate.sh" "${fw_args[@]}" \
   > "$RUN/framework-gate.log" 2>&1; rc=$?
 while IFS= read -r l; do
@@ -262,6 +277,9 @@ if [ $rc != 0 ] && ! grep -q '^FAIL  ' "$RUN/framework-gate.log"; then
 fi
 fwlogs="$(grep -oE 'logs [^ ]+' "$RUN/framework-gate.log" | head -1 | cut -d' ' -f2)"
 [ -n "$fwlogs" ] && echo "      framework gate logs: $fwlogs"
+[ -n "$fwlogs" ] && echo "$fwlogs" > "$RUN/framework-gate.run"
+}
+job framework-gate "$RUN/framework-gate.log" step_framework_gate
 
 # --- 2b. backend tests of photracs (Spring tests) ---------------------------
 surefire_counts() {  # reports folder(s) as glob patterns -> "pass fail skip"
@@ -277,6 +295,7 @@ PY
 }
 # The framework's unit tests ran in step 2 (framework gate); the suite
 # backend is photracs alone since playground D5.
+step_backend() {
 rm -rf "$APP/target/surefire-reports"
 "$APP/tools/ensure-framework.sh" > "$RUN/photracs-tests.log" 2>&1; rc0=$?
 rc2=1; p2=0; f2=0; s2=0
@@ -292,6 +311,8 @@ elif [ $rc2 != 0 ] && [ "${f2:-0}" = 0 ]; then
 else
   judge_counts backend "${p2:-0}" "${f2:-0}" "${s2:-0}"
 fi
+}
+job backend "$RUN/photracs-tests.log" step_backend
 
 # --- 3. flutter tests of the web app -------------------------------------------
 # One key over both frontends, the override's content and the commit of the
@@ -329,9 +350,9 @@ REF="$(pub_py ref "$APPFRONT/pubspec.yaml" 2>&1)" || REF=""
 TAGSHA="$(git -C "$FRONTEND" rev-parse -q --verify "refs/tags/$REF^{commit}" 2>/dev/null)"
 fkey="$( { code_key "$FRONTEND"; code_key "$APPFRONT"; cat "$OVERRIDE" 2>/dev/null; echo "$REF $TAGSHA"; } \
          | sha256sum | cut -c1-16)"
-FLUTTER_RAN=0
+step_webapp() {
 if [ "$MODE" = full ] || [ "$(cat "$FRONT_KEY" 2>/dev/null)" != "$fkey" ]; then
-  FLUTTER_RAN=1
+  : > "$RUN/flutter.ran"
   if [ -z "$FLUTTER" ]; then
     bad "webapp tests: flutter not found (set FLUTTER)"
   else
@@ -351,6 +372,8 @@ if [ "$MODE" = full ] || [ "$(cat "$FRONT_KEY" 2>/dev/null)" != "$fkey" ]; then
 else
   note "webapp tests: library, app, override and tag unchanged since the last green gate (key $fkey; full always runs them)"
 fi
+}
+job webapp "$RUN/webapp-tests.log" step_webapp
 
 # --- 3r. the release check of photracs (the framework's shared check) -------
 # cyrodracs/tools/app-release-check.sh (playground D2c; model v5 4.6, review5
@@ -364,6 +387,7 @@ fi
 # release, compiled on the released testkit). Its PASS/FAIL/SKIP lines become this gate's. "Ahead of
 # the tag" is red only with an explicit --strict. full: both builds always;
 # fast: a build only when its key (in photracs/.cache) changed.
+step_release() {
 release_args=(--logs "$RUN/release" --keys "$CACHE")
 [ "$MODE" = fast ] && release_args+=(--fast)
 [ $STRICT_GIVEN = 1 ] && release_args+=(--strict)
@@ -379,11 +403,14 @@ done < "$RUN/app-release-check.log"
 if [ $rc != 0 ] && ! grep -q '^FAIL  ' "$RUN/app-release-check.log"; then
   bad "release check: cyrodracs/tools/app-release-check.sh failed (rc $rc, see app-release-check.log)"
 fi
+}
+job release "$RUN/app-release-check.log" step_release
 
 # --- 3p. pushed state (needs the network; not in the shared check) ---------
 # 3p.1 once photracs_frontend is pushed: the ref of origin/main exists as a tag
 #    on the library's remote (needs the network). A clone of a local folder
 #    (origin = a path, as in a fresh-clone trial) is not a push.
+step_pushed() {
 origin="$(git -C "$APPFRONT" remote get-url origin 2>/dev/null)"
 if [[ "$origin" =~ ^[a-z+]+:// || "$origin" =~ ^[^/]+@[^/:]+: ]] && [[ "$origin" != file://* ]] \
    && git -C "$APPFRONT" rev-parse -q --verify refs/remotes/origin/main > /dev/null; then
@@ -430,8 +457,12 @@ if git -C "$APP" rev-parse -q --verify refs/remotes/origin/main > /dev/null \
 else
   note "backend: photracs not pushed (no origin/main); framework tag on GitHub not checked"
 fi
+}
+
+job pushed - step_pushed
 
 # --- 4. importer tests --------------------------------------------------------
+step_importer() {
 (cd "$APP/tools/importer/tests" && python3 -m unittest -q) > "$RUN/importer-tests.log" 2>&1
 rc=$?
 n="$(grep -oE '^Ran [0-9]+ tests?' "$RUN/importer-tests.log" | grep -oE '[0-9]+')"
@@ -445,8 +476,11 @@ if [ $rc != 0 ] && [ $f = 0 ]; then
 else
   judge_counts importer "$(( ${n:-0} - f - ${s:-0} ))" "$f" "${s:-0}"
 fi
+}
+job importer "$RUN/importer-tests.log" step_importer
 
 # --- 5. pending migrations (on copies: --check creates the ledger table) ----
+step_migrations() {
 for db in "$DEV_DB" "$SNAP_DB"; do
   name="$(basename "$db")"
   if [ ! -f "$db" ]; then bad "migrations $name: database $db not found"; continue; fi
@@ -462,8 +496,11 @@ for db in "$DEV_DB" "$SNAP_DB"; do
     bad "migrations $name: '$last' (rc $rc, see migrations.log)"
   fi
 done
+}
+job migrations "$RUN/migrations.log" step_migrations
 
 # --- 6. ledgers identical -----------------------------------------------------
+step_ledger() {
 out="$(python3 - "$DEV_DB" "$SNAP_DB" <<'PY' 2>&1
 import sqlite3, sys
 def ledger(p):
@@ -478,22 +515,31 @@ PY
 )"; rc=$?
 [ $rc = 0 ] && ok "ledger: dev DB and snapshot identical ($(echo "$out" | tail -1))" \
             || bad "ledger: dev DB and snapshot differ: $(echo "$out" | head -3 | tr '\n' ';')"
+}
+job ledger - step_ledger
 
 # --- 7. configuration drift ---------------------------------------------------
+step_config_diff() {
 "$APP/tools/config-diff.sh" "$DEV_DB" "$SNAP_DB" > "$RUN/config-diff.log" 2>&1
 [ $? = 0 ] && ok "config-diff: $(tail -1 "$RUN/config-diff.log")" \
            || bad "config-diff: $(tail -1 "$RUN/config-diff.log") (see config-diff.log)"
+}
+job config-diff "$RUN/config-diff.log" step_config_diff
 
 # --- 8. snapshot unchanged ----------------------------------------------------
+step_snapshot() {
 if git -C "$UITESTS" diff --quiet -- snapshot/ && git -C "$UITESTS" diff --cached --quiet -- snapshot/; then
   ok "snapshot: unchanged in git"
 else
   bad "snapshot: photracs_tests_ui/snapshot/ has uncommitted changes"
 fi
+}
+job snapshot - step_snapshot
 
 # --- 9. docs of photracs -------------------------------------------------------
 # cyrodracs_docs (build, check, the schema snapshot) is the framework gate's
 # (step 2); photracs_docs is built and checked here with its tools.
+step_appdocs() {
 (cd "$APPDOCS" && CYRODRACS_WORKSPACE="$WS" ./build.sh build) > "$RUN/appdocs-build.log" 2>&1 \
   && ok "docs build (photracs_docs)" || bad "docs build (photracs_docs; see appdocs-build.log)"
 # the app site's guide pages (drift per site, F4; its check repeats check_refs)
@@ -504,9 +550,11 @@ stale="$(grep -c '^  STALE' "$RUN/appdocs-check.log")"
 [ $rc = 0 ] && ok "docs check photracs_docs$([ $STRICT = 1 ] && echo ' --strict'): $summary" \
             || bad "docs check photracs_docs$([ $STRICT = 1 ] && echo ' --strict'): $summary (see appdocs-check.log)"
 [ $rc = 0 ] && [ "$stale" != 0 ] && echo "      note: $stale STALE page(s) in photracs_docs; fine during the work, red in full"
+}
+job appdocs "$RUN/appdocs-check.log" step_appdocs
 
 # --- full: UI tests -----------------------------------------------------------
-if [ "$MODE" = full ]; then
+step_ui() {
   "$UITESTS/run.sh" > "$RUN/ui-tests.log" 2>&1; rc=$?
   line="$(grep -E '^PASS [0-9]+  FAIL [0-9]+  SKIP [0-9]+' "$RUN/ui-tests.log" | tail -1)"
   read -r _ p _ f _ s _ <<< "$line"
@@ -528,7 +576,9 @@ if [ "$MODE" = full ]; then
   else
     bad "UI backend.log: no 'Database migrations: up to date (' line ($log)"
   fi
-fi
+}
+[ "$MODE" = full ] && job ui "$RUN/ui-tests.log" step_ui
+wait_jobs
 
 # --- summary ------------------------------------------------------------------
 echo
@@ -537,11 +587,18 @@ for r in "${REPOS[@]}"; do
   printf '  %-20s %s%s\n' "$r" "$(git -C "$WS/$r" rev-parse --short HEAD)" \
     "$([ -n "$(git -C "$WS/$r" status --porcelain)" ] && echo ' +changes')"
 done
-printf '  %s\n' "${RESULTS[@]}"
-if [ $FAILED = 0 ]; then
-  [ $FLUTTER_RAN = 1 ] && echo "$fkey" > "$FRONT_KEY"
+gl_results | sed 's/^/  /'
+gl_timings
+fwrun="$(cat "$RUN/framework-gate.run" 2>/dev/null)"
+if [ -n "$fwrun" ] && [ -f "$fwrun/timings.tsv" ]; then
+  echo "framework gate lanes ($fwrun/timings.tsv):"
+  awk -F'\t' 'NR > 1 { printf "  fw:%-19s %7s  %s\n", $1, $4, $6 }' "$fwrun/timings.tsv"
+fi
+if ! gl_failed; then
+  [ -f "$RUN/flutter.ran" ] && echo "$fkey" > "$FRONT_KEY"
   echo "gate $MODE: GREEN"
   exit 0
 fi
+gl_fail_report
 echo "gate $MODE: RED (logs: $RUN)"
 exit 1
