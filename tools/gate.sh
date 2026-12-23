@@ -68,7 +68,12 @@
 #      cyrodracs_docs itself and the schema snapshot are checked in step 2
 # full adds: the framework gate's full (the demo's browser tests),
 # photracs_tests_ui/run.sh (both under the skip rule), the backend.log of that run says
-# "Database migrations: up to date (", and check --strict.
+# "Database migrations: up to date (", and check --strict. The UI tests run
+# as two shards at the same time (impl-speed GS4): run.sh --build-only per
+# port pair, then run.sh --no-build --shard 1/2 (8181/8282) and --shard 2/2
+# (8183/8283); counts summed into the suite ui, every test class in exactly
+# one shard ("UI shards: …"), every shard's backend.log checked;
+# GATE_UI_SHARDS=1 runs one plain run.sh.
 # Test counts: FAIL 0 and PASS > 0 per suite; SKIP must equal the newest
 # start record (never fixed numbers; the framework gate judges its own).
 #
@@ -237,6 +242,9 @@ RUN="$CACHE/gate/$(date +%Y-%m-%dT%H-%M-%S)"
 mkdir -p "$RUN"
 MARK="$RUN/.started"; touch "$MARK"
 gl_init "$RUN"
+# the UI runners' ports (photracs shards 1-3, the demo): after Ctrl-C the
+# runner looks for listeners left on them
+GL_PORTS="8181 8183 8185 8191 8282 8283 8285 8292"
 gl_parley_start "$MODE$([ $STRICT_GIVEN = 1 ] && echo ' --strict')"   # PARLEY_CHECKPOINT set: report to parley
 
 # skipped tests compared with the newest start record (if it has counts)
@@ -567,7 +575,39 @@ stale="$(grep -c '^  STALE' "$RUN/appdocs-check.log")"
 job appdocs "$RUN/appdocs-check.log" step_appdocs
 
 # --- full: UI tests -----------------------------------------------------------
+# GATE_UI_SHARDS=1: one run.sh (as before GS4); 2 (default): run.sh
+# --build-only once per shard port pair (serial: the web builds share
+# photracs_frontend), then the shards of shards.txt at the same time, each
+# with run.sh --no-build --shard k/n on its own ports, DB copy, reports and
+# artifacts folder (impl-speed GS4, testing.md T11). Their counts are summed
+# into the suite ui (one judge_counts), and every test class must have run in
+# exactly one shard. Lanes stay serial (GS5/GS6); only the shards run in
+# parallel inside this lane. CPU load and free memory: ui-load.log.
+UI_SHARDS="${GATE_UI_SHARDS:-2}"
+UI_BPORTS=(8181 8183 8185); UI_WPORTS=(8282 8283 8285)
+
+ui_backend_log() {  # run.sh log -> "OK <text>" | "BAD <text>" for its backend.log
+  local _u_art _u_log
+  _u_art="$(sed -n 's/^artifacts: \(.*\)  reports: .*/\1/p' "$1" | tail -1)"
+  [ -n "$_u_art" ] || _u_art="$(ls -1d "$UITESTS"/artifacts/*/ 2>/dev/null | sort | tail -1)"
+  _u_log="${_u_art%/}/backend.log"
+  if [ -z "$_u_art" ] || [ ! -f "$_u_log" ] || [ ! "$_u_log" -nt "$MARK" ]; then
+    echo "BAD none from this run"
+  elif grep -q 'lags behind' "$_u_log"; then
+    echo "BAD 'lags behind' ($_u_log)"
+  elif grep -q 'Database migrations: up to date (' "$_u_log"; then
+    echo "OK $(grep -o 'Database migrations: up to date ([^)]*)' "$_u_log" | head -1)"
+  else
+    echo "BAD no 'Database migrations: up to date (' line ($_u_log)"
+  fi
+}
+
 step_ui() {
+  if [ "$UI_SHARDS" = 1 ]; then step_ui_single; else step_ui_shards; fi
+}
+
+step_ui_single() {
+  local _u_b
   "$UITESTS/run.sh" > "$RUN/ui-tests.log" 2>&1; rc=$?
   line="$(grep -E '^PASS [0-9]+  FAIL [0-9]+  SKIP [0-9]+' "$RUN/ui-tests.log" | tail -1)"
   read -r _ p _ f _ s _ <<< "$line"
@@ -578,17 +618,86 @@ step_ui() {
   else
     judge_counts ui "$p" "$f" "$s"
   fi
-  art="$(ls -1d "$UITESTS"/artifacts/*/ 2>/dev/null | sort | tail -1)"
-  log="${art}backend.log"
-  if [ -z "$art" ] || [ ! -f "$log" ] || [ ! "$log" -nt "$MARK" ]; then
-    bad "UI backend.log: none from this run"
-  elif grep -q 'lags behind' "$log"; then
-    bad "UI backend.log: 'lags behind' ($log)"
-  elif grep -q 'Database migrations: up to date (' "$log"; then
-    ok "UI backend.log: $(grep -o 'Database migrations: up to date ([^)]*)' "$log" | head -1)"
-  else
-    bad "UI backend.log: no 'Database migrations: up to date (' line ($log)"
-  fi
+  _u_b="$(ui_backend_log "$RUN/ui-tests.log")"
+  case "$_u_b" in OK*) ok "UI backend.log: ${_u_b#OK }" ;; *) bad "UI backend.log: ${_u_b#BAD }" ;; esac
+}
+
+step_ui_shards() {
+  local _u_n="$UI_SHARDS" _u_id _u_k _u_i _u_args _u_pid _u_rc _u_l _u_ok=1 _u_sum_p=0 _u_sum_f=0 _u_sum_s=0
+  local _u_sampler _u_b _u_bmsg="" _u_bbad="" _u_info="" _u_union
+  local -a _u_pids=() _u_rcs=()
+  if ! [[ "$_u_n" =~ ^[2-3]$ ]]; then bad "UI tests: GATE_UI_SHARDS=$_u_n (1, 2 or 3)"; return; fi
+  _u_id="$(date +%Y-%m-%dT%H-%M-%S)"
+  : > "$RUN/ui-tests.log"
+  # build once per port pair (serial)
+  for ((_u_k = 1; _u_k <= _u_n; _u_k++)); do
+    _u_i=$((_u_k - 1)); _u_args=(--build-only --run-id "$_u_id")
+    [ $_u_k = 1 ] || _u_args+=(--ports "${UI_BPORTS[$_u_i]}" "${UI_WPORTS[$_u_i]}")
+    if ! "$UITESTS/run.sh" "${_u_args[@]}" >> "$RUN/ui-build.log" 2>&1; then
+      cat "$RUN/ui-build.log" >> "$RUN/ui-tests.log"
+      bad "UI tests: run.sh ${_u_args[*]} failed (see ui-build.log)"; return
+    fi
+  done
+  # one line every 10 s: load average and available memory
+  ( while :; do
+      echo "$(date +%H:%M:%S) load $(cut -d' ' -f1-3 /proc/loadavg) mem_avail_mb $(awk '/MemAvailable/ { printf "%d", $2 / 1024 }' /proc/meminfo)"
+      sleep 10
+    done ) > "$RUN/ui-load.log" 2>&1 &
+  _u_sampler=$!
+  for ((_u_k = 1; _u_k <= _u_n; _u_k++)); do
+    _u_i=$((_u_k - 1)); _u_args=(--no-build --shard "$_u_k/$_u_n" --run-id "$_u_id")
+    [ $_u_k = 1 ] || _u_args+=(--ports "${UI_BPORTS[$_u_i]}" "${UI_WPORTS[$_u_i]}")
+    "$UITESTS/run.sh" "${_u_args[@]}" > "$RUN/ui-tests-s$_u_k.log" 2>&1 &
+    _u_pids+=($!)
+  done
+  for ((_u_k = 1; _u_k <= _u_n; _u_k++)); do
+    wait "${_u_pids[$((_u_k - 1))]}"; _u_rcs+=($?)
+  done
+  kill "$_u_sampler" 2>/dev/null; wait "$_u_sampler" 2>/dev/null
+  for ((_u_k = 1; _u_k <= _u_n; _u_k++)); do
+    _u_rc="${_u_rcs[$((_u_k - 1))]}"
+    { echo "=== shard $_u_k/$_u_n (rc $_u_rc): ui-tests-s$_u_k.log"; cat "$RUN/ui-tests-s$_u_k.log"; } >> "$RUN/ui-tests.log"
+    _u_l="$(grep -E '^PASS [0-9]+  FAIL [0-9]+  SKIP [0-9]+' "$RUN/ui-tests-s$_u_k.log" | tail -1)"
+    read -r _ p _ f _ s _ <<< "$_u_l"
+    if [ -z "$_u_l" ]; then
+      bad "UI tests shard $_u_k/$_u_n: no summary (rc $_u_rc, see ui-tests-s$_u_k.log)"; _u_ok=0; continue
+    elif [ "$_u_rc" != 0 ] && [ "$f" = 0 ]; then
+      bad "UI tests shard $_u_k/$_u_n: run.sh failed (rc $_u_rc, see ui-tests-s$_u_k.log)"; _u_ok=0
+    fi
+    _u_sum_p=$((_u_sum_p + p)); _u_sum_f=$((_u_sum_f + f)); _u_sum_s=$((_u_sum_s + s))
+    _u_info="$_u_info, s$_u_k $p/$f/$s in $(echo "$_u_l" | grep -oE '[0-9]+ s$')"
+    _u_b="$(ui_backend_log "$RUN/ui-tests-s$_u_k.log")"
+    case "$_u_b" in
+      OK*) _u_bmsg="${_u_b#OK }" ;;
+      *) _u_bbad="$_u_bbad; shard $_u_k: ${_u_b#BAD }" ;;
+    esac
+  done
+  # every test class in exactly one shard's reports
+  _u_union="$(python3 - "$UITESTS/suite/src/test/java" "$UITESTS/suite/target" "$_u_n" <<'PY'
+import glob, os, re, sys, xml.etree.ElementTree as ET
+src, target, n = sys.argv[1], sys.argv[2], int(sys.argv[3])
+pat = re.compile(r"^(Test.*|.*Test|.*Tests|.*TestCase)\.java$")
+want = {os.path.basename(f)[:-5] for f in glob.glob(os.path.join(src, "**", "*.java"), recursive=True) if pat.match(os.path.basename(f))}
+seen = {}
+for k in range(1, n + 1):
+    for f in glob.glob(os.path.join(target, f"surefire-reports-s{k}", "TEST-*.xml")):
+        c = (ET.parse(f).getroot().get("name") or "").rsplit(".", 1)[-1]
+        seen.setdefault(c, []).append(k)
+missing = sorted(want - set(seen)); twice = sorted(c for c, ks in seen.items() if len(ks) > 1)
+extra = sorted(set(seen) - want)
+if missing or twice or extra:
+    print("BAD " + "; ".join(x for x in [missing and "not run: " + " ".join(missing), twice and "in two shards: " + " ".join(twice), extra and "unknown: " + " ".join(extra)] if x))
+else:
+    print(f"OK {len(want)}")
+PY
+)"
+  case "$_u_union" in
+    OK*) ok "UI shards: $_u_n shards at the same time (${_u_info#, }), each of the ${_u_union#OK } test classes ran in one shard" ;;
+    *) bad "UI shards: ${_u_union#BAD }" ;;
+  esac
+  [ $_u_ok = 1 ] && judge_counts ui "$_u_sum_p" "$_u_sum_f" "$_u_sum_s"
+  if [ -n "$_u_bbad" ]; then bad "UI backend.log: ${_u_bbad#; }"
+  else ok "UI backend.log: $_u_bmsg ($_u_n shards)"; fi
 }
 [ "$MODE" = full ] && gl_suite "$SUITES" ui "$MODE" "UI tests" ui "$RUN/ui-tests.log" step_ui
 wait_jobs
