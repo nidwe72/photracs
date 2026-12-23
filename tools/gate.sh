@@ -11,7 +11,9 @@
 # No check may pass silently: a missing folder or repo, a skipped suite or a
 # pending migration is red.
 #
-#   tools/gate.sh fast [--strict] [--serial] [--fail-fast]   during the work (about 2-3 min)
+#   tools/gate.sh fast [--strict] [--no-skip] [--plan] [--serial] [--fail-fast]
+#                                   during the work (about 2-3 min, less when
+#                                   suites are skipped as unchanged)
 #   tools/gate.sh full [--strict] […]  at the end of a phase: fast + flutter test
 #                                   + UI tests (about 25-30 min); docs check
 #                                   always strict; an explicit --strict also
@@ -50,7 +52,8 @@
 #      switch, offline); the UI tests (photracs_tests_ui, from 0.3.0 on the
 #      framework's testkit): switch not tracked, the same release as
 #      photracs, compiled without the switch, offline. Ahead of a tag: a note, red with an explicit
-#      --strict. full: both builds always, fast: when their key changed
+#      --strict. Its builds when their key changed (always with --strict or
+#      --no-skip)
 #  3p. pushed state (network): once photracs_frontend is pushed, its tag is
 #      on the library's remote; once photracs is pushed naming a release,
 #      that tag is on the framework's remote and JitPack serves it (a note)
@@ -63,15 +66,26 @@
 #   9. docs: photracs_docs build.sh build and check (on the tools of
 #      cyrodracs_docs; its guide pages by the drift check per site, F4);
 #      cyrodracs_docs itself and the schema snapshot are checked in step 2
-# full adds: the framework gate's full, the app's flutter tests and release
-# check always, photracs_tests_ui/run.sh, the backend.log of that run says
+# full adds: the framework gate's full (the demo's browser tests),
+# photracs_tests_ui/run.sh (both under the skip rule), the backend.log of that run says
 # "Database migrations: up to date (", and check --strict.
 # Test counts: FAIL 0 and PASS > 0 per suite; SKIP must equal the newest
 # start record (never fixed numbers; the framework gate judges its own).
 #
-# --serial: lanes one after another (since GS1 always so); --fail-fast: the
-# first FAIL stops the gate (the rest is listed as not run); both are passed
-# on to the framework gate.
+# Skip rule (impl-speed GS2, cyrodracs/tools/gate-lib.sh): the suites
+# backend, webapp, release, importer and ui each have a key over their input
+# repos (plan table: e.g. ui = photracs_tests_ui, cyrodracs,
+# cyrodracs_frontend, photracs, photracs_frontend), the tools and the
+# private switches / override / tags; a suite green in a run writes it to
+# photracs/.cache/gate.suites (also when the gate is red); an equal key
+# skips it: "SKIP  <suite>: skipped: unchanged since <hash> (…)". A full
+# record counts for fast, not the other way. --strict and --no-skip never
+# skip; --plan prints RUN/SKIP per suite with the reason (this gate's and
+# the framework gate's) and runs nothing. The checks of steps 1, 3p and 5-9
+# always run.
+# --serial: lanes one after another (so far always so); --fail-fast: the
+# first FAIL stops the gate (the rest is listed as not run); --no-skip,
+# --plan, --serial and --fail-fast are passed on to the framework gate.
 # Every step runs as a lane of the framework's job runner
 # cyrodracs/tools/gate-lib.sh (impl-speed GS1): result lines in
 # <run>/results/, times in <run>/timings.tsv (a timing table under the
@@ -116,7 +130,6 @@ FLUTTER="${FLUTTER:-$WS/../flutter/bin/flutter}"
 [ -x "$FLUTTER" ] || FLUTTER="$(command -v flutter || true)"
 CACHE="$APP/.cache"
 COUNTS="$CACHE/gate.counts"
-FRONT_KEY="$CACHE/gate.frontend.key"
 DEV_PORT="${GATE_DEV_PORT:-8090}"
 # Required repos, explicit (plan-ef.md section 8): grows with the split,
 # photracs_frontend since E5a, photracs_docs since F1.
@@ -125,12 +138,14 @@ REPOS=(cyrodracs cyrodracs_frontend cyrodracs_docs photracs_tests_ui photracs ph
 usage() { sed -n '3,17p' "${BASH_SOURCE[0]}" | sed 's/^# \{0,1\}//'; }
 
 MODE="${1:-}"; shift || true
-STRICT=0; STRICT_GIVEN=0; PHASE=""; PASS_ON=()
+STRICT=0; STRICT_GIVEN=0; NO_SKIP=0; PLAN=0; PHASE=""; PASS_ON=()
 case "$MODE" in
   fast|full)
     for a in "$@"; do
       case "$a" in
         --strict) STRICT=1; STRICT_GIVEN=1 ;;
+        --no-skip) NO_SKIP=1; PASS_ON+=(--no-skip) ;;
+        --plan) PLAN=1; PASS_ON+=(--plan) ;;
         --serial) export GL_SERIAL=1; PASS_ON+=(--serial) ;;
         --fail-fast) export GL_FAIL_FAST=1; PASS_ON+=(--fail-fast) ;;
         *) echo "gate: unknown option $a" >&2; usage; exit 2 ;;
@@ -148,13 +163,6 @@ for r in "${REPOS[@]}"; do
   [ -d "$WS/$r/.git" ] || { echo "gate: repo $WS/$r not found" >&2; exit 2; }
 done
 
-# Same key as photracs_tests_ui/run.sh: HEAD + uncommitted diff + untracked files.
-code_key() {
-  { git -C "$1" rev-parse HEAD
-    git -C "$1" diff HEAD
-    git -C "$1" ls-files --others --exclude-standard -z | (cd "$1" && xargs -0 -r sha256sum)
-  } | sha256sum | cut -c1-16
-}
 
 # counts file: one line "<suite> <pass> <fail> <skip> <date>" per suite
 count_get() { awk -v s="$1" '$1 == s { print $2 "/" $3 "/" $4 }' "$COUNTS" 2>/dev/null; }
@@ -211,6 +219,19 @@ fi
 # ============================================================================
 # shellcheck source=../../cyrodracs/tools/gate-lib.sh
 . "$BACKEND/tools/gate-lib.sh"
+SUITES="$CACHE/gate.suites"   # records of the green suites (skip rule)
+[ $NO_SKIP = 1 ] && GL_NO_SKIP="--no-skip"
+[ $STRICT_GIVEN = 1 ] && GL_NO_SKIP="--strict"
+gl_keys_snapshot "$WS" "$FLUTTER"   # stage 0: every key before any lane runs
+if [ $PLAN = 1 ]; then
+  echo "gate $MODE --plan (runs nothing; always run: port check, pushed state, migrations, ledger, config-diff, snapshot, photracs_docs)"
+  for su in backend webapp release importer; do gl_plan_line "$SUITES" $su "$MODE"; done
+  if [ "$MODE" = full ]; then gl_plan_line "$SUITES" ui "$MODE"
+  else printf 'PLAN  %-4s  %-13s %s\n' "-" ui "full only"; fi
+  fw_args=("$MODE" "${PASS_ON[@]}"); [ $STRICT_GIVEN = 1 ] && fw_args+=(--strict)
+  CYRODRACS_WORKSPACE="$WS" FLUTTER="$FLUTTER" "$BACKEND/tools/gate.sh" "${fw_args[@]}" | sed 's/^/framework gate: /'
+  exit "${PIPESTATUS[0]}"
+fi
 gl_lock "$BACKEND/.cache/gate.lock" "gate $MODE ($0)"
 RUN="$CACHE/gate/$(date +%Y-%m-%dT%H-%M-%S)"
 mkdir -p "$RUN"
@@ -234,6 +255,7 @@ judge_counts() {  # name pass fail skip
   fi
   ok "$name tests: $p passed, 0 failed, $s skipped${want:+ (as at start)}"
   count_set "$name" "$p" "$f" "$s"
+  gl_counts "$name" "$p" "$f" "$s"
 }
 
 echo "gate $MODE$([ $STRICT = 1 ] && echo ' (strict)')  workspace $WS  logs $RUN"
@@ -313,13 +335,13 @@ else
   judge_counts backend "${p2:-0}" "${f2:-0}" "${s2:-0}"
 fi
 }
-job backend "$RUN/photracs-tests.log" step_backend
+gl_suite "$SUITES" backend "$MODE" "backend tests" backend "$RUN/photracs-tests.log" step_backend
 
 # --- 3. flutter tests of the web app -------------------------------------------
-# One key over both frontends, the override's content and the commit of the
-# release tag (plan-ef M6): when any of them changed since the last green
-# gate (full: always), fast runs the app's flutter tests (it builds on the
-# library's working copy). The release check is step 3r (its own keys).
+# Skip rule (GS2; before: its own key file gate.frontend.key): the suite
+# webapp runs when the library, the app, the override or the tags changed
+# since its last green run (it builds on the library's working copy). The
+# release check is step 3r.
 # pubspec helper: "ref <pubspec>", "url <pubspec>" (of the cyrodracs_frontend
 # git dependency)
 pub_py() {
@@ -346,14 +368,7 @@ flutter_suite() {  # suite folder log -> judge the counts of "flutter test" in f
     judge_counts "$suite" "${p:-0}" "${f:-0}" "${s:-0}"
   fi
 }
-OVERRIDE="$APPFRONT/pubspec_overrides.yaml"
-REF="$(pub_py ref "$APPFRONT/pubspec.yaml" 2>&1)" || REF=""
-TAGSHA="$(git -C "$FRONTEND" rev-parse -q --verify "refs/tags/$REF^{commit}" 2>/dev/null)"
-fkey="$( { code_key "$FRONTEND"; code_key "$APPFRONT"; cat "$OVERRIDE" 2>/dev/null; echo "$REF $TAGSHA"; } \
-         | sha256sum | cut -c1-16)"
 step_webapp() {
-if [ "$MODE" = full ] || [ "$(cat "$FRONT_KEY" 2>/dev/null)" != "$fkey" ]; then
-  : > "$RUN/flutter.ran"
   if [ -z "$FLUTTER" ]; then
     bad "webapp tests: flutter not found (set FLUTTER)"
   else
@@ -370,11 +385,8 @@ if [ "$MODE" = full ] || [ "$(cat "$FRONT_KEY" 2>/dev/null)" != "$fkey" ]; then
     "$APPFRONT/tools/prepare-build.sh" --restore >> "$RUN/webapp-tests.log" 2>&1 \
       || bad "webapp: prepare-build.sh --restore failed (see webapp-tests.log)"
   fi
-else
-  note "webapp tests: library, app, override and tag unchanged since the last green gate (key $fkey; full always runs them)"
-fi
 }
-job webapp "$RUN/webapp-tests.log" step_webapp
+gl_suite "$SUITES" webapp "$MODE" "webapp tests" webapp "$RUN/webapp-tests.log" step_webapp
 
 # --- 3r. the release check of photracs (the framework's shared check) -------
 # cyrodracs/tools/app-release-check.sh (playground D2c; model v5 4.6, review5
@@ -386,11 +398,11 @@ job webapp "$RUN/webapp-tests.log" step_webapp
 # the tag in every module's src/main and pom.xml; the build without the
 # switch, offline) and U1-U3 for photracs_tests_ui (its switch, the same
 # release, compiled on the released testkit). Its PASS/FAIL/SKIP lines become this gate's. "Ahead of
-# the tag" is red only with an explicit --strict. full: both builds always;
-# fast: a build only when its key (in photracs/.cache) changed.
+# the tag" is red only with an explicit --strict. A build only when its key
+# (in photracs/.cache) changed; always with --strict or --no-skip (GS2).
 step_release() {
 release_args=(--logs "$RUN/release" --keys "$CACHE")
-[ "$MODE" = fast ] && release_args+=(--fast)
+[ -z "$GL_NO_SKIP" ] && release_args+=(--fast)
 [ $STRICT_GIVEN = 1 ] && release_args+=(--strict)
 FLUTTER="$FLUTTER" "$BACKEND/tools/app-release-check.sh" "$APP" "$APPFRONT" "$UITESTS" "${release_args[@]}" \
   > "$RUN/app-release-check.log" 2>&1; rc=$?
@@ -405,7 +417,7 @@ if [ $rc != 0 ] && ! grep -q '^FAIL  ' "$RUN/app-release-check.log"; then
   bad "release check: cyrodracs/tools/app-release-check.sh failed (rc $rc, see app-release-check.log)"
 fi
 }
-job release "$RUN/app-release-check.log" step_release
+gl_suite "$SUITES" release "$MODE" "release check" release "$RUN/app-release-check.log" step_release
 
 # --- 3p. pushed state (needs the network; not in the shared check) ---------
 # 3p.1 once photracs_frontend is pushed: the ref of origin/main exists as a tag
@@ -478,7 +490,7 @@ else
   judge_counts importer "$(( ${n:-0} - f - ${s:-0} ))" "$f" "${s:-0}"
 fi
 }
-job importer "$RUN/importer-tests.log" step_importer
+gl_suite "$SUITES" importer "$MODE" "importer tests" importer "$RUN/importer-tests.log" step_importer
 
 # --- 5. pending migrations (on copies: --check creates the ledger table) ----
 step_migrations() {
@@ -578,7 +590,7 @@ step_ui() {
     bad "UI backend.log: no 'Database migrations: up to date (' line ($log)"
   fi
 }
-[ "$MODE" = full ] && job ui "$RUN/ui-tests.log" step_ui
+[ "$MODE" = full ] && gl_suite "$SUITES" ui "$MODE" "UI tests" ui "$RUN/ui-tests.log" step_ui
 wait_jobs
 
 # --- summary ------------------------------------------------------------------
@@ -596,7 +608,6 @@ if [ -n "$fwrun" ] && [ -f "$fwrun/timings.tsv" ]; then
   awk -F'\t' 'NR > 1 { printf "  fw:%-19s %7s  %s\n", $1, $4, $6 }' "$fwrun/timings.tsv"
 fi
 if ! gl_failed; then
-  [ -f "$RUN/flutter.ran" ] && echo "$fkey" > "$FRONT_KEY"
   echo "gate $MODE: GREEN"
   exit 0
 fi
