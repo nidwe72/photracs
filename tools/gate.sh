@@ -216,6 +216,7 @@ RUN="$CACHE/gate/$(date +%Y-%m-%dT%H-%M-%S)"
 mkdir -p "$RUN"
 MARK="$RUN/.started"; touch "$MARK"
 gl_init "$RUN"
+gl_parley_start "$MODE$([ $STRICT_GIVEN = 1 ] && echo ' --strict')"   # PARLEY_CHECKPOINT set: report to parley
 
 # skipped tests compared with the newest start record (if it has counts)
 start_skip() {  # suite -> skip count of the newest start record, or empty
