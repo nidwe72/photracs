@@ -15,7 +15,7 @@
 #                                   during the work (about 2-3 min, less when
 #                                   suites are skipped as unchanged)
 #   tools/gate.sh full [--strict] […]  at the end of a phase: fast + flutter test
-#                                   + UI tests (about 13-15 min); docs check
+#                                   + UI tests (about 17 min); docs check
 #                                   always strict; an explicit --strict also
 #                                   fails a library ahead of its release tag
 #   tools/gate.sh start <phase>     append a start record (HEADs, DB hashes,
@@ -84,12 +84,14 @@
 # own lanes demo-ui, demo -> demo-release, flutter, docs side by side),
 # backend, webapp -> release (one after the other: both use
 # photracs_frontend's lock), importer, appdocs, pushed, migrations, ledger,
-# config-diff, snapshot. GATE_JOBS=<n> caps the lanes of this gate (and,
-# separately, the framework gate's; default in full: 2 here (ui and one
-# other lane), 2 there (demo-ui and one other lane); fast: no cap);
+# config-diff, snapshot; framework-gate starts only after ui (G6 = A: the
+# demo's browser tests never run beside the UI shards). GATE_JOBS=<n> caps
+# the lanes of this gate (and, separately, the framework gate's; default
+# in full: 2 here (ui and one short lane), 2 there (demo-ui and one other
+# lane); fast: no cap);
 # --serial runs everything one after another. Stage C = the summary: every line in the order of the steps
 # below, the timing table (lane, seconds, state, start), the framework
-# gate's lanes as fw:<lane>. About 13-15 min when everything runs.
+# gate's lanes as fw:<lane>. About 17 min when everything runs.
 # Test counts: FAIL 0 and PASS > 0 per suite; SKIP must equal the newest
 # start record (never fixed numbers; the framework gate judges its own).
 #
@@ -385,14 +387,14 @@ fi
 # --- stage B (parallel lanes, GS6) ----------------------------------------------
 # the framework gate's run stage as one lane (its own lanes side by side),
 # the UI shards (lane ui), backend, webapp -> release, importer and the cheap
-# checks; the longest first (gl_first at the end). --serial: one after another.
+# checks; ui first (gl_first at the end), framework-gate only after ui
+# (gl_after). --serial: one after another.
 [ "${GL_SERIAL:-0}" = 1 ] || GL_PARALLEL=1
 # full: at most 2 lanes at once unless GATE_JOBS says otherwise: ui (the
-# shards) and one other lane at a time (framework-gate among them). The
-# others together (~450 s) still end long before the UI shards (~750 s),
-# and the machine stays below full load (GCP3 without a cap: load 16-18 on
-# 16 cores, a backend and a UI test timed out; with 3: load 14, a UI test
-# timed out)
+# shards) and one short lane at a time; framework-gate (with the demo's
+# browser tests) only after ui (G6 = A, gl_after below): a third browser
+# suite beside the two shards made heavy UI steps miss their 15 s timeout
+# (GCP3: three red runs, even at load 10.5). About 17 min.
 [ "$MODE" = full ] && GATE_JOBS="${GATE_JOBS:-2}"
 job framework-gate "$RUN/framework-gate.log" step_framework_gate
 
@@ -772,7 +774,8 @@ PY
 }
 [ "$MODE" = full ] && gl_suite "$SUITES" ui "$MODE" "UI tests" ui "$RUN/ui-tests.log" step_ui
 gl_after release webapp   # both use photracs_frontend's lock (webapp rewrites, then restores it)
-gl_first ui framework-gate backend webapp release importer appdocs
+gl_after framework-gate ui   # G6 = A: no third browser suite beside the UI shards (fast: no ui lane)
+gl_first ui backend webapp release importer appdocs
 wait_jobs
 
 # --- summary ------------------------------------------------------------------
