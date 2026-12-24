@@ -115,8 +115,12 @@ code_key() {
   } | sha256sum | cut -c1-16
 }
 
-# The backend jar holds framework and app: one key over both repos (E2).
-backend_key() { echo "$(code_key "$FRAMEWORK") $(code_key "$APP")" | sha256sum | cut -c1-16; }
+# The backend jar holds framework and app: one key over both repos (E2) and
+# the hash of the installed framework jar (BF1a = A, taken after
+# ensure-framework.sh; ../cyrodracs/tools/app-jar.sh package deletes an old
+# target jar holding another framework jar and checks the new one).
+APP_JAR="$FRAMEWORK/tools/app-jar.sh"
+backend_key() { echo "$(code_key "$FRAMEWORK") $(code_key "$APP") fw-jar $("$APP_JAR" hash "$APP")" | sha256sum | cut -c1-16; }
 # The web build holds app and library (through the ignored override, whose
 # content code_key misses): one key over both + the override + the defines (E5a).
 web_key() {
@@ -173,11 +177,11 @@ do_start() {
 
   : > "$BUILD_LOG"
   local key
+  "$APP/tools/ensure-framework.sh" || die "framework install failed"
   key="$(backend_key)"
   if [ ! -f "$JAR" ] || [ "$(cat "$CACHE/dev-backend.key" 2>/dev/null)" != "$key" ]; then
-    "$APP/tools/ensure-framework.sh" || die "framework install failed"
     echo "building backend ..."
-    (cd "$APP" && ./mvnw -q package -DskipTests) >> "$BUILD_LOG" 2>&1 \
+    "$APP_JAR" package "$APP" photracs >> "$BUILD_LOG" 2>&1 \
       || die "backend build failed (see $BUILD_LOG)"
     local jar; jar="$(ls "$APP"/target/photracs-*.jar 2>/dev/null | grep -v plain | head -1)"
     [ -n "$jar" ] || die "backend build produced no jar"
