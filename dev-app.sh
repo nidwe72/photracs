@@ -29,6 +29,8 @@
 #      so git status stays clean; serve it with
 #      python3 -m http.server on 127.0.0.1:8383; log: .cache/dev-web.log
 #   6. register both with parley (parley.sh service), if parley is installed
+# start refuses while a gate holds the gate lock cyrodracs/.cache/gate.lock
+# (impl-speed GS6: the gate builds the same folders).
 # status and stop find the processes by their port, never by class name.
 # A code change needs "photracs/dev-app.sh start" again (no hot reload).
 #
@@ -155,6 +157,12 @@ do_start() {
   [ -d "$FRAMEWORK/.git" ] || die "framework repo $FRAMEWORK not found"
   [ -d "$FRONTEND_APP/.git" ] || die "web app repo $FRONTEND_APP not found"
   [ -n "$FLUTTER" ] || die "flutter not found (set FLUTTER)"
+  # a gate runs (impl-speed GS6): it installs the framework and builds
+  # photracs/target and the web app in its stage A; never at the same time
+  local lock="$FRAMEWORK/.cache/gate.lock"
+  if [ -f "$lock" ] && ! flock -n "$lock" true 2>/dev/null; then
+    die "a gate runs and holds the gate lock ($(cat "$lock" 2>/dev/null)); start the dev app when it has finished"
+  fi
   do_stop
 
   if [ "${DEV_APP_NO_BACKUP:-}" = 1 ]; then

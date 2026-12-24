@@ -15,7 +15,7 @@
 #                                   during the work (about 2-3 min, less when
 #                                   suites are skipped as unchanged)
 #   tools/gate.sh full [--strict] […]  at the end of a phase: fast + flutter test
-#                                   + UI tests (about 25-30 min); docs check
+#                                   + UI tests (about 13-15 min); docs check
 #                                   always strict; an explicit --strict also
 #                                   fails a library ahead of its release tag
 #   tools/gate.sh start <phase>     append a start record (HEADs, DB hashes,
@@ -69,11 +69,26 @@
 # full adds: the framework gate's full (the demo's browser tests),
 # photracs_tests_ui/run.sh (both under the skip rule), the backend.log of that run says
 # "Database migrations: up to date (", and check --strict. The UI tests run
-# as two shards at the same time (impl-speed GS4): run.sh --build-only per
-# port pair, then run.sh --no-build --shard 1/2 (8181/8282) and --shard 2/2
-# (8183/8283); counts summed into the suite ui, every test class in exactly
-# one shard ("UI shards: …"), every shard's backend.log checked;
-# GATE_UI_SHARDS=1 runs one plain run.sh.
+# as two shards at the same time (impl-speed GS4): run.sh --no-build
+# --shard 1/2 (8181/8282) and --shard 2/2 (8183/8283); counts summed into
+# the suite ui, every test class in exactly one shard ("UI shards: …"),
+# every shard's backend.log checked; GATE_UI_SHARDS=1 runs one run.sh.
+#
+# Stages (impl-speed GS6, plan 4.2): stage 0 = gate lock, keys of every
+# repo, port check (step 1); stage A (serial) = the framework gate's
+# --stage prepare (framework verify + schema, the demo's framework install
+# and UI build), photracs/tools/ensure-framework.sh, and in full run.sh
+# --build-only per shard port pair (jar, web builds, test-compile); a red
+# build stops the gate. Stage B = parallel lanes, the longest first: ui
+# (both shards), framework-gate (the framework gate's --stage run: its
+# own lanes demo-ui, demo -> demo-release, flutter, docs side by side),
+# backend, webapp -> release (one after the other: both use
+# photracs_frontend's lock), importer, appdocs, pushed, migrations, ledger,
+# config-diff, snapshot. GATE_JOBS=<n> caps the lanes of this gate (and,
+# separately, the framework gate's); --serial runs everything one after
+# another. Stage C = the summary: every line in the order of the steps
+# below, the timing table (lane, seconds, state, start), the framework
+# gate's lanes as fw:<lane>. About 13-15 min when everything runs.
 # Test counts: FAIL 0 and PASS > 0 per suite; SKIP must equal the newest
 # start record (never fixed numbers; the framework gate judges its own).
 #
@@ -88,7 +103,7 @@
 # skip; --plan prints RUN/SKIP per suite with the reason (this gate's and
 # the framework gate's) and runs nothing. The checks of steps 1, 3p and 5-9
 # always run.
-# --serial: lanes one after another (so far always so); --fail-fast: the
+# --serial: lanes one after another; --fail-fast: the
 # first FAIL stops the gate (the rest is listed as not run); --no-skip,
 # --plan, --serial and --fail-fast are passed on to the framework gate.
 # Every step runs as a lane of the framework's job runner
@@ -171,10 +186,13 @@ done
 
 # counts file: one line "<suite> <pass> <fail> <skip> <date>" per suite
 count_get() { awk -v s="$1" '$1 == s { print $2 "/" $3 "/" $4 }' "$COUNTS" 2>/dev/null; }
-count_set() {  # suite pass fail skip
-  local tmp; tmp="$(mktemp)"
-  { grep -v "^$1 " "$COUNTS" 2>/dev/null; echo "$1 $2 $3 $4 $(date '+%Y-%m-%d %H:%M')"; } > "$tmp"
-  mv "$tmp" "$COUNTS"
+count_set() {  # suite pass fail skip (lanes run in parallel: under a lock)
+  (
+    flock 8
+    _c_tmp="$(mktemp "$COUNTS.XXXXXX")"
+    { grep -v "^$1 " "$COUNTS" 2>/dev/null; echo "$1 $2 $3 $4 $(date '+%Y-%m-%d %H:%M')"; } > "$_c_tmp"
+    mv "$_c_tmp" "$COUNTS"
+  ) 8> "$COUNTS.lock"
 }
 
 # ============================================================================
@@ -293,23 +311,81 @@ fi
 # --strict only when given here (its full alone keeps "ahead of the tag" a
 # note). Exit 2 (refused, e.g. a demo repo missing) is red here.
 fw_args=("$MODE" "${PASS_ON[@]}"); [ $STRICT_GIVEN = 1 ] && fw_args+=(--strict)
-step_framework_gate() {
-CYRODRACS_WORKSPACE="$WS" FLUTTER="$FLUTTER" "$BACKEND/tools/gate.sh" "${fw_args[@]}" \
-  > "$RUN/framework-gate.log" 2>&1; rc=$?
-while IFS= read -r l; do
-  case "$l" in
-    "PASS  "*) ok "framework gate: ${l#PASS  }" ;;
-    "FAIL  "*) bad "framework gate: ${l#FAIL  }" ;;
-    "SKIP  "*) note "framework gate: ${l#SKIP  }" ;;
-  esac
-done < "$RUN/framework-gate.log"
-if [ $rc != 0 ] && ! grep -q '^FAIL  ' "$RUN/framework-gate.log"; then
-  bad "framework gate: cyrodracs/tools/gate.sh $MODE failed or refused (rc $rc, see framework-gate.log)"
-fi
-fwlogs="$(grep -oE 'logs [^ ]+' "$RUN/framework-gate.log" | head -1 | cut -d' ' -f2)"
-[ -n "$fwlogs" ] && echo "      framework gate logs: $fwlogs"
-[ -n "$fwlogs" ] && echo "$fwlogs" > "$RUN/framework-gate.run"
+fw_lane() {  # stage log runfile: the framework gate's stage, its lines become ours
+  local _f_stage="$1" _f_log="$2" _f_runfile="$3" _f_rc _f_l _f_logs
+  CYRODRACS_WORKSPACE="$WS" FLUTTER="$FLUTTER" "$BACKEND/tools/gate.sh" "${fw_args[@]}" --stage "$_f_stage" \
+    > "$_f_log" 2>&1; _f_rc=$?
+  # its lines from its summary (the order of its steps; the live lines come
+  # in the order its parallel lanes ended), else the live lines
+  if grep -qE '^small framework gate .* summary  \(' "$_f_log"; then
+    sed -n '/^small framework gate .* summary  (/,$ { s/^  \(\(PASS\|FAIL\|SKIP\)  \)/\1/p }' "$_f_log"
+  else
+    grep -E '^(PASS|FAIL|SKIP)  ' "$_f_log"
+  fi > "$_f_log.lines"
+  while IFS= read -r _f_l; do
+    case "$_f_l" in
+      "PASS  "*) ok "framework gate: ${_f_l#PASS  }" ;;
+      "FAIL  "*) bad "framework gate: ${_f_l#FAIL  }" ;;
+      "SKIP  "*) note "framework gate: ${_f_l#SKIP  }" ;;
+    esac
+  done < "$_f_log.lines"
+  if [ $_f_rc != 0 ] && ! grep -q '^FAIL  ' "$_f_log"; then
+    bad "framework gate: cyrodracs/tools/gate.sh $MODE --stage $_f_stage failed or refused (rc $_f_rc, see $(basename "$_f_log"))"
+  fi
+  _f_logs="$(grep -oE 'logs [^ ]+' "$_f_log" | head -1 | cut -d' ' -f2)"
+  [ -n "$_f_logs" ] && echo "      framework gate logs ($_f_stage): $_f_logs"
+  [ -n "$_f_logs" ] && echo "$_f_logs" > "$_f_runfile"
+  return 0
 }
+step_framework_prepare() { fw_lane prepare "$RUN/framework-gate-prepare.log" "$RUN/framework-gate-prepare.run"; }
+step_framework_gate() { fw_lane run "$RUN/framework-gate.log" "$RUN/framework-gate.run"; }
+
+# --- stage A (serial, GS6): builds that share folders ------------------------------
+# the framework gate's prepare stage (verify + schema, the demo's install and
+# UI build), photracs' framework install (its own key: a second mvn install
+# when stale) and the UI builds of photracs (run.sh --build-only per shard
+# port pair: backend jar from photracs/target, the web builds from
+# photracs_frontend, whose lock they rewrite and restore, mvn test-compile).
+# After stage A nothing writes cyrodracs/*/target, ~/.m2's framework,
+# photracs/target, cyrodracs_demo/target or a web app's lock except the lane
+# that owns it (webapp -> release for photracs_frontend). A red build stops
+# the gate: stage B is listed as not run.
+UI_SHARDS="${GATE_UI_SHARDS:-2}"
+UI_BPORTS=(8181 8183 8185); UI_WPORTS=(8282 8283 8285)
+UI_ID="$(date +%Y-%m-%dT%H-%M-%S)"   # one --run-id for the builds and the shards
+step_photracs_install() {
+  "$APP/tools/ensure-framework.sh" > "$RUN/photracs-install.log" 2>&1 \
+    || bad "backend: tools/ensure-framework.sh failed in stage A (see photracs-install.log)"
+}
+step_ui_build() {  # run.sh --build-only once per port pair (serial)
+  local _u_k _u_i _u_args
+  if ! [[ "$UI_SHARDS" =~ ^[1-3]$ ]]; then bad "UI tests: GATE_UI_SHARDS=$UI_SHARDS (1, 2 or 3)"; return; fi
+  for ((_u_k = 1; _u_k <= UI_SHARDS; _u_k++)); do
+    _u_i=$((_u_k - 1)); _u_args=(--build-only --run-id "$UI_ID")
+    [ $_u_k = 1 ] || _u_args+=(--ports "${UI_BPORTS[$_u_i]}" "${UI_WPORTS[$_u_i]}")
+    if ! "$UITESTS/run.sh" "${_u_args[@]}" >> "$RUN/ui-build.log" 2>&1; then
+      bad "UI tests: run.sh ${_u_args[*]} failed (see ui-build.log)"; return
+    fi
+  done
+}
+GL_PARALLEL=0
+job framework-prepare "$RUN/framework-gate-prepare.log" step_framework_prepare
+gl_decide "$SUITES" backend "$MODE"; backend_do="$GL_DO"; ui_do=SKIP
+if [ "$MODE" = full ]; then gl_decide "$SUITES" ui "$MODE"; ui_do="$GL_DO"; fi
+[ "$backend_do" = RUN ] || [ "$ui_do" = RUN ] && job photracs-install "$RUN/photracs-install.log" step_photracs_install
+[ "$ui_do" = RUN ] && job ui-build "$RUN/ui-build.log" step_ui_build
+wait_jobs
+if grep -q '^prepare: red' "$RUN/framework-gate-prepare.log" 2>/dev/null \
+   || cat "$RUN/results/photracs-install.txt" "$RUN/results/ui-build.txt" 2>/dev/null | grep -q '^FAIL  '; then
+  echo "stage A: red, stage B does not start"
+  GL_STOP=1; GL_STOP_WHY="stage A is red"
+fi
+
+# --- stage B (parallel lanes, GS6) ----------------------------------------------
+# the framework gate's run stage as one lane (its own lanes side by side),
+# the UI shards (lane ui), backend, webapp -> release, importer and the cheap
+# checks; the longest first (gl_first at the end). --serial: one after another.
+[ "${GL_SERIAL:-0}" = 1 ] || GL_PARALLEL=1
 job framework-gate "$RUN/framework-gate.log" step_framework_gate
 
 # --- 2b. backend tests of photracs (Spring tests) ---------------------------
@@ -575,17 +651,14 @@ stale="$(grep -c '^  STALE' "$RUN/appdocs-check.log")"
 job appdocs "$RUN/appdocs-check.log" step_appdocs
 
 # --- full: UI tests -----------------------------------------------------------
-# GATE_UI_SHARDS=1: one run.sh (as before GS4); 2 (default): run.sh
-# --build-only once per shard port pair (serial: the web builds share
-# photracs_frontend), then the shards of shards.txt at the same time, each
-# with run.sh --no-build --shard k/n on its own ports, DB copy, reports and
-# artifacts folder (impl-speed GS4, testing.md T11). Their counts are summed
-# into the suite ui (one judge_counts), and every test class must have run in
-# exactly one shard. Lanes stay serial (GS5/GS6); only the shards run in
-# parallel inside this lane. CPU load and free memory: ui-load.log.
-UI_SHARDS="${GATE_UI_SHARDS:-2}"
-UI_BPORTS=(8181 8183 8185); UI_WPORTS=(8282 8283 8285)
-
+# GATE_UI_SHARDS=1: one run.sh --no-build (built in stage A); 2 (default):
+# the shards of shards.txt at the same time, each with run.sh --no-build
+# --shard k/n on its own ports, DB copy, reports and artifacts folder
+# (impl-speed GS4, testing.md T11; the builds per port pair are stage A's
+# lane ui-build, GS6). Their counts are summed into the suite ui (one
+# judge_counts), and every test class must have run in exactly one shard.
+# The lane ui runs beside the other lanes of stage B; its shards run in
+# parallel inside it. CPU load and free memory: ui-load.log.
 ui_backend_log() {  # run.sh log -> "OK <text>" | "BAD <text>" for its backend.log
   local _u_art _u_log
   _u_art="$(sed -n 's/^artifacts: \(.*\)  reports: .*/\1/p' "$1" | tail -1)"
@@ -608,7 +681,7 @@ step_ui() {
 
 step_ui_single() {
   local _u_b
-  "$UITESTS/run.sh" > "$RUN/ui-tests.log" 2>&1; rc=$?
+  "$UITESTS/run.sh" --no-build --run-id "$UI_ID" > "$RUN/ui-tests.log" 2>&1; rc=$?
   line="$(grep -E '^PASS [0-9]+  FAIL [0-9]+  SKIP [0-9]+' "$RUN/ui-tests.log" | tail -1)"
   read -r _ p _ f _ s _ <<< "$line"
   if [ -z "$line" ]; then
@@ -626,18 +699,8 @@ step_ui_shards() {
   local _u_n="$UI_SHARDS" _u_id _u_k _u_i _u_args _u_pid _u_rc _u_l _u_ok=1 _u_sum_p=0 _u_sum_f=0 _u_sum_s=0
   local _u_sampler _u_b _u_bmsg="" _u_bbad="" _u_info="" _u_union
   local -a _u_pids=() _u_rcs=()
-  if ! [[ "$_u_n" =~ ^[2-3]$ ]]; then bad "UI tests: GATE_UI_SHARDS=$_u_n (1, 2 or 3)"; return; fi
-  _u_id="$(date +%Y-%m-%dT%H-%M-%S)"
+  _u_id="$UI_ID"   # built in stage A (lane ui-build)
   : > "$RUN/ui-tests.log"
-  # build once per port pair (serial)
-  for ((_u_k = 1; _u_k <= _u_n; _u_k++)); do
-    _u_i=$((_u_k - 1)); _u_args=(--build-only --run-id "$_u_id")
-    [ $_u_k = 1 ] || _u_args+=(--ports "${UI_BPORTS[$_u_i]}" "${UI_WPORTS[$_u_i]}")
-    if ! "$UITESTS/run.sh" "${_u_args[@]}" >> "$RUN/ui-build.log" 2>&1; then
-      cat "$RUN/ui-build.log" >> "$RUN/ui-tests.log"
-      bad "UI tests: run.sh ${_u_args[*]} failed (see ui-build.log)"; return
-    fi
-  done
   # one line every 10 s: load average and available memory
   ( while :; do
       echo "$(date +%H:%M:%S) load $(cut -d' ' -f1-3 /proc/loadavg) mem_avail_mb $(awk '/MemAvailable/ { printf "%d", $2 / 1024 }' /proc/meminfo)"
@@ -700,6 +763,8 @@ PY
   else ok "UI backend.log: $_u_bmsg ($_u_n shards)"; fi
 }
 [ "$MODE" = full ] && gl_suite "$SUITES" ui "$MODE" "UI tests" ui "$RUN/ui-tests.log" step_ui
+gl_after release webapp   # both use photracs_frontend's lock (webapp rewrites, then restores it)
+gl_first ui framework-gate backend webapp release importer appdocs
 wait_jobs
 
 # --- summary ------------------------------------------------------------------
@@ -711,11 +776,13 @@ for r in "${REPOS[@]}"; do
 done
 gl_results | sed 's/^/  /'
 gl_timings
-fwrun="$(cat "$RUN/framework-gate.run" 2>/dev/null)"
-if [ -n "$fwrun" ] && [ -f "$fwrun/timings.tsv" ]; then
-  echo "framework gate lanes ($fwrun/timings.tsv):"
-  awk -F'\t' 'NR > 1 { printf "  fw:%-19s %7s  %s\n", $1, $4, $6 }' "$fwrun/timings.tsv"
-fi
+for fwf in framework-gate-prepare framework-gate; do
+  fwrun="$(cat "$RUN/$fwf.run" 2>/dev/null)"
+  if [ -n "$fwrun" ] && [ -f "$fwrun/timings.tsv" ]; then
+    echo "framework gate lanes ($fwrun/timings.tsv):"
+    awk -F'\t' -v t0="$GL_T0" 'NR > 1 { printf "  fw:%-19s %7s  %-4s  start %5s\n", $1, $4, $6, sprintf("+%.0f", $2 - t0) }' "$fwrun/timings.tsv"
+  fi
+done
 if ! gl_failed; then
   echo "gate $MODE: GREEN"
   exit 0
