@@ -15,7 +15,7 @@
 #                                   during the work (about 2-3 min, less when
 #                                   suites are skipped as unchanged)
 #   tools/gate.sh full [--strict] […]  at the end of a phase: fast + flutter test
-#                                   + UI tests (about 17 min); docs check
+#                                   + UI tests (about 16 min); docs check
 #                                   always strict; an explicit --strict also
 #                                   fails a library ahead of its release tag
 #   tools/gate.sh start <phase>     append a start record (HEADs, DB hashes,
@@ -91,7 +91,7 @@
 # lane); fast: no cap);
 # --serial runs everything one after another. Stage C = the summary: every line in the order of the steps
 # below, the timing table (lane, seconds, state, start), the framework
-# gate's lanes as fw:<lane>. About 17 min when everything runs.
+# gate's lanes as fw:<lane>. About 16 min when everything runs (GS7: 958-965 s; the old serial gate 1744 s).
 # Test counts: FAIL 0 and PASS > 0 per suite; SKIP must equal the newest
 # start record (never fixed numbers; the framework gate judges its own).
 #
@@ -394,7 +394,7 @@ fi
 # shards) and one short lane at a time; framework-gate (with the demo's
 # browser tests) only after ui (G6 = A, gl_after below): a third browser
 # suite beside the two shards made heavy UI steps miss their 15 s timeout
-# (GCP3: three red runs, even at load 10.5). About 17 min.
+# (GCP3: three red runs, even at load 10.5). About 16 min.
 [ "$MODE" = full ] && GATE_JOBS="${GATE_JOBS:-2}"
 job framework-gate "$RUN/framework-gate.log" step_framework_gate
 
