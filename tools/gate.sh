@@ -85,8 +85,9 @@
 # backend, webapp -> release (one after the other: both use
 # photracs_frontend's lock), importer, appdocs, pushed, migrations, ledger,
 # config-diff, snapshot. GATE_JOBS=<n> caps the lanes of this gate (and,
-# separately, the framework gate's); --serial runs everything one after
-# another. Stage C = the summary: every line in the order of the steps
+# separately, the framework gate's; default in full: 3 here, 2 there, so
+# ui, framework-gate and one short lane run at once; fast: no cap);
+# --serial runs everything one after another. Stage C = the summary: every line in the order of the steps
 # below, the timing table (lane, seconds, state, start), the framework
 # gate's lanes as fw:<lane>. About 13-15 min when everything runs.
 # Test counts: FAIL 0 and PASS > 0 per suite; SKIP must equal the newest
@@ -386,6 +387,12 @@ fi
 # the UI shards (lane ui), backend, webapp -> release, importer and the cheap
 # checks; the longest first (gl_first at the end). --serial: one after another.
 [ "${GL_SERIAL:-0}" = 1 ] || GL_PARALLEL=1
+# full: at most 3 lanes at once unless GATE_JOBS says otherwise: ui and
+# framework-gate (the long ones) plus one short lane at a time. The short
+# lanes still end long before the UI shards, and the machine stays below
+# full load (GCP3 without a cap: load 16-18 on 16 cores for 2 min at the
+# start of stage B, and a backend test and a UI test timed out)
+[ "$MODE" = full ] && GATE_JOBS="${GATE_JOBS:-3}"
 job framework-gate "$RUN/framework-gate.log" step_framework_gate
 
 # --- 2b. backend tests of photracs (Spring tests) ---------------------------
