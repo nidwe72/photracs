@@ -338,6 +338,17 @@ class LensConfigurationTest {
         assertTrue(mine.isEmpty(), mine.toString());
     }
 
+    /**
+     * Every unique rule of the photo app's entities (3 unique constraints, 15 unique indexes) maps to its
+     * attributes, so the save check knows them all (FB4, gridElement.md G9.8.6).
+     */
+    @Test
+    void everyUniqueRuleIsKnownToTheSaveCheck() {
+        List<ConfigIssue> unmapped = store.getIssues().stream()
+                .filter(i -> i.code().equals("UNIQUE_RULE_UNMAPPED")).toList();
+        assertTrue(unmapped.isEmpty(), unmapped.toString());
+    }
+
     /** V0015 (CW51A W3): the two enum fields are editable dropdowns over their enum's constants. */
     @Test
     void theEnumFieldsAreEditableSelectsOfTheirEnumValues() {

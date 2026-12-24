@@ -226,6 +226,15 @@ class LensVersionsAndFactsTest {
         long filterId = saveService.save(filter).getEntityId();
         undo.add(() -> tx.executeWithoutResult(s -> em.remove(em.find(CameraLensVersionFilterSystem.class, filterId))));
         assertEquals(1, grids.getGridData("lensVersionForm", "filters", version, Map.of(), 0, 50).totalCount());
+        // the same filter system twice on a version: the save check reads the unique index
+        // uk_camera_lens_version_filter_system and answers before the database (FB4, gridElement.md G9.8.6)
+        DataFormData again = new DataFormData();
+        again.setDataFormCode("lensVersionFilterForm");
+        again.setValues(new LinkedHashMap<>(Map.of("filterSystem", series7)));
+        again.setParent(new ParentLink("lensVersionForm", "filters", version));
+        assertEquals("Duplicate: an entry with the same version and filterSystem already exists",
+                assertThrows(IllegalArgumentException.class, () -> saveService.save(again)).getMessage());
+        assertEquals(1, grids.getGridData("lensVersionForm", "filters", version, Map.of(), 0, 50).totalCount());
 
         DataFormData price = new DataFormData();
         price.setDataFormCode("lensPriceForm");
