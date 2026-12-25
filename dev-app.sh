@@ -30,7 +30,24 @@
 #      python3 -m http.server on 127.0.0.1:8383; log: .cache/dev-web.log
 #   6. register both with parley (parley.sh service), if parley is installed
 # start refuses while a gate holds the gate lock cyrodracs/.cache/gate.lock
-# (impl-speed GS6: the gate builds the same folders).
+# (impl-speed GS6: the gate builds the same folders) and holds that lock
+# itself while it builds (a gate started meanwhile refuses; T0 WBD).
+#
+# Release mode (widgetLibrary.md WG12.4, T0 WL28): while the ignored marker
+# photracs/.cache/t0-run exists, its first line names a released tag
+# (e.g. v0.4.0) and the dev app is built from releases only, so framework
+# work in the working copies never reaches the daily app:
+#   - backend: the committed photracs HEAD (git archive into
+#     .cache/t0-backend-src, which has its own .mvn without the private
+#     switch) on the framework release from JitPack; photracs/pom.xml must
+#     name that tag; the jar must hold exactly JitPack's framework jar of it;
+#   - web app: the committed photracs_frontend HEAD (git archive into
+#     .cache/t0-web-src, no override) on its pubspec.yaml tag, which must be
+#     the marker's tag, with the committed lock enforced, offline (the git
+#     URL rewritten to the local library repo, as the release check F4
+#     does); the lock's resolved-ref must be the tag's commit.
+# Without the marker everything is as described above. The build keys
+# include the mode and the tag.
 # status and stop find the processes by their port, never by class name.
 # A code change needs "photracs/dev-app.sh start" again (no hot reload).
 #
@@ -72,6 +89,9 @@ BUILD_LOG="$CACHE/dev-build.log"
 FLUTTER="${FLUTTER:-$WS/../flutter/bin/flutter}"
 [ -x "$FLUTTER" ] || FLUTTER="$(command -v flutter || true)"
 PARLEY="${PARLEY-$WS/../parley/parley.sh}"
+T0_MARKER="$CACHE/t0-run"
+T0_TAG=""   # set by t0_mode
+M2="${MAVEN_REPO:-$HOME/.m2/repository}"
 
 usage() { sed -n '3,9p' "${BASH_SOURCE[0]}" | sed 's/^# \{0,1\}//'; }
 die() { echo "dev-app: $*" >&2; exit 1; }
@@ -129,6 +149,78 @@ web_key() {
     "${DART_DEFINES[*]}" | sha256sum | cut -c1-16
 }
 
+# --- release mode (T0 WBD) -------------------------------------------------
+t0_mode() {  # 0 = release mode on (T0_TAG set), 1 = off; dies on a bad marker
+  [ -f "$T0_MARKER" ] || return 1
+  T0_TAG="$(head -1 "$T0_MARKER" | tr -d '[:space:]')"
+  [[ "$T0_TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]] || die "marker $T0_MARKER must name a tag like v0.4.0 (found '$T0_TAG')"
+  return 0
+}
+pom_prop() {  # pom name -> value of <cyrodracs.name>
+  sed -n "s:.*<cyrodracs\.$2>\(.*\)</cyrodracs\.$2>.*:\1:p" "$1" | head -1
+}
+t0_fw_jar() {  # the released framework jar of T0_TAG in the Maven repository
+  local g; g="$(pom_prop "$APP/pom.xml" groupId)"
+  echo "$M2/${g//.//}/cyrodracs/$T0_TAG/cyrodracs-$T0_TAG.jar"
+}
+t0_backend_key() {
+  local h=none; [ -f "$(t0_fw_jar)" ] && h="$(sha256sum < "$(t0_fw_jar)" | cut -c1-16)"
+  echo "t0 $T0_TAG $(git -C "$APP" rev-parse HEAD) fw $h" | sha256sum | cut -c1-16
+}
+t0_web_key() {
+  echo "t0 $T0_TAG $(git -C "$FRONTEND_APP" rev-parse HEAD) $(git -C "$FRONTEND_LIB" rev-parse "$T0_TAG^{commit}" 2>/dev/null)" \
+    "${DART_DEFINES[*]}" | sha256sum | cut -c1-16
+}
+t0_build_backend() {  # -> $JAR from the committed photracs on the framework release
+  local src="$CACHE/t0-backend-src" pv jar want got
+  pv="$(git -C "$APP" show HEAD:pom.xml | sed -n "s:.*<cyrodracs\.version>\(.*\)</cyrodracs\.version>.*:\1:p" | head -1)"
+  [ "$pv" = "$T0_TAG" ] || die "release mode: photracs/pom.xml (HEAD) names framework $pv, the marker $T0_TAG"
+  rm -rf "$src"; mkdir -p "$src"
+  git -C "$APP" archive HEAD | tar -x -C "$src" || die "release mode: git archive of photracs failed"
+  [ -f "$src/.mvn/maven.config" ] && die "release mode: the archive holds .mvn/maven.config"
+  [ -f "$APP/.mvn/wrapper/maven-wrapper.jar" ] && cp "$APP/.mvn/wrapper/maven-wrapper.jar" "$src/.mvn/wrapper/"
+  echo "building backend (release mode: photracs $(git -C "$APP" rev-parse --short HEAD) on framework $T0_TAG) ..."
+  (cd "$src" && ./mvnw -q package -DskipTests) >> "$BUILD_LOG" 2>&1 || die "release-mode backend build failed (see $BUILD_LOG)"
+  jar="$(ls "$src"/target/photracs-*.jar 2>/dev/null | grep -v plain | head -1)"
+  [ -n "$jar" ] || die "release-mode backend build produced no jar"
+  [ -f "$(t0_fw_jar)" ] || die "release mode: framework jar $(t0_fw_jar) not found after the build"
+  want="$(sha256sum < "$(t0_fw_jar)" | cut -d' ' -f1)"
+  got="$(unzip -p "$jar" "BOOT-INF/lib/cyrodracs-$T0_TAG.jar" 2>/dev/null | sha256sum | cut -d' ' -f1)"
+  [ "$got" = "$want" ] || die "release mode: the jar does not hold the released framework jar $T0_TAG"
+  echo "backend: holds the released framework jar $T0_TAG (${want:0:16})"
+  cp "$jar" "$JAR.tmp" && mv "$JAR.tmp" "$JAR"
+}
+t0_build_web() {  # -> $WEB_DIR from the committed photracs_frontend on its library tag
+  local src="$CACHE/t0-web-src" ref want got
+  rm -rf "$src"; mkdir -p "$src/app" "$src/pub-cache"
+  git -C "$FRONTEND_APP" archive HEAD | tar -x -C "$src/app" || die "release mode: git archive of photracs_frontend failed"
+  [ -f "$src/app/pubspec_overrides.yaml" ] && die "release mode: the archive holds pubspec_overrides.yaml"
+  want="$(git -C "$FRONTEND_LIB" rev-parse "$T0_TAG^{commit}" 2>/dev/null)" \
+    || die "release mode: tag $T0_TAG not found in cyrodracs_frontend"
+  ref="$(python3 - "$src/app" "file://$FRONTEND_LIB" <<'PY'
+import sys, yaml
+app, url = sys.argv[1], sys.argv[2]
+spec = yaml.safe_load(open(f"{app}/pubspec.yaml"))
+git = spec["dependencies"]["cyrodracs_frontend"]["git"]
+lock = yaml.safe_load(open(f"{app}/pubspec.lock"))["packages"]["cyrodracs_frontend"]["description"]
+for f, old in (("pubspec.yaml", f"url: {git['url']}"), ("pubspec.lock", f'url: "{lock["url"]}"')):
+    t = open(f"{app}/{f}").read()
+    if t.count(old) != 1: sys.exit(f"url line not found once in {f}")
+    open(f"{app}/{f}", "w").write(t.replace(old, old.replace(git["url"] if f == "pubspec.yaml" else lock["url"], url)))
+print(git.get("ref", ""), lock.get("resolved-ref", ""))
+PY
+)" || die "release mode: could not prepare photracs_frontend's pubspec"
+  [ "${ref% *}" = "$T0_TAG" ] || die "release mode: photracs_frontend/pubspec.yaml (HEAD) names library ${ref% *}, the marker $T0_TAG"
+  [ "${ref#* }" = "$want" ] || die "release mode: the committed lock resolves the library to ${ref#* }, tag $T0_TAG is $want"
+  ln -s "${PUB_CACHE:-$HOME/.pub-cache}/hosted" "$src/pub-cache/hosted"
+  [ -d "${PUB_CACHE:-$HOME/.pub-cache}/hosted-hashes" ] && cp -r "${PUB_CACHE:-$HOME/.pub-cache}/hosted-hashes" "$src/pub-cache/"
+  echo "building web app (release mode: photracs_frontend $(git -C "$FRONTEND_APP" rev-parse --short HEAD) on library $T0_TAG = ${want:0:7}) ..."
+  (cd "$src/app" && export PUB_CACHE="$src/pub-cache" \
+     && "$FLUTTER" pub get --offline --enforce-lockfile \
+     && "$FLUTTER" build web --release "${DART_DEFINES[@]}" --output "$WEB_DIR") >> "$BUILD_LOG" 2>&1 \
+    || die "release-mode web build failed (see $BUILD_LOG)"
+}
+
 do_stop() {
   stop_port "$WEB_PORT" "web app"; parley_service stop webapp
   stop_port "$BACKEND_PORT" "backend"; parley_service stop backend
@@ -148,10 +240,18 @@ do_status() {
   if port_busy "$BACKEND_PORT"; then
     if backend_ready; then echo "backend: answers on $BACKEND_URL/graphql"; else echo "backend: not answering (yet); see $BACKEND_LOG"; rc=1; fi
   fi
+  if t0_mode; then
+    echo "mode: release mode, $T0_TAG (marker $T0_MARKER)"
+    [ "$(cat "$CACHE/dev-backend.key" 2>/dev/null)" = "$(t0_backend_key)" ] \
+      || echo "note: the committed photracs or the tag changed since the last build; photracs/dev-app.sh start rebuilds"
+    [ "$(cat "$CACHE/dev-web.key" 2>/dev/null)" = "$(t0_web_key)" ] \
+      || echo "note: the committed web app or the tag changed since the last build; photracs/dev-app.sh start rebuilds"
+  else
   [ "$(cat "$CACHE/dev-backend.key" 2>/dev/null)" = "$(backend_key)" ] \
     || echo "note: backend code changed since the last build; photracs/dev-app.sh start rebuilds"
   [ "$(cat "$CACHE/dev-web.key" 2>/dev/null)" = "$(web_key)" ] \
     || echo "note: frontend code changed since the last build; photracs/dev-app.sh start rebuilds"
+  fi
   [ $rc = 0 ] && echo "app: $APP_URL"
   return $rc
 }
@@ -164,9 +264,11 @@ do_start() {
   # a gate runs (impl-speed GS6): it installs the framework and builds
   # photracs/target and the web app in its stage A; never at the same time
   local lock="$FRAMEWORK/.cache/gate.lock"
-  if [ -f "$lock" ] && ! flock -n "$lock" true 2>/dev/null; then
-    die "a gate runs and holds the gate lock ($(cat "$lock" 2>/dev/null)); start the dev app when it has finished"
-  fi
+  mkdir -p "$(dirname "$lock")"
+  exec 9<>"$lock"
+  flock -n 9 || die "a gate runs and holds the gate lock ($(cat "$lock" 2>/dev/null)); start the dev app when it has finished"
+  echo "pid $$ since $(date '+%Y-%m-%d %H:%M:%S') photracs dev-app.sh start (building)" > "$lock"
+  t0_mode && echo "mode: release mode, $T0_TAG (marker $T0_MARKER)"
   do_stop
 
   if [ "${DEV_APP_NO_BACKUP:-}" = 1 ]; then
@@ -177,6 +279,20 @@ do_start() {
 
   : > "$BUILD_LOG"
   local key
+  if [ -n "$T0_TAG" ]; then
+    key="$(t0_backend_key)"
+    if [ ! -f "$JAR" ] || [ "$(cat "$CACHE/dev-backend.key" 2>/dev/null)" != "$key" ]; then
+      t0_build_backend; t0_backend_key > "$CACHE/dev-backend.key"
+    else
+      echo "backend: release mode, unchanged, using $JAR"
+    fi
+    key="$(t0_web_key)"
+    if [ ! -f "$WEB_DIR/index.html" ] || [ "$(cat "$CACHE/dev-web.key" 2>/dev/null)" != "$key" ]; then
+      t0_build_web; echo "$key" > "$CACHE/dev-web.key"
+    else
+      echo "web app: release mode, unchanged, using $WEB_DIR"
+    fi
+  else
   "$APP/tools/ensure-framework.sh" || die "framework install failed"
   key="$(backend_key)"
   if [ ! -f "$JAR" ] || [ "$(cat "$CACHE/dev-backend.key" 2>/dev/null)" != "$key" ]; then
@@ -209,6 +325,10 @@ do_start() {
   else
     echo "web app: code unchanged, using $WEB_DIR"
   fi
+  fi
+  # builds done: give the gate lock back before the servers start (they
+  # must not inherit it)
+  : > "$lock"; flock -u 9; exec 9>&-
 
   # detached: both keep running after this script ends
   setsid nohup java -jar "$JAR" "--server.port=$BACKEND_PORT" \
