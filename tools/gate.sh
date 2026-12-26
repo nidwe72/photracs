@@ -586,6 +586,32 @@ fi
 }
 gl_suite "$SUITES" importer "$MODE" "importer tests" importer "$RUN/importer-tests.log" step_importer
 
+# The release gap (coordination G4 A, T0 WG4): versions of the framework V
+# scripts in the working copy that the framework tag photracs/pom.xml names
+# does not hold yet. They reach the dev DB and the snapshot in the release
+# phase, so a pending script of the gap is a note, not red. Empty without
+# the tag or git (the checks stay strict).
+release_gap() {
+  local _g_tag _g_rel _g_f _g_b
+  read -r _ _g_tag <<< "$(pom_cyro "$APP/pom.xml" 2>/dev/null)"
+  { [ -n "$_g_tag" ] && [ "$_g_tag" != - ]; } || return 0
+  _g_rel="$(git -C "$WS/cyrodracs" ls-tree --name-only "$_g_tag:framework/src/main/resources/db/migrations" 2>/dev/null)" || return 0
+  for _g_f in "$WS"/cyrodracs/framework/src/main/resources/db/migrations/V*; do
+    _g_b="$(basename "$_g_f")"
+    echo "$_g_rel" | grep -qxF "$_g_b" || printf '%s\n' "${_g_b%%__*}"
+  done
+}
+# only_gap <text>: prints the script versions named in <text> if there is at
+# least one and every one is in the release gap; prints nothing otherwise.
+only_gap() {
+  local _o_named _o_gap _o_v
+  _o_named="$(echo "$1" | grep -oE '\b[VA][0-9]{4}__' | tr -d _ | sort -u)"
+  [ -n "$_o_named" ] || return 0
+  _o_gap="$(release_gap)"
+  for _o_v in $_o_named; do echo "$_o_gap" | grep -qxF "$_o_v" || return 0; done
+  echo $_o_named
+}
+
 # --- 5. pending migrations (on copies: --check creates the ledger table) ----
 step_migrations() {
 for db in "$DEV_DB" "$SNAP_DB"; do
@@ -597,8 +623,12 @@ for db in "$DEV_DB" "$SNAP_DB"; do
   echo "== $db" >> "$RUN/migrations.log"; echo "$out" >> "$RUN/migrations.log"
   rm -f "$copy"
   last="$(echo "$out" | tail -1)"
+  gap=""
+  [ $rc = 0 ] && gap="$(only_gap "$(echo "$out" | grep '^pending')")"
   if [ $rc = 0 ] && [ "$last" = "0 pending" ]; then
     ok "migrations $name: $(echo "$out" | grep -c '^applied') applied, 0 pending"
+  elif [ -n "$gap" ]; then
+    note "migrations $name: '$last': $gap newer than the framework release photracs names, applied by that release (G4 A)"
   else
     bad "migrations $name: '$last' (rc $rc, see migrations.log)"
   fi
@@ -670,14 +700,22 @@ job appdocs "$RUN/appdocs-check.log" step_appdocs
 # The lane ui runs beside the other lanes of stage B; its shards run in
 # parallel inside it. CPU load and free memory: ui-load.log.
 ui_backend_log() {  # run.sh log -> "OK <text>" | "BAD <text>" for its backend.log
-  local _u_art _u_log
+  local _u_art _u_log _u_lag _u_gap
   _u_art="$(sed -n 's/^artifacts: \(.*\)  reports: .*/\1/p' "$1" | tail -1)"
   [ -n "$_u_art" ] || _u_art="$(ls -1d "$UITESTS"/artifacts/*/ 2>/dev/null | sort | tail -1)"
   _u_log="${_u_art%/}/backend.log"
   if [ -z "$_u_art" ] || [ ! -f "$_u_log" ] || [ ! "$_u_log" -nt "$MARK" ]; then
     echo "BAD none from this run"
   elif grep -q 'lags behind' "$_u_log"; then
-    echo "BAD 'lags behind' ($_u_log)"
+    _u_lag="$(grep -o 'lags behind.*' "$_u_log" | head -1)"
+    _u_gap=""
+    echo "$_u_lag" | grep -q 'is pending' && ! echo "$_u_lag" | grep -qE 'changed|two ledger|not in the folder|no ledger' \
+      && _u_gap="$(only_gap "$_u_lag")"
+    if [ -n "$_u_gap" ]; then
+      echo "OK lags behind only by $_u_gap, newer than the framework release (G4 A)"
+    else
+      echo "BAD 'lags behind' ($_u_log)"
+    fi
   elif grep -q 'Database migrations: up to date (' "$_u_log"; then
     echo "OK $(grep -o 'Database migrations: up to date ([^)]*)' "$_u_log" | head -1)"
   else

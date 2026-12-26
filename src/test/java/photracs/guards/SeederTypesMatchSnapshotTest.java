@@ -1,15 +1,19 @@
 package photracs.guards;
 
+import org.junit.jupiter.api.Assumptions;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
+import photracs.testsupport.ReleaseGap;
 import photracs.testsupport.Snapshot;
+import sciens.cyrodracs.migration.MigrationLedger;
 
 import javax.sql.DataSource;
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.ResultSet;
 import java.sql.SQLException;
+import java.util.List;
 import java.util.Set;
 import java.util.TreeSet;
 
@@ -42,6 +46,12 @@ class SeederTypesMatchSnapshotTest {
         try (Connection c = DriverManager.getConnection(
                 "jdbc:sqlite:file:" + Snapshot.file("photracs.db") + "?mode=ro")) {
             snapshot = types(c);
+            // G4 A (T0 WG4): a type of a V script newer than the framework
+            // release photracs names reaches the snapshot only with that release.
+            List<String> problems = MigrationLedger.problems(c);
+            Set<String> gap = problems.stream().allMatch(p -> p.endsWith(" is pending"))
+                    ? ReleaseGap.onlyGap(problems) : Set.of();
+            Assumptions.assumeTrue(gap.isEmpty(), () -> ReleaseGap.reason(gap));
         }
         Set<String> afterSeeder;
         try (Connection c = dataSource.getConnection()) {

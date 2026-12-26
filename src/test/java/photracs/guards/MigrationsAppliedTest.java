@@ -1,5 +1,6 @@
 package photracs.guards;
 
+import org.junit.jupiter.api.Assumptions;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 import sciens.cyrodracs.migration.MigrationLedger;
@@ -22,6 +23,8 @@ import java.util.TreeSet;
 import java.util.concurrent.TimeUnit;
 import java.util.regex.Pattern;
 import java.util.stream.Stream;
+
+import photracs.testsupport.ReleaseGap;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
@@ -60,6 +63,7 @@ class MigrationsAppliedTest {
         TestDatabaseSession.prepare();
         try (Connection c = DriverManager.getConnection(System.getProperty("app.default-db.url"))) {
             List<String> problems = MigrationLedger.problems(c);
+            skipIfOnlyGap(problems.stream().allMatch(p -> p.endsWith(" is pending")) ? problems : List.of());
             assertEquals(List.of(), problems, "apply the scripts to the snapshot: photracs/tools/apply-migrations.sh");
         }
     }
@@ -140,6 +144,7 @@ class MigrationsAppliedTest {
         String out = python("--app-folder", FOLDERS.get("migrations-app").toString(),
                 url.substring(url.indexOf(':', "jdbc:".length()) + 1), "--check");
         List<String> lines = out.strip().lines().toList();
+        skipIfOnlyGap(pendingLines(out));
         assertEquals("0 pending", lines.get(lines.size() - 1), out);
         assertEquals(MigrationLedger.scripts().size(), lines.stream().filter(l -> l.startsWith("applied")).count(), out);
     }
@@ -153,7 +158,19 @@ class MigrationsAppliedTest {
         Process app = run(tmp, Workspace.resolve("photracs/tools/apply-migrations.sh").toString(), db, "--check");
         String appOut = output(app);
         assertEquals(0, app.exitValue(), appOut);
+        skipIfOnlyGap(pendingLines(appOut));
         assertTrue(appOut.strip().endsWith("0 pending"), appOut);
+    }
+
+    /** The "pending ..." lines of a {@code --check} output. */
+    private static List<String> pendingLines(String out) {
+        return out.lines().filter(l -> l.startsWith("pending ")).toList();
+    }
+
+    /** Skips the test when every pending script is newer than the framework release (G4 A, {@link ReleaseGap}). */
+    private static void skipIfOnlyGap(List<String> pending) {
+        Set<String> gap = ReleaseGap.onlyGap(pending);
+        Assumptions.assumeTrue(gap.isEmpty(), () -> ReleaseGap.reason(gap));
     }
 
     private static String python(String... args) throws Exception {
