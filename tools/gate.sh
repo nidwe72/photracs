@@ -593,7 +593,7 @@ gl_suite "$SUITES" importer "$MODE" "importer tests" importer "$RUN/importer-tes
 # the tag or git (the checks stay strict).
 release_gap() {
   local _g_tag _g_rel _g_f _g_b
-  read -r _ _g_tag <<< "$(pom_cyro "$APP/pom.xml" 2>/dev/null)"
+  _g_tag="$(sed -n 's:.*<cyrodracs\.version>[[:space:]]*\([^<[:space:]]*\).*:\1:p' "$APP/pom.xml" 2>/dev/null | head -1)"
   { [ -n "$_g_tag" ] && [ "$_g_tag" != - ]; } || return 0
   _g_rel="$(git -C "$WS/cyrodracs" ls-tree --name-only "$_g_tag:framework/src/main/resources/db/migrations" 2>/dev/null)" || return 0
   for _g_f in "$WS"/cyrodracs/framework/src/main/resources/db/migrations/V*; do
