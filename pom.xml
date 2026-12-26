@@ -37,7 +37,7 @@
              photracs_tests_ui/pom.xml (decision VN, checked by the gate). Overridden locally by .mvn/maven.config (the private
              switch: group sciens, the version of ../cyrodracs/pom.xml). -->
         <cyrodracs.groupId>com.github.nidwe72.cyrodracs</cyrodracs.groupId>
-        <cyrodracs.version>v0.5.0</cyrodracs.version>
+        <cyrodracs.version>v0.6.0</cyrodracs.version>
     </properties>
     <repositories>
         <!-- released framework versions (decision VH = A) -->
